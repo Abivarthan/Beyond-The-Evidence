@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "test_mode": true,
+  "android_test_app_id": "ca-app-pub-3940256099942544~3347511713",
+  "android_test_rewarded_unit_id": "ca-app-pub-3940256099942544/5224354917",
+  "android_live_app_id": "",
+  "android_live_rewarded_unit_id": "",
+  "support_email": "support@velanurdetective.example",
+  "privacy_policy_url": "https://example.github.io/the-last-clue/privacy.html",
+  "app_version": "1.0.0"
+}

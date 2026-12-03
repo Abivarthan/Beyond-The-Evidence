@@ -1,0 +1,53 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://characters/npc.gd" id="1_npc_script"]
+[ext_resource type="FontFile" path="res://UI/tamil_fallback_font.tres" id="2_font"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_npc"]
+radius = 0.38
+height = 1.75
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_npc"]
+radius = 0.38
+height = 1.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_nose"]
+size = Vector3(0.18, 0.18, 0.24)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_interact"]
+radius = 2.6
+
+[node name="NPC" type="CharacterBody3D"]
+collision_layer = 1
+collision_mask = 1
+script = ExtResource("1_npc_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.875, 0)
+shape = SubResource("CapsuleShape3D_npc")
+
+[node name="VisualBody" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.875, 0)
+visibility_range_end = 100.0
+mesh = SubResource("CapsuleMesh_npc")
+
+[node name="FacingNose" type="MeshInstance3D" parent="VisualBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, -0.34)
+mesh = SubResource("BoxMesh_nose")
+
+[node name="NameLabel" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
+visibility_range_end = 40.0
+billboard = 1
+font = ExtResource("2_font")
+text = "NPC"
+font_size = 34
+outline_size = 8
+
+[node name="InteractZone" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractZone"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
+shape = SubResource("SphereShape3D_interact")

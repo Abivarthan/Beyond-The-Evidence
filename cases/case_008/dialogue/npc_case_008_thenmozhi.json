@@ -1,0 +1,40 @@
+{
+    "npc_id":  "thenmozhi",
+    "name_key":  "C008_SUS_THENMOZHI",
+    "role_key":  "C008_ROLE_THENMOZHI",
+    "greeting_key":  "C008_DLG_THENMOZHI_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_conf",
+                          "category":  "whereabouts",
+                          "question_key":  "C008_Q_THENMOZHI_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "found_c801",
+                                                "answer_key":  "C008_A_THENMOZHI_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_thenmozhi_protecting"
+                                            },
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C008_A_THENMOZHI_1_2",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_thenmozhi_confession"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c801":  {
+                                            "answer_key":  "C008_EVR_THENMOZHI_C801",
+                                            "answer_type":  "truthful",
+                                            "grant_statement":  "stmt_thenmozhi_protecting"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

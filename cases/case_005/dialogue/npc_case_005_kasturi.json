@@ -1,0 +1,28 @@
+{
+    "npc_id":  "kasturi",
+    "name_key":  "C005_SUS_KASTURI",
+    "role_key":  "C005_ROLE_KASTURI",
+    "greeting_key":  "C005_DLG_KASTURI_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_sh",
+                          "category":  "general",
+                          "question_key":  "C005_Q_KASTURI_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C005_A_KASTURI_1_1",
+                                                "answer_type":  "truthful"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

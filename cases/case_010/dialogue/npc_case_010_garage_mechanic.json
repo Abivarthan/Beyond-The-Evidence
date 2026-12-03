@@ -1,0 +1,29 @@
+{
+    "npc_id":  "garage_mechanic",
+    "name_key":  "C010_WIT_GARAGE_MECHANIC",
+    "role_key":  "C010_ROLE_GARAGE_MECHANIC",
+    "greeting_key":  "C010_DLG_GARAGE_MECHANIC_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_gm",
+                          "category":  "evidence",
+                          "question_key":  "C010_Q_GARAGE_MECHANIC_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C010_A_GARAGE_MECHANIC_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_mechanic_van"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

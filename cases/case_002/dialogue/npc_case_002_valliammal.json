@@ -1,0 +1,42 @@
+{
+    "npc_id":  "valliammal",
+    "name_key":  "C002_SUS_VALLIAMMAL",
+    "role_key":  "C002_ROLE_VALLIAMMAL",
+    "greeting_key":  "C002_DLG_VALLIAMMAL_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_leave",
+                          "category":  "last_seen",
+                          "question_key":  "C002_Q_VALLIAMMAL_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "found_c205",
+                                                "answer_key":  "C002_A_VALLIAMMAL_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_valli_alive_1020",
+                                                "set_flag":  "valli_confessed_1020"
+                                            },
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C002_A_VALLIAMMAL_1_2",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_valli_9pm"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c205":  {
+                                            "answer_key":  "C002_EVR_VALLIAMMAL_C205",
+                                            "answer_type":  "truthful",
+                                            "grant_statement":  "stmt_valli_alive_1020",
+                                            "set_flag":  "valli_confessed_1020"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

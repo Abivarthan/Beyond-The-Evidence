@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cjpevai3d24tm"
+
+[deps]
+
+files=["res://cases/case_004/translations.en.translation", "res://cases/case_004/translations.ta.translation"]
+
+source_file="res://cases/case_004/translations.csv"
+dest_files=["res://cases/case_004/translations.en.translation", "res://cases/case_004/translations.ta.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

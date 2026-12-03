@@ -1,0 +1,488 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_005",
+    "level_number":  5,
+    "title_key":  "C005_TITLE",
+    "difficulty_tier":  1,
+    "category":  "individual_murder",
+    "initial_description_key":  "C005_INIT_DESC",
+    "crime_location_id":  "post_office_house",
+    "crime_scene_area":  {
+                             "position":  [
+                                              -15,
+                                              0,
+                                              -45
+                                          ]
+                         },
+    "initial_flags":  [
+
+                      ],
+    "post_solve_flag":  "case_005_solved",
+    "hints":  [
+                  "C005_HINT_1",
+                  "C005_HINT_2",
+                  "C005_HINT_3"
+              ],
+    "victim":  {
+                   "id":  "victim_ramanathan",
+                   "name_key":  "C005_VICTIM_NAME",
+                   "age":  76,
+                   "occupation_key":  "C005_VICTIM_OCC",
+                   "last_known_location_id":  "post_office_house",
+                   "relationships_key":  "C005_VICTIM_REL",
+                   "visible_cause_of_death_key":  "C005_VICTIM_COD",
+                   "estimated_time_of_death":  "Saturday Late Night"
+               },
+    "complaint":  {
+                      "complainant_npc_id":  "janaki",
+                      "complaint_text_key":  "C005_COMPLAINT_TXT",
+                      "arrival_condition":  "case_start",
+                      "dialogue_file":  "dialogue/npc_case_005_janaki.json"
+                  },
+    "suspects":  [
+                     {
+                         "id":  "prakash",
+                         "name_key":  "C005_SUS_PRAKASH",
+                         "personality_key":  "C005_SUS_PRAKASH_PERS",
+                         "relationship_key":  "C005_SUS_PRAKASH_REL",
+                         "claimed_alibi_key":  "C005_SUS_PRAKASH_ALIBI",
+                         "routine_key":  "C005_SUS_PRAKASH_ROUT",
+                         "home_location_id":  "post_office_house",
+                         "location_id":  "LOC_POST_OFFICE_HOUSE",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -11,
+                                                0,
+                                                -40
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.68,
+                                             0.72,
+                                             0.78
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_005_prakash.json"
+                     },
+                     {
+                         "id":  "gunasekaran",
+                         "name_key":  "C005_SUS_GUNASEKARAN",
+                         "personality_key":  "C005_SUS_GUNASEKARAN_PERS",
+                         "relationship_key":  "C005_SUS_GUNASEKARAN_REL",
+                         "claimed_alibi_key":  "C005_SUS_GUNASEKARAN_ALIBI",
+                         "routine_key":  "C005_SUS_GUNASEKARAN_ROUT",
+                         "home_location_id":  "post_office_house",
+                         "location_id":  "LOC_BUS_STAND",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -64,
+                                                0,
+                                                12
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.42,
+                                             0.56,
+                                             0.72
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_005_gunasekaran.json"
+                     },
+                     {
+                         "id":  "kasturi",
+                         "name_key":  "C005_SUS_KASTURI",
+                         "personality_key":  "C005_SUS_KASTURI_PERS",
+                         "relationship_key":  "C005_SUS_KASTURI_REL",
+                         "claimed_alibi_key":  "C005_SUS_KASTURI_ALIBI",
+                         "routine_key":  "C005_SUS_KASTURI_ROUT",
+                         "home_location_id":  "post_office_house",
+                         "location_id":  "LOC_POST_OFFICE_HOUSE",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -22,
+                                                0,
+                                                -42
+                                            ],
+                         "spawn_yaw_deg":  90,
+                         "shirt_color":  [
+                                             0.74,
+                                             0.44,
+                                             0.62
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_005_kasturi.json"
+                     }
+                 ],
+    "witnesses":  [
+                      {
+                          "id":  "janaki",
+                          "name_key":  "C005_WIT_JANAKI",
+                          "role_key":  "C005_ROLE_JANAKI",
+                          "location_id":  "LOC_POLICE_STATION",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -18.5,
+                                                 0,
+                                                 -14.5
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.85,
+                                              0.58,
+                                              0.36
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_005_janaki.json"
+                      },
+                      {
+                          "id":  "revathi",
+                          "name_key":  "C005_WIT_REVATHI",
+                          "role_key":  "C005_ROLE_REVATHI",
+                          "location_id":  "LOC_C001_MEDICAL",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 47,
+                                                 0,
+                                                 -9.5
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.24,
+                                              0.64,
+                                              0.78
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_005_revathi.json"
+                      },
+                      {
+                          "id":  "dr_sivakumar",
+                          "name_key":  "C005_WIT_DR_SIVAKUMAR",
+                          "role_key":  "C005_ROLE_DR_SIVAKUMAR",
+                          "location_id":  "LOC_HOSPITAL",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 62,
+                                                 0,
+                                                 -54
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.92,
+                                              0.94,
+                                              0.96
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_005_dr_sivakumar.json"
+                      },
+                      {
+                          "id":  "karunakaran",
+                          "name_key":  "C005_WIT_KARUNAKARAN",
+                          "role_key":  "C005_ROLE_KARUNAKARAN",
+                          "location_id":  "LOC_POST_OFFICE_HOUSE",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -8,
+                                                 0,
+                                                 -48
+                                             ],
+                          "spawn_yaw_deg":  180,
+                          "shirt_color":  [
+                                              0.82,
+                                              0.42,
+                                              0.24
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_005_karunakaran.json"
+                      }
+                  ],
+    "other_npcs":  [
+
+                   ],
+    "evidence":  [
+                     {
+                         "id":  "c501",
+                         "name_key":  "C005_C501_NAME",
+                         "description_key":  "C005_C501_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "post_office_house",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "prakash"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c5_diary"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -15,
+                                                0.4,
+                                                -45
+                                            ]
+                     },
+                     {
+                         "id":  "c502",
+                         "name_key":  "C005_C502_NAME",
+                         "description_key":  "C005_C502_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "market_street",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "prakash"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c5_pills"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "verified_vitamin_swap"
+                     },
+                     {
+                         "id":  "c503",
+                         "name_key":  "C005_C503_NAME",
+                         "description_key":  "C005_C503_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "hospital",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "prakash"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c5_call"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "checked_doctor_call"
+                     },
+                     {
+                         "id":  "c504",
+                         "name_key":  "C005_C504_NAME",
+                         "description_key":  "C005_C504_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "post_office_house",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "prakash"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c5_post"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "unlocked_post_fraud"
+                     },
+                     {
+                         "id":  "c506",
+                         "name_key":  "C005_C506_NAME",
+                         "description_key":  "C005_C506_DESC",
+                         "type":  "financial",
+                         "discovery_location_id":  "post_office_house",
+                         "discovery_method":  "town_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "prakash"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c5_post"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -18,
+                                                0.4,
+                                                -37
+                                            ]
+                     },
+                     {
+                         "id":  "c505",
+                         "name_key":  "C005_C505_NAME",
+                         "description_key":  "C005_C505_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "post_office_house",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "prakash"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c5_pills",
+                                                        "tl_c5_post"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -11.5,
+                                                0.35,
+                                                -39
+                                            ]
+                     }
+                 ],
+    "cctv_cameras":  [
+                         {
+                             "id":  "cam_post_street",
+                             "name_key":  "C005_CAM_CAM_POST_STREET_NAME",
+                             "location_id":  "post_office_house",
+                             "owner_npc_id":  "kasturi",
+                             "time_range":  "Fri 15:30 - 17:00",
+                             "observation_key":  "C005_CAM_CAM_POST_STREET_OBS",
+                             "summary_key":  "C005_CAM_CAM_POST_STREET_OBS",
+                             "note_key":  "C005_CAM_CAM_POST_STREET_OBS",
+                             "quality":  "useful",
+                             "unlock_flag":  "",
+                             "entries":  [
+                                             {
+                                                 "id":  "po1",
+                                                 "time":  "Fri 16:00",
+                                                 "still_icon_type":  "person",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C005_CAM_CAM_POST_STREET_PO1_OBS"
+                                             }
+                                         ]
+                         }
+                     ],
+    "motives":  [
+                    {
+                        "id":  "motive_house_fraud",
+                        "suspect_id":  "prakash",
+                        "label_key":  "C005_MOT_MOTIVE_HOUSE_FRAUD"
+                    },
+                    {
+                        "id":  "motive_nephew_loan",
+                        "suspect_id":  "gunasekaran",
+                        "label_key":  "C005_MOT_MOTIVE_NEPHEW_LOAN"
+                    },
+                    {
+                        "id":  "motive_boundary_wall",
+                        "suspect_id":  "kasturi",
+                        "label_key":  "C005_MOT_MOTIVE_BOUNDARY_WALL"
+                    }
+                ],
+    "accusation_methods":  [
+                               {
+                                   "id":  "method_pill_swap",
+                                   "label_key":  "C005_MET_METHOD_PILL_SWAP"
+                               },
+                               {
+                                   "id":  "method_smother_pillow",
+                                   "label_key":  "C005_MET_METHOD_SMOTHER_PILLOW"
+                               },
+                               {
+                                   "id":  "method_natural_failure",
+                                   "label_key":  "C005_MET_METHOD_NATURAL_FAILURE"
+                               }
+                           ],
+    "timeline":  [
+                     {
+                         "id":  "tl_c5_post",
+                         "time":  "Month Ago",
+                         "description_key":  "C005_TL_TL_C5_POST",
+                         "actor_id":  "prakash",
+                         "supporting_evidence":  [
+                                                     "c504"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c5_pills",
+                         "time":  "Weeks",
+                         "description_key":  "C005_TL_TL_C5_PILLS",
+                         "actor_id":  "prakash",
+                         "supporting_evidence":  [
+                                                     "c502",
+                                                     "c505"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c5_diary",
+                         "time":  "Sat Night",
+                         "description_key":  "C005_TL_TL_C5_DIARY",
+                         "actor_id":  "victim_ramanathan",
+                         "supporting_evidence":  [
+                                                     "c501"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c5_call",
+                         "time":  "Sun 07:35",
+                         "description_key":  "C005_TL_TL_C5_CALL",
+                         "actor_id":  "prakash",
+                         "supporting_evidence":  [
+                                                     "c503"
+                                                 ]
+                     }
+                 ],
+    "contradictions":  [
+                           {
+                               "id":  "con_prakash_pills",
+                               "title_key":  "C005_CON_CON_PRAKASH_PILLS_T",
+                               "description_key":  "C005_CON_CON_PRAKASH_PILLS_D",
+                               "claim_a_key":  "C005_CON_CON_PRAKASH_PILLS_A",
+                               "evidence_b_key":  "C005_CON_CON_PRAKASH_PILLS_B",
+                               "required_clues":  [
+                                                      "c502",
+                                                      "c505"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_prakash_pills_post"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           },
+                           {
+                               "id":  "con_prakash_post",
+                               "title_key":  "C005_CON_CON_PRAKASH_POST_T",
+                               "description_key":  "C005_CON_CON_PRAKASH_POST_D",
+                               "claim_a_key":  "C005_CON_CON_PRAKASH_POST_A",
+                               "evidence_b_key":  "C005_CON_CON_PRAKASH_POST_B",
+                               "required_clues":  [
+                                                      "c504"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_prakash_pills_post"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           }
+                       ],
+    "evidence_connections":  [
+                                 {
+                                     "id":  "cn_silent_murder",
+                                     "clue_ids":  [
+                                                      "c501",
+                                                      "c502",
+                                                      "c505"
+                                                  ],
+                                     "note_key":  "C005_CONN_CN_SILENT_MURDER"
+                                 },
+                                 {
+                                     "id":  "cn_house_theft",
+                                     "clue_ids":  [
+                                                      "c504",
+                                                      "c505"
+                                                  ],
+                                     "note_key":  "C005_CONN_CN_HOUSE_THEFT"
+                                 }
+                             ],
+    "location_unlocks":  [
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "post_office_house",
+                                 "initial_unlocked":  true
+                             },
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "hospital",
+                                 "initial_unlocked":  true
+                             }
+                         ],
+    "accusation_requirements":  {
+                                    "required_fields":  [
+                                                            "suspect",
+                                                            "motive",
+                                                            "evidence",
+                                                            "method"
+                                                        ],
+                                    "minimum_evidence_count":  3
+                                },
+    "ending":  {
+                   "news_report_key":  "C005_NEWS_BODY",
+                   "ending_text_key":  "C005_ENDING_TXT",
+                   "news_headline_key":  "C005_NEWS_HEAD",
+                   "arrest_sequence_id":  "case_005_arrest"
+               }
+}

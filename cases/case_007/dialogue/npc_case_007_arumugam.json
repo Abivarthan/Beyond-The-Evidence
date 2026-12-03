@@ -1,0 +1,37 @@
+{
+    "npc_id":  "arumugam",
+    "name_key":  "C007_SUS_ARUMUGAM",
+    "role_key":  "C007_ROLE_ARUMUGAM",
+    "greeting_key":  "C007_DLG_ARUMUGAM_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_dance",
+                          "category":  "whereabouts",
+                          "question_key":  "C007_Q_ARUMUGAM_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C007_A_ARUMUGAM_1_1",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_arum_no_break"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c704":  {
+                                            "answer_key":  "C007_EVR_ARUMUGAM_C704",
+                                            "answer_type":  "evasive"
+                                        },
+                               "c702":  {
+                                            "answer_key":  "C007_EVR_ARUMUGAM_C702",
+                                            "answer_type":  "evasive"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

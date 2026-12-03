@@ -1,0 +1,197 @@
+keys,en,ta
+CASE_001_TITLE,"Case 1: The Missing Pages","வழக்கு 1: காணாமல் போன பக்கங்கள்"
+CASE_001_INITIAL_DESC,"Grocer Kandasamy Pillai (58) was found dead inside the storeroom of Sri Murugan Stores on Main Bazaar Road at 6:15 AM by Muthu. Inspect the shop, question suspects and witnesses, and uncover the truth.","மெயின் பஜார் சாலையில் உள்ள ஸ்ரீ முருகன் ஸ்டோர்ஸ் உரிமையாளர் கந்தசாமி பிள்ளை (58) காலை 6:15 மணிக்கு இறந்து கிடந்ததை முத்து கண்டார். கடையை ஆராய்ந்து சாட்சிகளை விசாரியுங்கள்."
+C001_VICTIM_NAME,Kandasamy Pillai,கந்தசாமி பிள்ளை
+C001_VICTIM_OCC,Owner of Sri Murugan Stores (Grocery),ஸ்ரீ முருகன் ஸ்டோர்ஸ் உரிமையாளர் (மளிகை)
+C001_VICTIM_REL,"Uncle to Senthil, tenant under Meena, buyer from Rajendran Rice Traders","செந்திலின் மாமா, மீனாவின் வாடகைதாரர், ராஜேந்திரனிடம் அரிசி வாங்குபவர்"
+C001_VICTIM_COD,Blow to the back of the head inside the storeroom,கிடங்கு அறையில் தலையின் பின்பகுதியில் பலத்த அடி
+C001_COMPLAINT_TEXT,"Inspector! Kandasamy anna is lying motionless in his storeroom—please come quickly!","இன்ஸ்பெக்டர்! கந்தசாமி அண்ணா தன் கடை கிடங்கில் அசைவற்றுக் கிடக்கிறார்—உடனே வாருங்கள்!"
+C001_HINT_1,"Hint 1: Inspect Sri Murugan Stores storeroom behind the Main Bazaar Grocery Shop in First-Person, and search the cabinets.","உதவி 1: மெயின் பஜார் மளிகைக் கடைக்குப் பின்னால் உள்ள கிடங்கை முதல்-நபர் பார்வையில் ஆய்வு செய்யுங்கள்."
+C001_HINT_2,"Hint 2: Talk to Muthu (Tea Shop), Kumar (Petrol Bunk), Revathi (Annai Medicals), and Ganesan (Temple) to review all CCTV cameras.","உதவி 2: முத்து, குமார் (பெட்ரோல் பங்க்), ரேவதி மற்றும் கணேசன் ஆகியோரிடம் பேசி CCTV காட்சிகளைப் பாருங்கள்."
+C001_HINT_3,"Hint 3: Confront Senthil after talking to Kavitha or checking Annai Medicals CCTV, then compare Rajendran's claims with the phone and petrol bunk logs.","உதவி 3: கவிதா அல்லது அன்னை மெடிக்கல்ஸ் CCTV கொண்டு செந்திலிடம் கேளுங்கள்; ராஜேந்திரனின் கூற்றை தொலைபேசி மற்றும் பெட்ரோல் பங்க் பதிவுகளுடன் ஒப்பிடுங்கள்."
+C001_SUS_SENTHIL,Senthil Kumar,செந்தில் குமார்
+C001_SUS_SENTHIL_PERS,Nervous shop manager; speaks quickly and avoids eye contact,பதற்றமான கடை மேலாளர்; அவசரமாகப் பேசுகிறார்
+C001_SUS_SENTHIL_REL,Nephew and manager at Sri Murugan Stores,கந்தசாமியின் மருமகன் மற்றும் கடை மேலாளர்
+C001_SUS_SENTHIL_ALIBI,Claims he locked up and went straight home at 8:35 PM.,இரவு 8:35க்கு கடையைப் பூட்டி நேராக வீட்டிற்குச் சென்றதாகக் கூறுகிறார்.
+C001_SUS_SENTHIL_ROUTINE,Handles daily counter cash and closes up at night,தினசரி பணப் பெட்டி மற்றும் இரவு கடை பூட்டும் பணி
+C001_SUS_MEENA,Meenakshi "Meena" Sundaram,மீனாட்சி "மீனா" சுந்தரம்
+C001_SUS_MEENA_PERS,Sharp-spoken landlord who values dignity and status,கண்டிப்பான நில உரிமையாளர்; மரியாதையைப் பெரிதாக நினைப்பவர்
+C001_SUS_MEENA_REL,Building owner renting the shop space to Kandasamy,கடைக் கட்டிடத்தின் உரிமையாளர்
+C001_SUS_MEENA_ALIBI,Claims she never visited the shop that evening and was at the Temple.,மாலை கடைக்கு வரவே இல்லை எனவும் கோவிலில் இருந்ததாகவும் கூறுகிறார்.
+C001_SUS_MEENA_ROUTINE,Collects monthly rent and attends evening temple poojas,மாத வாடகை வசூல் மற்றும் மாலை கோவில் பூஜை
+C001_SUS_RAJENDRAN,Rajendran,ராஜேந்திரன்
+C001_SUS_RAJ_PERS,Proud wholesale trader; formal until pressed with facts,பெருமை மிகு அரிசி மொத்த வியாபாரி; ஆதாரம் காட்டினால் தடுமாறுபவர்
+C001_SUS_RAJ_REL,Wholesale supplier (Rajendran Rice Traders),அரிசி மொத்த விற்பனையாளர் (ராஜேந்திரன் ரைஸ் டிரேடர்ஸ்)
+C001_SUS_RAJ_ALIBI,"Claims he last spoke Monday and never entered Velanur on Wednesday night.","திங்கள் அன்றே கடைசியாகப் பேசியதாகவும் புதன் இரவு வேலனூருக்கே வரவில்லை என்றும் கூறுகிறார்."
+C001_SUS_RAJ_ROUTINE,Drives a white wholesale rice delivery truck around district bazaars,வெள்ளை நிற அரிசி சரக்கு லாரியில் விநியோகம் செய்பவர்
+C001_SUS_GOPI,Gopi,கோபி
+C001_SUS_GOPI_PERS,Anxious 19-year-old helper; talks in rushed sentences,பதற்றம் மிகுந்த 19 வயது உதவியாளர்; வேகமாகப் பேசுகிறார்
+C001_SUS_GOPI_REL,Part-time assistant at Sri Murugan Stores,கடையின் பகுதி நேர உதவியாளர்
+C001_SUS_GOPI_ALIBI,Claims he went to the evening cinema show with two friends.,நண்பர்களுடன் இரவு சினிமாவுக்குச் சென்றதாகக் கூறுகிறார்.
+C001_SUS_GOPI_ROUTINE,Stacks rice sacks in the afternoon and leaves before night,மதியம் மூட்டை அடுக்கும் பணி செய்துவிட்டு மாலை செல்வார்
+C001_WIT_MUTHU,Muthu,முத்து
+C001_WIT_MUTHU_PERS,Observant tea master who watches Bazaar Road from dawn till night,விடியற்காலை முதல் இரவு வரை பஜார் சாலையைக் கவனிக்கும் தேநீர் கடைக்காரர்
+C001_WIT_MUTHU_REL,Owner of Namma Tea Kadai opposite Sri Murugan Stores,நம்ம தேநீர் கடை உரிமையாளர் (கடைக்கு எதிரே)
+C001_WIT_MUTHU_ALIBI,Served evening tea customers and walked past at 6:15 AM,மாலை தேநீர் வியாபாரம் செய்து காலை 6:15க்கு சடலத்தைக் கண்டார்
+C001_WIT_REVATHI,Revathi,ரேவதி
+C001_WIT_REVATHI_PERS,Calm medical shop owner with street camera access,அமைதியான மருந்தக உரிமையாளர்
+C001_WIT_REVATHI_REL,Owner of Annai Medicals along Main Bazaar Road,அன்னை மெடிக்கல்ஸ் உரிமையாளர்
+C001_WIT_REVATHI_ALIBI,Closed pharmacy at 8:45 PM,இரவு 8:45க்கு மருந்தகத்தை மூடினார்
+C001_WIT_KUMAR,Kumar,குமார்
+C001_WIT_KUMAR_PERS,Sharp night-shift pump attendant who notices truck number plates,லாரி எண்களைக் கூர்ந்து கவனிக்கும் இரவு பெட்ரோல் பங்க் ஊழியர்
+C001_WIT_KUMAR_REL,Night attendant at Velanur Entry Petrol Bunk,வேலனூர் நுழைவு பெட்ரோல் பங்க் ஊழியர்
+C001_WIT_KUMAR_ALIBI,On duty at the fuel pump all evening,மாலை முழுவதும் பெட்ரோல் பங்க் பணியில் இருந்தார்
+C001_WIT_GANESAN,Ganesan,கணேசன்
+C001_WIT_GANESAN_PERS,Dedicated temple committee elder,கோவில் நிர்வாகக் குழு மூத்த உறுப்பினர்
+C001_WIT_GANESAN_REL,Temple Committee Member who manages evening pooja CCTV,கோவில் குழு உறுப்பினர் (பூஜை மற்றும் CCTV பொறுப்பு)
+C001_WIT_GANESAN_ALIBI,At Velanur Temple all evening for Wednesday pooja,புதன் மாலை கோவில் பூஜையில் இருந்தார்
+C001_WIT_PERUMAL,Perumal,பெருமாள்
+C001_WIT_PERUMAL_PERS,Tight-lipped Bus Stand moneylender until names are brought up,பேருந்து நிலைய வட்டி வியாபாரி; சுருக்கமாகப் பேசுபவர்
+C001_WIT_PERUMAL_REL,Moneylender operating near Velanur Bus Stand,வேலனூர் பேருந்து நிலையம் அருகே வட்டித் தொழில் செய்பவர்
+C001_WIT_PERUMAL_ALIBI,Collecting nightly repayments at the Bus Stand till 9:30 PM,இரவு 9:30 வரை பேருந்து நிலையத்தில் வசூல் செய்தார்
+C001_WIT_KAVITHA,Kavitha,கவிதா
+C001_WIT_KAVITHA_PERS,Worried wife of Senthil who tells the honest timing,சரியான நேரத்தை உண்மையாகக் கூறும் செந்திலின் மனைவி
+C001_WIT_KAVITHA_REL,Senthil Kumar's wife,செந்தில் குமாரின் மனைவி
+C001_WIT_KAVITHA_ALIBI,At home waiting for Senthil until 9:45 PM,இரவு 9:45 வரை வீட்டில் செந்திலுக்காகக் காத்திருந்தார்
+LOC_C001_TEA_SHOP,Namma Tea Kadai (Bazaar Road),நம்ம தேநீர் கடை (பஜார் சாலை)
+LOC_C001_MEDICAL,Annai Medicals (Bazaar Road),அன்னை மெடிக்கல்ஸ் (பஜார் சாலை)
+LOC_C001_PETROL,Velanur Petrol Bunk,வேலனூர் பெட்ரோல் பங்க்
+LOC_HOUSE1,House 1 (Senthil & Kavitha),வீடு 1 (செந்தில் & கவிதா)
+LOC_HOUSE2,House 2 (Meena Residence),வீடு 2 (மீனா இல்லம்)
+LOC_HARDWARE,Main Bazaar Hardware Side,மெயின் பஜார் ஹார்டுவேர் பக்கம்
+C001_C101_NAME,c101: Body & Back-of-Head Wound,c101: உடல் மற்றும் பின்னந்தலைக் காயம்
+C001_C101_DESC,"Kandasamy Pillai lies beside spilled rice sacks; fatal blunt trauma to the back of his head matches a heavy round object (~8:50-9:30 PM).","சிதறிய அரிசி மூட்டைகளுக்கு அருகே கந்தசாமி பிள்ளை கிடக்கிறார்; தலையின் பின்பகுதியில் கனமான பொருளால் ஏற்பட்ட காயம் (இரவு 8:50-9:30)."
+C001_C102_NAME,c102: Wiped 5 kg Iron Weight (Optional),c102: துடைக்கப்பட்ட 5 கிலோ எடைக் கல் (விருப்பத் தடயம்)
+C001_C102_DESC,"The 5 kg iron weighing weight from the counter scale set was wiped clean and tossed behind empty gunny bags.","கவுண்டர் தராசில் இருக்க வேண்டிய 5 கிலோ இரும்புக் கல் துடைக்கப்பட்டு சாக்குகளுக்குப் பின்னால் கிடந்தது."
+C001_C103_NAME,c103: Stock Ledger with Missing Pages,c103: பக்கங்கள் கிழிக்கப்பட்ட சரக்கு கணக்குப் புத்தகம்
+C001_C103_DESC,"Two weighing inspection pages are freshly torn out of the shop's stock ledger right after Monday's entry.","திங்கள் பதிவுக்குப் பின்னால் உள்ள இரண்டு எடைச் சரிபார்ப்பு பக்கங்கள் கிழிக்கப்பட்டுள்ளன."
+C001_C104_NAME,c104: Wavy-Tread Boot Print in Rice Dust,c104: அரிசித் தூளில் அலை வடிவ காலணித் தடம்
+C001_C104_DESC,"Clear wavy-tread boot impression in spilled rice flour inside the storeroom—matches sturdy wholesale market boots.","கிடங்கு அரிசித் தூளில் தெளிவான அலை வடிவ காலணித் தடம் பதிந்துள்ளது—வியாபாரிகள் அணியும் காலணி போன்றது."
+C001_C105_NAME,c105: Victim's Phone Call Log (8:42 PM),c105: பாதிக்கப்பட்டவரின் தொலைபேசி அழைப்புப் பதிவு (8:42 PM)
+C001_C105_DESC,"Kandasamy's phone shows an incoming 2-minute call from 'Rajendran Rice Traders' at 8:42 PM Wednesday.","புதன் இரவு 8:42 மணிக்கு 'ராஜேந்திரன் ரைஸ் டிரேடர்ஸ்' எண்ணிலிருந்து 2 நிமிட அழைப்பு வந்துள்ளது."
+C001_C106_NAME,c106: Phone Photo (46.2 kg 'RR' Rice Sack),c106: தொலைபேசி புகைப்படம் (46.2 கிலோ 'RR' மூட்டை)
+C001_C106_DESC,"Hidden in Kandasamy's phone gallery: a Monday photo of a '50 kg' rice sack stamped 'RR' reading only 46.2 kg on the digital scale.","தொலைபேசி கேலரியில் 'RR' முத்திரையிட்ட 50 கிலோ அரிசி மூட்டை 46.2 கிலோ மட்டுமே காட்டும் திங்கள் புகைப்படம்."
+C001_C107_NAME,c107: Rent Dispute Notice (Optional),c107: வாடகைத் தகராறு கடிதம் (விருப்பத் தடயம்)
+C001_C107_DESC,"A stern draft letter from landlord Meena threatening rent hike or building sale.","வாடகை உயர்வு மற்றும் கட்டிட விற்பனை குறித்து மீனா எழுதிய கடிதம்."
+C001_C108_NAME,c108: Cashbook Shortage Note Rs. 38000 (Optional),c108: பணப் பதிவேடு குறைவு ரூ.38000 (விருப்பத் தடயம்)
+C001_C108_DESC,"Pencil tally inside Senthil's desk drawer noting Rs. 38,000 missing from the store till.","கடைப் பணப்பெட்டியில் ரூ. 38,000 குறைவதைக் காட்டும் குறிப்பு."
+C001_C109_NAME,c109: Fresh Blue Stencil Ink on Storeroom Handle,c109: கிடங்கு கைப்பிடியில் புதிய நீல ஸ்டென்சில் மை
+C001_C109_DESC,"Smudge of fresh blue sack-marking stencil ink left on the inside of the storeroom door handle.","அரிசி மூட்டைகளுக்கு முத்திரையிடும் புதிய நீல மை கிடங்கு கதவு கைப்பிடியில் ஒட்டியுள்ளது."
+C001_C110_NAME,c110: Tea Shop CCTV (White Truck in Lane),c110: தேநீர் கடை CCTV (சந்தில் வெள்ளை லாரி)
+C001_C110_DESC,"8:52 PM truck enters Sri Murugan lane; 8:58-9:20 power cut gap; 9:27 PM same white truck speeds back out.","8:52க்கு வெள்ளை லாரி சந்துக்குள் நுழைகிறது; 8:58-9:20 மின்தடை இடைவெளி; 9:27க்கு வெளியேறுகிறது."
+C001_C111_NAME,c111: Annai Medicals CCTV (8:35 PM Bag),c111: அன்னை மெடிக்கல்ஸ் CCTV (8:35 பையுடன் செந்தில்)
+C001_C111_DESC,"Glare over the pavement shows Senthil hurrying away with a bulky cloth bag at 8:35 PM.","8:35க்கு செந்தில் ஒரு பெரிய பையுடன் அவசரமாக நடந்து செல்வது மங்கலாகத் தெரிகிறது."
+C001_C112_NAME,c112: Perumal's Receipt (9:05 PM Bus Stand),c112: பெருமாள் கடன் ரசீது (இரவு 9:05 பேருந்து நிலையம்)
+C001_C112_DESC,"Signed repayment slip timed 9:05 PM Wednesday at Velanur Bus Stand: Senthil Kumar repaid Rs. 12,000 inside his bag.","புதன் இரவு 9:05 மணிக்கு பேருந்து நிலையத்தில் செந்தில் ரூ.12,000 திரும்பச் செலுத்தியதற்கான கையெழுத்திட்ட ரசீது."
+C001_C113_NAME,c113: Petrol Bunk CCTV & Fuel Receipt (8:38 & 9:41 PM),c113: பெட்ரோல் பங்க் CCTV & ரசீது (8:38 & 9:41 PM)
+C001_C113_DESC,"Rajendran's 'RR' rice truck entered Velanur at 8:38 PM, and Rajendran himself paid for diesel at 9:41 PM.","ராஜேந்திரனின் லாரி 8:38க்கு ஊருக்குள் நுழைந்ததும் 9:41க்கு அவரே டீசல் வாங்கிப் பணம் செலுத்திய ரசீதும்."
+C001_C114_NAME,c114: Temple CCTV (Meena Leading Pooja 9:10 PM),c114: கோவில் CCTV (இரவு 9:10 மீனா பூஜை)
+C001_C114_DESC,"Clear temple courtyard recording shows Meena standing by the sanctum lamp at 9:10 PM Wednesday.","புதன் இரவு 9:10 மணிக்கு மீனா கோவில் பூஜையில் இருப்பது தெளிவாகப் பதிவாகியுள்ளது."
+C001_C115_NAME,c115: Green Glass Bangle Piece at Doorstep,c115: வாசலில் பச்சைக் கண்ணாடி வளையல் துண்டு
+C001_C115_DESC,"Broken green glass bangle piece caught near the Sri Murugan Stores steps—matches Meena's 6:00 PM visit.","கடை வாசலில் கிடைத்த உடைந்த பச்சை வளையல் துண்டு—மாலை 6 மணி வருகையைக் குறிக்கிறது."
+C001_MUTHU_SUPPLIER_NAME,Muthu's Statement: Cheating Supplier Threat,முத்து வாக்குமூலம்: ஏமாற்றும் சப்ளையர் எச்சரிக்கை
+C001_MUTHU_SUPPLIER_DESC,"Muthu heard Kandasamy tell a supplier earlier that day he would report 'short-weight sacks' to the Traders' Association.","அன்று பகலில் 'குறைந்த எடை மூட்டைகள்' குறித்து வியாபாரிகள் சங்கத்தில் புகார் செய்வேன் என கந்தசாமி கூறியதை முத்து கேட்டார்."
+C001_CAM_TEA_NAME,Namma Tea Kadai Cam,நம்ம தேநீர் கடை கேமரா
+C001_CAM_TEA_2020,"20:20: Kandasamy Pillai wipes down the outer counter, alive and well before closing.","20:20: கந்தசாமி பிள்ளை நலமுடன் கடையின் வெளிப்புறத்தைத் துடைக்கிறார்."
+C001_CAM_TEA_GAP,Power cut wiped 8:58-9:20 PM frames,8:58-9:20 மின்தடையால் காட்சி இல்லை
+C001_CAM_TEA_2052,"20:52: A white rice truck backs into the lane beside Sri Murugan Stores before the 8:58 PM power cut.","20:52: 8:58 மின்தடைக்கு முன் வெள்ளை அரிசி லாரி கடை சந்துக்குள் நுழைகிறது."
+C001_CAM_TEA_2127,"21:27: Power returns and the same white truck speeds out of the dark lane toward Main Road.","21:27: மின்சாரம் வந்ததும் அதே வெள்ளை லாரி வேகமாக வெளியே செல்கிறது."
+C001_CAM_MED_NAME,Annai Medicals Street Cam,அன்னை மெடிக்கல்ஸ் தெரு கேமரா
+C001_CAM_MED_NOTE,Low light glare—verify bag contents before judging,மங்கலான ஒளி—முடிவெடுக்கும் முன் பையில் என்ன இருந்தது எனச் சரிபார்க்கவும்
+C001_CAM_MED_2035,"20:35: Senthil walks briskly past Annai Medicals carrying a heavy folded bag toward Bus Stand Road.","20:35: செந்தில் ஒரு கனமான துணிப் பையுடன் வேகமாகப் பேருந்து நிலையம் பக்கம் செல்கிறார்."
+C001_CAM_PETROL_NAME,Town Entry Petrol Bunk Cam,ஊர் நுழைவு பெட்ரோல் பங்க் கேமரா
+C001_CAM_PETROL_2038,"20:38: 'RR Rice Traders' truck enters Velanur past Kumar's pump.","20:38: 'RR ரைஸ் டிரேடர்ஸ்' லாரி வேலனூருக்குள் நுழைகிறது."
+C001_CAM_PETROL_2141,"21:41: Rajendran steps down from the truck cabin and pays cash for diesel; fuel slip #884 printed.","21:41: ராஜேந்திரன் லாரியிலிருந்து இறங்கி டீசல் போட்டு ரசீது #884 பெறுகிறார்."
+C001_CAM_TEMPLE_NAME,Velanur Temple Courtyard Cam,வேலனூர் கோவில் முற்றம் கேமரா
+C001_CAM_TEMPLE_2110,"21:10: Meenakshi Sundaram stands visibly at the front of the Wednesday evening pooja crowd.","21:10: புதன் மாலை பூஜை கூட்டத்தின் முன்னால் மீனாட்சி சுந்தரம் நிற்கிறார்."
+C001_CAM_BUS_BROKEN_NAME,Bus Stand Junction Cam,பேருந்து நிலைய சந்திப்பு கேமரா
+C001_CAM_BUS_BROKEN_DESC,"Camera unit broken all week—no footage available.","கேமரா பழுதடைந்துள்ளது—பதிவு எதுவும் இல்லை."
+C001_MOTIVE_RICE,To stop Kandasamy exposing short-weight 46 kg 'RR' rice sacks,46 கிலோ எடைக் குறைவு அரிசி மூட்டைகளை வெளிப்படுத்தாமல் தடுக்க
+C001_MOTIVE_TILL,To hide Rs. 38000 missing from the store till,கடைப் பணப்பெட்டியில் ரூ.38000 குறைந்ததை மறைக்க
+C001_MOTIVE_RENT,Dispute over shop rent and secret building sale,கடை வாடகை மற்றும் கட்டிட விற்பனைத் தகராறு
+C001_MOTIVE_SCOLD,Anger over a harsh scolding for stacking sacks wrongly,மூட்டை அடுக்கியதில் திட்டிய கோபம்
+C001_METHOD_WEIGHT,Struck from behind with the 5 kg counter iron weight,5 கிலோ இரும்பு தராசுக் கல்லால் பின்பக்கமாகத் தாக்குதல்
+C001_METHOD_POISON,Poisoned evening tea from across the street,எதிர் கடை தேநீரில் விஷம் கலத்தல்
+C001_METHOD_SHELF,Pushed into heavy storeroom grain shelves,கிடங்கு அரிசி அலமாரி மீது தள்ளிவிடுதல்
+C001_TL_MEENA_VISIT,Meena visits the shop briefly about rent (leaves 6:20 PM).,வாடகை குறித்து மீனா கடைக்கு வந்து 6:20க்குச் செல்கிறார்.
+C001_TL_ALIVE,Kandasamy Pillai is seen alive outside Sri Murugan Stores.,கந்தசாமி பிள்ளை கடையின் வெளியே நலமுடன் காணப்படுகிறார்.
+C001_TL_SENTHIL_LEAVE,Senthil locks front shutter and leaves with a bag.,செந்தில் கடையை மூடி ஒரு பையுடன் கிளம்புகிறார்.
+C001_TL_TRUCK_TOWN,Rajendran's rice truck enters Velanur past Petrol Bunk.,ராஜேந்திரனின் லாரி பெட்ரோல் பங்க் வழியாக ஊருக்குள் நுழைகிறது.
+C001_TL_RAJ_CALL,Rajendran phones Kandasamy for 2 minutes.,ராஜேந்திரன் கந்தசாமிக்கு 2 நிமிடம் தொலைபேசியில் பேசுகிறார்.
+C001_TL_TRUCK_LANE,White delivery truck parks in the lane before the power cut.,மின்தடைக்கு முன் வெள்ளை லாரி கடை சந்தில் நிற்கிறது.
+C001_TL_MURDER,Kandasamy Pillai is struck in the storeroom during the lane blackout.,சந்து மின்தடையின் போது கிடங்கில் கந்தசாமி தாக்கப்படுகிறார்.
+C001_TL_PERUMAL,Senthil pays moneylender Perumal at Velanur Bus Stand.,பேருந்து நிலையத்தில் செந்தில் பெருமாளுக்குக் கடன் அடைக்கிறார்.
+C001_TL_TEMPLE,Meena leads evening pooja at Velanur Temple.,வேலனூர் கோவில் பூஜையில் மீனா பங்கேற்கிறார்.
+C001_TL_TRUCK_LEAVE,White rice truck exits the lane after lights return.,மின்சாரம் வந்தபின் வெள்ளை லாரி சந்து விட்டுச் செல்கிறது.
+C001_TL_FUEL,Rajendran buys diesel at Kumar's Petrol Bunk.,குமாரின் பெட்ரோல் பங்கில் ராஜேந்திரன் டீசல் வாங்குகிறார்.
+C001_CONTRA_RAJ_TOWN_TITLE,Rajendran Town Entry Conflict,ராஜேந்திரன் ஊருக்குள் வந்த முரண்பாடு
+C001_CONTRA_RAJ_TOWN_DESC,Claimed he never entered Velanur conflicts with 8:38/9:41 PM Petrol Bunk records.,வேலனூர் வரவில்லை என்ற கூற்று 8:38/9:41 பெட்ரோல் பங்க் ஆதாரத்துடன் முரண்படுகிறது.
+C001_CONTRA_RAJ_CALL_TITLE,Last Phone Call Conflict,கடைசி தொலைபேசி அழைப்பு முரண்பாடு
+C001_CONTRA_RAJ_CALL_DESC,Claimed last call was Monday conflicts with 8:42 PM Wednesday call log.,திங்கள் அன்றே பேசினேன் என்ற கூற்று புதன் 8:42 அழைப்புடன் முரண்படுகிறது.
+C001_CONTRA_SEN_TITLE,Senthil Arrival Time Conflict,செந்தில் வீடு திரும்பிய நேர முரண்பாடு
+C001_CONTRA_SEN_DESC,Claimed straight home at 8:35 conflicts with Kavitha (9:45) and CCTV bag.,8:35க்கு நேராக வீடு சென்றேன் என்ற கூற்று கவிதா (9:45) மற்றும் CCTV உடன் முரண்படுகிறது.
+C001_CONTRA_MEENA_TITLE,Meena Shop Visit Conflict,மீனா கடை வருகை முரண்பாடு
+C001_CONTRA_MEENA_DESC,Claimed she did not visit conflicts with Muthu's 6 PM sighting and bangle piece.,கடைக்கு வரவில்லை என்ற கூற்று முத்துவின் சாட்சியம் & வளையல் துண்டுடன் முரண்படுகிறது.
+C001_CONN_LEDGER_PHOTO,"Missing weighing pages and the 46.2 kg 'RR' phone photo reveal why Rajendran targeted the ledger.","கிழிக்கப்பட்ட பக்கங்களும் 46.2 கிலோ 'RR' புகைப்படமும் ஏன் கணக்குப் புத்தகம் கிழிக்கப்பட்டது என்பதைக் காட்டுகின்றன."
+C001_CONN_TRUCK_BUNK,"Tea shop lane truck timings (8:52-9:27) fit inside Rajendran's 8:38 entry and 9:41 bunk refueling.","தேநீர் கடை லாரி நேரம் (8:52-9:27) ராஜேந்திரனின் 8:38 வருகை மற்றும் 9:41 டீசல் நேரத்திற்குள் சரியாகப் பொருந்துகிறது."
+C001_CONN_INK_BOOTS,Blue sack-marking stencil ink and wavy-tread boots both match wholesale rice deliveries.,நீல ஸ்டென்சில் மையும் அலை வடிவ காலணியும் அரிசி மொத்த வியாபாரத்துடன் பொருந்துகின்றன.
+C001_ENDING_TEXT,"Confronted with Kumar's 9:41 PM fuel receipt and the blue stencil ink on the storeroom handle, Rajendran broke down and confessed to striking Kandasamy over the short-weight rice exposure.","9:41 டீசல் ரசீது மற்றும் கிடங்கு கைப்பிடி நீல மையைக் காட்டியதும் ராஜேந்திரன் குற்றத்தை ஒப்புக்கொண்டார்."
+C001_NEWS_HEADLINE,"VELANUR BREAKING NEWS: Rice Trader Arrested in Grocer's Murder","வேலனூர் முக்கிய செய்தி: மளிகை வியாபாரி கொலை வழக்கில் அரிசி வியாபாரி கைது"
+C001_NEWS_BODY,"{arrested} of Rajendran Rice Traders has been arrested by Inspector Police Head Officer in the murder of {victim} at Sri Murugan Stores. Investigation uncovered short-weight rice records, petrol bunk fuel logs, and storeroom stencil ink.","ஸ்ரீ முருகன் ஸ்டோர்ஸ் உரிமையாளர் {victim} கொலை வழக்கில் ராஜேந்திரன் ரைஸ் டிரேடர்ஸ் உரிமையாளர் {arrested} கைது செய்யப்பட்டார். எடை மோசடி, பெட்ரோல் பங்க் ஆதாரம் மற்றும் நீல மை தடயங்கள் வழக்கைத் தீர்த்தன."
+C001_ROLE_RAJENDRAN,Rice Wholesaler,அரிசி மொத்த வியாபாரி
+C001_ROLE_SENTHIL,Shop Manager,கடை மேலாளர்
+C001_ROLE_MEENA,Building Landlord,கட்டிட உரிமையாளர்
+C001_ROLE_GOPI,Shop Assistant,கடை உதவியாளர்
+C001_ROLE_MUTHU,Tea Stall Owner,தேநீர் கடை உரிமையாளர்
+C001_ROLE_REVATHI,Annai Medicals Owner,அன்னை மெடிக்கல்ஸ் உரிமையாளர்
+C001_ROLE_KUMAR,Petrol Bunk Attendant,பெட்ரோல் பங்க் ஊழியர்
+C001_ROLE_GANESAN,Temple Committee Member,கோவில் குழு உறுப்பினர்
+C001_ROLE_PERUMAL,Bus Stand Moneylender,பேருந்து நிலைய வட்டி வியாபாரி
+C001_ROLE_KAVITHA,Senthil's Wife,செந்திலின் மனைவி
+C001_DLG_RAJ_GREET,"Ah, Inspector. My lorries are stacked with grain orders—surely this won't take long.","வணக்கம் இன்ஸ்பெக்டர். சரக்கு அனுப்பும் வேலை அதிகம் உள்ளது—சீக்கிரம் கேளுங்கள்."
+C001_A_RAJ_ALIBI,"Wednesday night? I never even entered Velanur! I stayed back at the town-border mill till midnight.","புதன் இரவு நான் வேலனூருக்கே வரவில்லை! நள்ளிரவு வரை ஆலையில் இருந்தேன்."
+C001_A_RAJ_WHERE_STAMMER,"Er—Wait, I only stopped briefly on the bypass edge to top up fuel... surely that proves nothing about Main Bazaar!","அது... பைபாஸ் ஓரத்தில் டீசல் போட மட்டும் நின்றேன்—பஜார் சாலைக்கு வரவில்லை!"
+C001_A_RAJ_MONDAY,"Last time I spoke to Kandasamy was Monday morning by phone. Not a word on Wednesday.","கந்தசாமியிடம் கடைசியாக திங்கள் காலையில் தான் பேசினேன். புதன் அன்று பேசவே இல்லை."
+C001_A_RAJ_HONEST_TRADE,"Every single RR Rice sack leaves my godown at 50 kg crisp. Anyone saying otherwise is confused.","எங்கள் RR மூட்டைகள் அனைத்தும் சரியாக 50 கிலோ இருக்கும். தவறாகச் சொல்பவர்கள் குழம்பிவிட்டார்கள்."
+C001_A_RAJ_SACKS_EXCUSE,"Moisture weight loss happens in transit! Why would Kandasamy photograph a single sack—I have nothing to fear!","வெயிலில் ஈரப்பதம் குறைந்திருக்கும்! ஒரு புகைப்படத்திற்குப் பயப்பட எனக்கு அவசியமில்லை!"
+C001_EV_RAJ_FUEL,"Alright, fine—I bought diesel at 9:41 PM on my way past, Inspector. That still doesn't put me inside his storeroom!","சரி, 9:41க்கு டீசல் வாங்கியது உண்மைதான். ஆனால் அது நான் கிடங்கிற்குள் சென்றதை நிரூபிக்காது!"
+C001_EV_RAJ_CALL,"Oh—that 8:42 PM ring? Just a routine dial about Thursday bag prices, slipped my mind.","ஓ—அந்த 8:42 அழைப்பா? சாதாரண விலை விவரம் பேசினேன், மறந்துவிட்டேன்."
+C001_EV_RAJ_PHOTO,"Where did he get that scale photo?! His digital scale must have needed calibration!","அந்த எடைப் புகைப்படம் அவருக்கு எப்படி கிடைத்தது?! அவர் தராசுதான் பழுதாக இருந்திருக்கும்!"
+C001_EV_RAJ_INK,"Blue stencil ink?! Lots of mills use blue ink, Inspector—check someone else's hands!","நீல ஸ்டென்சில் மையா?! பல ஆலைகள் நீல மை பயன்படுத்துகின்றன!"
+C001_EV_RAJ_BOOTS,"Half the market drivers wear wavy-sole boots during monsoon.","சந்தையில் பாதி லாரி ஓட்டுநர்கள் அலை வடிவ காலணி அணிவார்கள்."
+C001_DLG_SEN_GREET,"Inspector... sir... I didn't touch Kandasamy mama! Please believe me.","இன்ஸ்பெக்டர் சார்... நான் மாமாவை ஒன்றும் செய்யவில்லை! தயவுசெய்து நம்புங்கள்."
+C001_A_SEN_ALIBI,"I shut the front grill at 8:35 PM sharp and walked straight home to Kavitha.","8:35க்கு கடையை மூடிவிட்டு நேராக கவிதாவிடம் வீட்டிற்குச் சென்றுவிட்டேன்."
+C001_A_SEN_ADMIT_PERUMAL,"Okay, okay—I didn't go straight home! I hid an old cash shortage and rushed to Bus Stand at 9:05 PM to repay moneylender Perumal from that bag!","சரி சொல்கிறேன்—நான் நேராக வீட்டுக்குப் போகவில்லை! 9:05க்கு பேருந்து நிலையத்தில் பெருமாளிடம் கடன் திருப்பித் தரப் பையில் பணம் எடுத்துச் சென்றேன்!"
+C001_A_SEN_TILL_HIDE,"Store accounts were totally balanced, sir... maybe just minor petty change.","கடை கணக்குகள் சரியாகவே இருந்தன சார்... பெரிய குறை எதுவும் இல்லை."
+C001_A_SEN_TILL_CONFESS,"Yes, I borrowed Rs. 38,000 over months to clear my loan—that is why I slipped away to Perumal at 9:05 instead of facing mama.","ஆமாம், என் கடனை அடைக்க 38,000 ரூபாய் எடுத்திருந்தேன்—அதைக் கட்டத்தான் 9:05க்கு பெருமாளிடம் ஓடினேன்."
+C001_A_SEN_DISPUTE,"Gopi got scolded for stacking flour over rice, and auntie Meena fought about rent last week—that is all I know.","கோபி மூட்டை மாற்றி அடுக்கியதற்கு திட்டு வாங்கினார்; மீனா அம்மா வாடகை பேசினார்."
+C001_EV_SEN_BAG,"Fine—you caught my bag on the medical shop camera! Inside it were rolled notes for Perumal at the Bus Stand—ask him for my 9:05 PM slip!","சரி, அன்னை மெடிக்கல்ஸ் கேமராவில் பார்த்த பையில் பெருமாளுக்குத் தர பணம் இருந்தது—அவரிடம் 9:05 ரசீதைக் கேளுங்கள்!"
+C001_A_SEN_POSTSOLVE,"Thank you for checking Perumal's slip properly, Inspector. I will pay back every rupee to the family.","பெருமாளின் ரசீதைச் சரியாகச் சரிபார்த்ததற்கு நன்றி இன்ஸ்பெக்டர்."
+C001_DLG_MEENA_GREET,"Inspector. I am a respectable property owner here—make your questions brief.","இன்ஸ்பெக்டர். நான் இந்த ஊரில் மரியாதைக்குரிய வீட்டு உரிமையாளர்—சுருக்கமாகக் கேளுங்கள்."
+C001_A_MEENA_NEVER,"I have not stepped near Sri Murugan Stores all week. Whatever happened had nothing to do with me.","இந்த வாரம் முழுவதும் நான் ஸ்ரீ முருகன் ஸ்டோர்ஸ் பக்கமே போகவில்லை."
+C001_A_MEENA_6PM_ADMIT,"Very well—I stopped by at 6:00 PM till 6:20 to discuss raising rent, nothing more! At 9:10 PM I was leading pooja at Velanur Temple—ask Ganesan.","சரி, மாலை 6:00 முதல் 6:20 வரை வாடகை பேச மட்டும் சென்றேன்! இரவு 9:10க்கு கோவில் பூஜையில் இருந்தேன்—கணேசனைக் கேளுங்கள்."
+C001_A_MEENA_RENT_TALK,"Tenants always complain when a building owner plans her future. That is civil business, not murder.","வாடகைதாரர்கள் எப்போதும் புகார் சொல்வார்கள். அது சொத்து விவகாரம், கொலை அல்ல."
+C001_EV_MEENA_BANGLE,"Yes, that green glass piece broke off at 6:00 PM—not at night! Check Ganesan's Temple CCTV at 9:10 PM.","ஆமாம், அந்த வளையல் மாலை 6 மணிக்கு உடைந்தது! இரவு 9:10 கோவில் CCTV-ஐப் பாருங்கள்."
+C001_EV_MEENA_LETTER,"Sending a formal rent notice is my legal right—check my alibi at the temple before accusing me!","வாடகை நோட்டீஸ் அனுப்புவது என் உரிமை—முதலில் கோவில் சாட்சியைச் சரிபாருங்கள்!"
+C001_DLG_GOPI_GREET,"S-Sir, please don't arrest me! I only work after college hours stocking shelves!","சா-சார், என்னைக் கைது செய்யாதீங்க! நான் பகுதி நேரமாக மூட்டை அடுக்க மட்டுமே வருகிறேன்!"
+C001_A_GOPI_CINEMA,"Right after 7:30 PM I caught the 8:00-10:45 night show at Velanur Talkies with my friends Karthik and Mani! Here—look at my torn theatre ticket stub #412!","இரவு 7:30க்குக் கிளம்பி நண்பர்கள் கார்த்திக் மற்றும் மணியுடன் 8 மணி சினிமாவுக்குப் போனேன்! இதோ என் சினிமா டிக்கெட் துண்டு #412!"
+C001_A_GOPI_SCOLDING,"Uncle scolded me Tuesday on WhatsApp because two sugar sacks tore—I was upset, yes, not crazy enough to hurt him!","சர்க்கரை மூட்டை கிழிந்ததற்கு மாமா திட்டினார்—வருத்தம்தான், ஆனால் நான் கொலை செய்யவில்லை!"
+C001_EV_GOPI_DEF,"I don't even carry keys to the storeroom after 7:30 PM, Inspector—ask Karthik or Muthu anna!","இரவு 7:30க்கு மேல் கிடங்கு சாவி என்னிடம் இருக்காது சார்!"
+C001_DLG_MUTHU_GREET,"Terrible morning, Inspector. Keep my tea shop camera open for you anytime.","கொடுமையான காலை இன்ஸ்பெக்டர். என் கடை கேமராவை எப்போது வேண்டுமானாலும் பாருங்கள்."
+C001_A_MUTHU_SUPPLIER,"Around noon, Kandasamy shouted on his phone about a 'cheating supplier stealing weight on 50 kg rice sacks' and threatened to inform the Traders' Association!","மதியம் கந்தசாமி '50 கிலோ மூட்டையில் எடை குறைத்து ஏமாற்றும் சப்ளையர்' பற்றி வியாபாரிகள் சங்கத்தில் புகார் செய்வேன் எனக் கோபமாகப் பேசினார்!"
+C001_A_MUTHU_SAW_MEENA,"I saw Meena madam walk out of Sri Murugan Stores around 6:20 PM rubbing her wrist after a heated talk. And my tea cam caught a truck during the 8:58-9:20 blackout window.","மாலை 6:20க்கு மீனா அம்மா கோபமாகக் கடையை விட்டுப் போனதைப் பார்த்தேன். 8:58-9:20 மின்தடை நேரத்தில் ஒரு லாரி வந்ததை என் கேமரா பிடித்தது."
+C001_EV_MUTHU_LEDGER,"Those torn pages right after Monday's stock intake—bet anything Kandasamy had written down that cheating rice supplier's weight test there!","திங்கள் பதிவுக்குப் பின் கிழிந்த பக்கங்களில் அந்த அரிசி வியாபாரியின் எடை மோசடியைத்தான் அவர் எழுதியிருப்பார்!"
+C001_A_MUTHU_POSTSOLVE,"Justice for Kandasamy anna! Town merchants are already talking about checking every 50 kg sack honestly from now on.","கந்தசாமி அண்ணனுக்கு நீதி கிடைத்துவிட்டது! இனி ஊர் வியாபாரிகள் எடையைச் சரியாகப் பார்ப்பார்கள்."
+C001_DLG_REVATHI_GREET,"Sad news about Kandasamy sir. How can Annai Medicals help, Inspector?","கந்தசாமி சார் செய்தி மிகவும் வருத்தமாக உள்ளது. அன்னை மெடிக்கல்ஸ் என்ன உதவ வேண்டும்?"
+C001_A_REVATHI_CAM,"Feel free to inspect my Annai Medicals street camera—it caught Senthil hurrying past with a bulky cloth bag at 8:35 PM, though the street glare hides what was inside.","என் கடை கேமராவை ஆய்வு செய்யுங்கள்—8:35க்கு செந்தில் ஒரு பெரிய பையுடன் செல்வது பதிவாகியுள்ளது."
+C001_DLG_KUMAR_GREET,"Vanakkam Inspector! Busy highway shift at the Petrol Bunk last night.","வணக்கம் இன்ஸ்பெக்டர்! நேற்றிரவு பெட்ரோல் பங்கில் தொடர்ந்து வண்டிகள் வந்தன."
+C001_A_KUMAR_TRUCK,"A white 'RR Rice Traders' truck entered town at 8:38 PM, and Rajendran himself came back through at 9:41 PM buying diesel with receipt #884! Check my Bunk CCTV.","இரவு 8:38க்கு 'RR ரைஸ் டிரேடர்ஸ்' லாரி ஊருக்குள் வந்தது; 9:41க்கு ராஜேந்திரனே டீசல் போட்டு ரசீது #884 வாங்கினார்! என் கேமராவைப் பாருங்கள்."
+C001_A_KUMAR_POSTSOLVE,"Never imagined that 9:41 PM fuel slip would crack a murder case, Inspector!","அந்த 9:41 டீசல் ரசீது கொலை வழக்கை முடிக்கும் என நினைக்கவில்லை சார்!"
+C001_DLG_GANESAN_GREET,"Om Namah Shivaya, Inspector. Ask whatever helps catch the culprit.","வணக்கம் இன்ஸ்பெக்டர். உண்மை வெளிவர எந்த உதவியும் செய்கிறோம்."
+C001_A_GANESAN_POOJA,"Meenakshi madam led the Wednesday pooja chants right here from 9:00 to 9:25 PM—you can verify it yourself on the Temple Courtyard CCTV at 9:10 PM.","மீனாட்சி அம்மா புதன் இரவு 9:00 முதல் 9:25 வரை இங்கேயே பூஜையில் இருந்தார்—9:10 கோவில் CCTV-ஐப் பாருங்கள்."
+C001_DLG_PERUMAL_GREET,"Keep it short, Inspector—my Bus Stand camera box has been dead all week.","சுருக்கமாகக் கேளுங்கள் இன்ஸ்பெக்டர்—என் பேருந்து நிலைய கேமரா ஒரு வாரமாக வேலை செய்யவில்லை."
+C001_A_PERUMAL_BUSY,"Business between clients is private unless you already know who came to pay me.","யார் பணம் கொடுத்தார்கள் எனத் தெரிந்தால் மட்டுமே என்னால் கூற முடியும்."
+C001_A_PERUMAL_PAID,"Alright, if Senthil confessed: yes, he met me right here at Velanur Bus Stand at 9:05 PM Wednesday with Rs. 12,000 in that bag. Pick up the signed receipt from my counter box!","சரி, செந்தில் ஒப்புக்கொண்டதால் சொல்கிறேன்: புதன் இரவு 9:05க்கு பேருந்து நிலையத்தில் 12,000 ரூபாய் தந்தார். என் பெட்டியில் கையெழுத்திட்ட ரசீது உள்ளது!"
+C001_DLG_KAVITHA_GREET,"Please sir, Senthil looked terrified last night, not violent...","சார், நேற்றிரவு செந்தில் பயந்துதான் இருந்தார், தவறு செய்திருக்க மாட்டார்..."
+C001_A_KAVITHA_945,"He reached home only at 9:45 PM, sweating and empty-handed—definitely not at 8:35! Why don't you ask him where he carried that cash bag?","அவர் இரவு 9:45க்குத்தான் வீட்டிற்கு வந்தார், 8:35க்கு அல்ல! அந்தப் பணப் பையை எங்கே கொடுத்தார் என அவரிடமே கேளுங்கள்."
+C001_A_KAVITHA_POSTSOLVE,"Thank you for proving my husband wasn't the killer, Inspector.","என் கணவர் குற்றவாளி இல்லை என நிரூபித்ததற்கு மிக்க நன்றி சார்."

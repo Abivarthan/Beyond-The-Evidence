@@ -1,0 +1,32 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_009",
+    "killer_id":  "ganapathy",
+    "true_motive_id":  "motive_highway_land_compensation",
+    "true_method_id":  "method_kiln_rod",
+    "proof_evidence_ids":  [
+                               "c902",
+                               "c904",
+                               "c905",
+                               "c907",
+                               "c903",
+                               "c901"
+                           ],
+    "required_proof_groups":  [
+                                  [
+                                      "c902",
+                                      "c904"
+                                  ],
+                                  [
+                                      "c905",
+                                      "c907",
+                                      "c903"
+                                  ]
+                              ],
+    "minimum_evidence_count":  3,
+    "true_timeline":  [
+                          "17:10 - Valarmathi refueled on way to kiln.",
+                          "18:10 - Killed with iron rod over 15th land deadline; 6:12 last Karuppur tower ping.",
+                          "19:25 - Loaded scooter \u0026 body in kiln van, dumped at bridge, returned 20:05."
+                      ]
+}

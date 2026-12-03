@@ -1,0 +1,112 @@
+keys,en,ta
+C006_A_ANAND_1_1,Our distributor auditor checking ticket collections!,வசூல் விவரம் கேட்ட எங்கள் தணிக்கையாளரிடம்!
+C006_A_GUARD_VELU_1_1,The digital projection server logs every USB pen drive ever plugged in!,டிஜிட்டல் சர்வர் ஒவ்வொரு USB பென்-டிரைவ் இணைப்பையும் பதிவு செய்கிறது!
+C006_A_MOHAN_1_1,Check Anand's photo and Saroja's canteen bills—everyone else has proof during the freeze!,ஆனந்த் புகைப்படத்தையும் சரோஜா பில் இயந்திரத்தையும் பாருங்கள்!
+C006_A_RAVICHANDRAN_1_1,Locked inside my box-office room counting cash receipts from 10:00 to 10:30 PM!,10:00 முதல் 10:30 வரை என் அறையில் டிக்கெட் பணம் எண்ணிக்கொண்டிருந்தேன்!
+C006_A_SAROJA_1_1,Funny you ask—he shut the box office at 9:40 PM and didn't stay in the lobby after!,அவர் 9:40க்கே பாக்ஸ் ஆபீஸை மூடிவிட்டாரே!
+C006_BOARD_DESC,"Compare everyone against 10:05 Bus Fight, 10:10-10:14 Power Cut Freeze, and 10:28 Song.","10:05 சண்டை, 10:10 மின்வெட்டு, 10:28 பாடல் நேரங்களுடன் ஒப்பிடுங்கள்."
+C006_BOARD_TITLE,Night Show Alibi Matrix (9:15 Kaaval Kodi),இரவு காட்சி சாக்குப்போக்கு அட்டவணை
+C006_BR_1_C1_S,10:10 Freeze,10:10 மின்வெட்டு
+C006_BR_1_C1_V,Verified: D-8 frozen-screen photo at 10:11,உறுதி: 10:11 D-8 புகைப்படம்
+C006_BR_1_LBL,"Anand (Distributor, Seat D-8)",ஆனந்த் (D-8 இருக்கை)
+C006_BR_2_C1_S,10:02-10:19,10:02-10:19
+C006_BR_2_C1_V,Verified: 14 printed canteen bills,உறுதி: 14 ரசீதுகள்
+C006_BR_2_LBL,Saroja (Lobby Canteen),சரோஜா (கேண்டீன்)
+C006_BR_3_C1_S,10:07-10:20,10:07-10:20
+C006_BR_3_C1_V,Verified: Lobby CCTV with guard,உறுதி: லாபி கேமரா
+C006_BR_3_LBL,Mohan (Hall Usher),மோகன் (ஊழியர்)
+C006_BR_4_C1_S,10:00-10:30 Claim,10:00-10:30 கூற்று
+C006_BR_4_C1_V,DISPROVEN: Cash ended 9:40 & USB logged 10:02-10:09,மறுப்பு: 9:40 பணச் சீட்டு & 10:02 USB
+C006_BR_4_LBL,Ravichandran (Box Office),ரவிச்சந்திரன் (மேலாளர்)
+C006_C601_DESC,Extinguisher seal clip bent with a strand on the rim; Subbiah's SMS to Ravichandran: 'We need to talk about my share'.,'என் பங்கு பற்றிப் பேச வேண்டும்' என ரவிச்சந்திரனுக்கு அனுப்பிய SMS & தீயணைப்பான் தடம்.
+C006_C601_NAME,Crooked Extinguisher & Subbiah SMS,சாய்ந்த தீயணைப்பான் & சுப்பையா SMS
+C006_C602_DESC,Digital projection server logged a USB drive copying Kaaval Kodi from 10:02 to 10:09—volume label matches Ravichandran's pen drive!,10:02-10:09 வரை படம் நகலெடுக்கப்பட்ட பென்-டிரைவ் பெயர் ரவிச்சந்திரனின் பென்-டிரைவுடன் ஒத்துள்ளது!
+C006_C602_NAME,Cinema Server USB Log (10:02 - 10:09 PM),சினிமா சர்வர் USB பதிவு (10:02 - 10:09 PM)
+C006_C603_DESC,Official close-out cash-count slip stamped at 9:40 PM—there was zero cash left to count at 10:00-10:30 PM!,9:40க்கே கணக்கு முடிந்து முத்திரையிடப்பட்டது; 10:00-10:30க்குப் பணம் எண்ணியதாகக் கூறியது பொய்!
+C006_C603_NAME,Box-Office Cash Slip (Stamped 9:40 PM),பாக்ஸ்-ஆபீஸ் பணச் சீட்டு (9:40 PM முத்திரை)
+C006_C604_DESC,Timestamped photo proving Anand was seated in D-8 when power cut froze the bus fight at 10:11 PM.,10:11க்குப் படம் நின்ற போது ஆனந்த் D-8 இருக்கையில் இருந்ததைக் காட்டும் புகைப்படம்.
+C006_C604_NAME,Anand's 10:11 PM Frozen-Screen Seat D-8 Photo,ஆனந்தின் 10:11 PM D-8 இருக்கை புகைப்படம்
+C006_C605_DESC,Continuous billing roll proves Saroja stayed at the lobby counter across the entire murder window.,10:02 முதல் 10:19 வரை சரோஜா கேண்டீனில் இருந்ததைக் காட்டும் ரசீதுகள்.
+C006_C605_NAME,Canteen 14 Billing Receipts (10:02 - 10:19 PM),கேண்டீன் 14 பில் ரசீதுகள் (10:02 - 10:19 PM)
+C006_C606_DESC,Shows Usher Mohan and Guard Velu separating youths continuously in the lobby 10:07-10:20 PM.,10:07-10:20 வரை மோகன் லாபியில் இருந்ததற்கான கேமரா.
+C006_C606_NAME,Lobby CCTV (Mohan + Guard 10:07 - 10:20 PM),லாபி கேமரா (மோகன் + காவலாளி 10:07 - 10:20)
+C006_CAM_CAM_THEATRE_LOBBY_NAME,Annamalai Theatre Lobby CCTV,அண்ணாமலை தியேட்டர் லாபி கேமரா
+C006_CAM_CAM_THEATRE_LOBBY_OBS,"Covers box-office hallway, canteen, and auditorium doors.",பாக்ஸ்-ஆபீஸ் மற்றும் கேண்டீன் பகுதியைக் காட்டுகிறது.
+C006_CAM_CAM_THEATRE_LOBBY_TH1_OBS,Box office locks up at 9:40 PM.,9:40க்கு பாக்ஸ் ஆபீஸ் மூடப்பட்டது.
+C006_CAM_CAM_THEATRE_LOBBY_TH2_OBS,Usher Mohan + Guard handle lobby crowd during power cut (Bookmark).,10:07-10:20 வரை மோகன் லாபியில் உள்ளார்.
+C006_CIN_ARR,Ravichandran is led out of Annamalai Theatre while the confiscated piracy drive is sealed.,பறிமுதல் செய்யப்பட்ட பென்-டிரைவுடன் ரவிச்சந்திரன் கைது செய்யப்பட்டார்.
+C006_CIN_CONCL,The Alibi Matrix cracked a packed-house mystery as Case 6 wraps cleanly.,சாக்குப்போக்கு அட்டவணை தியேட்டர் மர்மத்தை விடுவித்தது.
+C006_CIN_CONF,"Everyone else fits the movie clock, Ravichandran. Why was your cash count stamped 9:40?",மற்ற அனைவரும் திரைப்பட நேரப்படி சரியாக உள்ளனர்—உங்கள் சீட்டு ஏன் 9:40க்கு உள்ளது?
+C006_CIN_DISC,"Four hundred eighty spectators, one power cut, and a crooked fire extinguisher in the hall.","480 பார்வையாளர்கள், ஒரு மின்வெட்டு, மற்றும் சாய்ந்த தீயணைப்பான்!"
+C006_CIN_OPEN,Interval never came at 10:40—Subbiah is dead in the projection room!,10:40க்கு இடைவேளை போடவில்லை—புரொஜெக்டர் அறையில் சுப்பையா இறந்து கிடக்கிறார்!
+C006_COMPLAINT_TXT,Interval never played at 10:40! I ran up to the booth at 10:58 and found Subbiah dead!,10:40க்கு இடைவேளை போடவில்லை! 10:58க்கு மேலே சென்று பார்த்தால் சுப்பையா இறந்து கிடந்தார்!
+C006_CON_CON_RAVI_CASH_A,Claim: Counted cash 10:00-10:30,கூற்று: 10:00-10:30 பணம் எண்ணினேன்
+C006_CON_CON_RAVI_CASH_B,Slip stamped 9:40 PM,சீட்டு முத்திரை: 9:40 PM
+C006_CON_CON_RAVI_CASH_D,"Ravichandran claimed 10:00-10:30 cash count, yet slip proves 9:40 PM closeout.",10:00-10:30 எனக் கூறிய நேரத்திற்கு முன்பே 9:40க்கு கணக்கு முடிந்தது.
+C006_CON_CON_RAVI_CASH_T,Cash Count Finished at 9:40 PM,9:40க்கே பணம் எண்ணும் பணி முடிந்தது
+C006_CON_CON_RAVI_USB_A,Claim: Never went upstairs,கூற்று: மேலே செல்லவில்லை
+C006_CON_CON_RAVI_USB_B,Server USB Log 10:02-10:09,சர்வர் USB: 10:02-10:09
+C006_CON_CON_RAVI_USB_D,Projection server recorded Ravichandran's USB copying film 10:02-10:09 PM.,10:02-10:09 வரை ரவிச்சந்திரனின் பென்-டிரைவ் சர்வரில் இருந்தது.
+C006_CON_CON_RAVI_USB_T,Server Logged Manager's Pen Drive,சர்வரில் மேலாளர் பென்-டிரைவ் பதிவு
+C006_CONN_CN_MATRIX,"Anand, Saroja, and Mohan are all verified across shared film beats; only Ravichandran's row fails.",மூவரும் திரை நேரப்படி நிரூபிக்கப்பட்டனர்; மேலாளர் மட்டுமே பொய் சொல்கிறார்.
+C006_CONN_CN_PIRACY,Subbiah's share SMS + USB log expose piracy ring.,SMS மற்றும் USB பதிவு பைரசி மோசடியை நிரூபிக்கின்றன.
+C006_DLG_ANAND_GREET,"Look at my phone! At 10:11 PM when the screen froze mid-fight, I snapped a photo from seat D-8 to report projection quality!",10:11க்குப் படம் நின்ற போது என் D-8 இருக்கையிலிருந்து எடுத்த புகைப்படம் இதோ!
+C006_DLG_GUARD_VELU_GREET,"Lobby camera works 100%, Sir—check Mohan with me at 10:07-10:20, plus Anand & Saroja!",லாபி கேமரா தெளிவாக உள்ளது—10:07 முதல் 10:20 வரை மோகன் என்னுடன் இருந்தார்!
+C006_DLG_MOHAN_GREET,"Okay, I left the rear door—I was helping the security guard handle two drunk youths in the lobby from 10:07 to 10:20!",10:07 முதல் 10:20 வரை லாபியில் காவலாளியுடன் சண்டையை விலக்கிக் கொண்டிருந்தேன்! லாபி கேமராவில் பார்க்கலாம்!
+C006_DLG_RAVICHANDRAN_GREET,Poor Subbiah thambi... I kept a strict show sheet so you can check times.,பாவம் சுப்பையா தம்பி... நேரக் குறிப்புத் தாளை உங்களிடம் கொடுக்கிறேன்.
+C006_DLG_SAROJA_GREET,I never stepped upstairs—my billing machine printed 14 receipts nonstop from 10:02 to 10:19!,நான் மேலேயே போகவில்லை—என் பில் இயந்திரம் 10:02 முதல் 10:19 வரை 14 ரசீதுகள் போட்டுள்ளது!
+C006_ENDING_TXT,"When the final show ends, Ravichandran stands trapped beside the 9:40 cash slip and digital server USB log.",இறுதிக் காட்சி முடிந்ததும் 9:40 ரசீதும் சர்வர் USB பதிவும் ரவிச்சந்திரனைச் சிக்க வைத்தன.
+C006_EVR_RAVICHANDRAN_C602,My pen drive in the server at 10:02?! No—maybe Subbiah borrowed it!,10:02க்கு என் பென்-டிரைவ் சர்வரில் இருந்ததா?! சுப்பையா எடுத்திருப்பார்...
+C006_EVR_RAVICHANDRAN_C603,"9:40 PM stamp?! Must have been... uh, a quick first batch!",9:40 முத்திரையா?! அது முதல் கட்டக் கணக்காக இருக்கும்...
+C006_HINT_1,"Use the film show sheet (10:05 fight, 10:10 power-cut freeze, 10:28 song) and check your Notebook's Case Board (Alibi Matrix).",திரைப்பட நிகழ்வு நேரங்களைக் கொண்டு குறிப்பேட்டின் 'வழக்குப் பலகை' அட்டவணையை நிரப்புங்கள்.
+C006_HINT_2,"Verify Anand's photo, Saroja's canteen receipts, and Mohan's lobby CCTV—see who lacks any real proof for 10:00-10:20.","ஆனந்த், சரோஜா, மோகன் ஆகியோரின் ஆதாரங்களைச் சரிபார்த்து 10:00-10:20க்கு யாரிடம் ஆதாரம் இல்லை எனப் பாருங்கள்."
+C006_HINT_3,Inspect the digital cinema server USB log and box-office cash-count slip stamped 9:40 PM!,டிஜிட்டல் சர்வர் USB பதிவையும் 9:40க்கு முத்திரையிடப்பட்ட பணக் கணக்குச் சீட்டையும் பாருங்கள்!
+C006_INIT_DESC,Projectionist Subbiah found dead during a packed 9:15 PM show of Kaaval Kodi at Annamalai Theatre. Check everyone's alibis against the movie reel!,அண்ணாமலை திரையரங்கில் இரவுக் காட்சியின் போது புரொஜெக்டர் ஆபரேட்டர் சுப்பையா கொல்லப்பட்டார். படக் காட்சிகளைக் கொண்டு அனைவரது சாக்குப்போக்குகளையும் சரிபாருங்கள்!
+C006_MET_METHOD_BALCONY_FALL,Push from balcony steps,பால்கனி படியிலிருந்து தள்ளுதல்
+C006_MET_METHOD_FIRE_EXTINGUISHER,Corridor fire extinguisher blow during blackout,மின்வெட்டின் போது தீயணைப்பானால் தாக்குதல்
+C006_MET_METHOD_PROJECTOR_SHOCK,High-voltage projector shock,புரொஜெக்டர் மின்சாரம் தாக்கல்
+C006_MOT_MOTIVE_CANTEEN_RENT,Theatre Canteen Space Dispute,கேண்டீன் இடத் தகராறு
+C006_MOT_MOTIVE_FILM_PIRACY,Protect Secret Piracy Copying Ring,திரைப்படப் பைரசி மோசடியை மறைக்க
+C006_MOT_MOTIVE_USHER_DEMOTE,Feared Dismissal Over Door,வேலை பறிபோகும் பயம்
+C006_NEWS_BODY,"Using movie freeze timestamps and server USB records, police uncovered a piracy ring at Annamalai Theatre.",படக் காட்சி நேர அட்டவணை மற்றும் சர்வர் USB பதிவு மூலம் பைரசி கொலை அம்பலமானது.
+C006_NEWS_HEAD,Theatre Manager Arrested in Projectionist's Murder; Piracy Ring Exposed,தியேட்டர் ஆபரேட்டர் கொலை: மேலாளர் கைது; பைரசி மோசடி அம்பலம்
+C006_Q_ANAND_1,Who were you speaking to on that earlier phone call?,முன்பு யாரிடம் போன் பேசினீர்கள்?
+C006_Q_GUARD_VELU_1,What else is logged upstairs?,மேலே புரொஜெக்டர் அறையில் வேறு என்ன பதிவு உள்ளது?
+C006_Q_MOHAN_1,Did anyone else go upstairs during the fight?,சண்டையின் போது வேறு யாராவது மேலே சென்றார்களா?
+C006_Q_RAVICHANDRAN_1,Where were you between 10:00 and 10:30 PM?,10:00 முதல் 10:30 வரை எங்கே இருந்தீர்கள்?
+C006_Q_SAROJA_1,Did you see Ravichandran near the booth?,ரவிச்சந்திரனை டிக்கெட் அறையில் பார்த்தீர்களா?
+C006_ROLE_ANAND,Distributor Representative,பட விநியோகப் பிரதிநிதி
+C006_ROLE_GUARD_VELU,Theatre Security,தியேட்டர் காவலாளி
+C006_ROLE_MOHAN,Hall Usher (Complainant),ஹால் ஊழியர் (புகார்தாரர்)
+C006_ROLE_RAVICHANDRAN,Box-Office Manager,பாக்ஸ்-ஆபீஸ் மேலாளர்
+C006_ROLE_SAROJA,Lobby Canteen Owner,கேண்டீன் உரிமையாளர்
+C006_SUS_ANAND,Distributor Anand,விநியோகஸ்தர் ஆனந்த்
+C006_SUS_ANAND_ALIBI,In seat D-8; photographed frozen screen at 10:11 PM.,D-8 இருக்கையில்; 10:11க்கு நின்ற திரையைப் படம் எடுத்தார்.
+C006_SUS_ANAND_PERS,Professional rep worried about film prints,திரைப்படப் பாதுகாப்புப் பிரதிநிதி
+C006_SUS_ANAND_REL,Visiting from Chennai; sat in D-8,சென்னையிலிருந்து வந்திருந்தவர்
+C006_SUS_ANAND_ROUT,Auditorium exit,தியேட்டர் வாசல்
+C006_SUS_MOHAN,Usher Mohan,டிக்கெட் பரிசோதகர் மோகன்
+C006_SUS_MOHAN_ALIBI,"First said rear door, really in lobby separating two fighting youths (10:07-10:20).",10:07-10:20 வரை லாபியில் சண்டையைத் தடுத்துக் கொண்டிருந்தார் (கேமரா சாட்சி).
+C006_SUS_MOHAN_PERS,Nervous about leaving the rear door,பின் வாசலை விட்டதால் பதற்றம் கொண்டவர்
+C006_SUS_MOHAN_REL,Found Subbiah at 10:58 PM,10:58க்கு உடலைக் கண்டவர்
+C006_SUS_MOHAN_ROUT,Lobby door,லாபி வாசல்
+C006_SUS_RAVICHANDRAN,Ravichandran,ரவிச்சந்திரன்
+C006_SUS_RAVICHANDRAN_ALIBI,Claims he counted day's cash inside his office from 10:00 to 10:30 PM.,இரவு 10:00 முதல் 10:30 வரை அலுவலகத்தில் பணம் எண்ணிக்கொண்டிருந்தேன்.
+C006_SUS_RAVICHANDRAN_PERS,Calm veteran who calls Subbiah 'thambi',பழகுவதற்கு இனிமையான மூத்த ஊழியர்
+C006_SUS_RAVICHANDRAN_REL,Box-office manager copying new releases secretly,புதிய படங்களைப் பைரசி கும்பலுக்கு நகலெடுத்தவர்
+C006_SUS_RAVICHANDRAN_ROUT,Ticket booth office,டிக்கெட் கவுண்டர் அலுவலகம்
+C006_SUS_SAROJA,Canteen Saroja,கேண்டீன் சரோஜா
+C006_SUS_SAROJA_ALIBI,Serving customers continuously (14 billing slips 10:02-10:19).,10:02-10:19 வரை 14 பில்கள் அச்சிடப்பட்டன.
+C006_SUS_SAROJA_PERS,"Busy, practical vendor",சுறுசுறுப்பான வியாபாரி
+C006_SUS_SAROJA_REL,Argued earlier over canteen space,கடை இடத் தகராறு
+C006_SUS_SAROJA_ROUT,Tea & samosa counter,கேண்டீன் கவுண்டர்
+C006_TITLE,Case 6: The Night Show,வழக்கு 6: இரவு காட்சி
+C006_TL_TL_C6_CASH,Box office closes; cash slip stamped 9:40 PM.,9:40க்கு பாக்ஸ் ஆபீஸ் பணக் கணக்கு முடிந்தது.
+C006_TL_TL_C6_FREEZE,Power cut freezes bus fight; Anand snaps D-8 photo 10:11; Mohan in lobby 10:07-10:20.,10:10-10:14 மின்வெட்டு; ஆனந்த் D-8 புகைப்படம் & மோகன் லாபி கேமரா.
+C006_TL_TL_C6_MURDER,"Ravichandran strikes Subbiah with extinguisher during blackout, hangs it crooked.",மின்வெட்டில் தீயணைப்பானால் தாக்கிவிட்டுக் கீழே இறங்கினார்.
+C006_TL_TL_C6_USB,Piracy pen drive plugged into server (10:02-10:09); Saroja bills 14 orders.,10:02க்கு பென்-டிரைவ் சர்வரில் இணைக்கப்பட்டது; சரோஜா கேண்டீனில் பில் போட்டார்.
+C006_VICTIM_COD,Blunt blow to head; fire extinguisher crooked in corridor,தலையில் பலத்த அடி; தீயணைப்பான் சாய்ந்து கிடந்தது
+C006_VICTIM_NAME,Subbiah,சுப்பையா
+C006_VICTIM_OCC,Theatre Projectionist,திரையரங்க ஆபரேட்டர்
+C006_VICTIM_REL,Called Ravichandran 'anna'; ran the digital projector,ரவிச்சந்திரனுடன் பணியாற்றியவர்
+C006_WIT_GUARD_VELU,Security Guard Velu,காவலாளி வேலு

@@ -1,0 +1,72 @@
+[gd_scene load_steps=9 format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yellow"]
+albedo_color = Color(0.95, 0.78, 0.12, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_black"]
+albedo_color = Color(0.14, 0.14, 0.16, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glass"]
+albedo_color = Color(0.62, 0.85, 0.96, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_base"]
+size = Vector3(1.25, 0.55, 2.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_canopy"]
+size = Vector3(1.2, 0.95, 1.65)
+
+[sub_resource type="BoxMesh" id="BoxMesh_shield"]
+size = Vector3(1.05, 0.5, 0.08)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_wheel"]
+top_radius = 0.25
+bottom_radius = 0.25
+height = 0.18
+radial_segments = 10
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_col"]
+size = Vector3(1.3, 1.6, 2.4)
+
+[node name="AutoRickshaw" type="StaticBody3D"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("BoxShape3D_col")
+
+[node name="LowerBody" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_base")
+surface_material_override/0 = SubResource("StandardMaterial3D_yellow")
+
+[node name="CabinCanopy" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0.15)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_canopy")
+surface_material_override/0 = SubResource("StandardMaterial3D_black")
+
+[node name="Windshield" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, -0.78)
+visibility_range_end = 120.0
+mesh = SubResource("BoxMesh_shield")
+surface_material_override/0 = SubResource("StandardMaterial3D_glass")
+
+[node name="WheelF" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 0.25, -0.95)
+visibility_range_end = 110.0
+mesh = SubResource("CylinderMesh_wheel")
+surface_material_override/0 = SubResource("StandardMaterial3D_black")
+
+[node name="WheelRL" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -0.62, 0.25, 0.78)
+visibility_range_end = 110.0
+mesh = SubResource("CylinderMesh_wheel")
+surface_material_override/0 = SubResource("StandardMaterial3D_black")
+
+[node name="WheelRR" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0.62, 0.25, 0.78)
+visibility_range_end = 110.0
+mesh = SubResource("CylinderMesh_wheel")
+surface_material_override/0 = SubResource("StandardMaterial3D_black")

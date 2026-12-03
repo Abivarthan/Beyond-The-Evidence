@@ -1,0 +1,30 @@
+{
+    "npc_id":  "elango",
+    "name_key":  "C009_SUS_ELANGO",
+    "role_key":  "C009_ROLE_ELANGO",
+    "greeting_key":  "C009_DLG_ELANGO_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_el",
+                          "category":  "finances",
+                          "question_key":  "C009_Q_ELANGO_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C009_A_ELANGO_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_elango_land_15th",
+                                                "set_flag":  "learned_land_deadline"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

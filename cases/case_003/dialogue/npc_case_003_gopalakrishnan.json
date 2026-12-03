@@ -1,0 +1,30 @@
+{
+    "npc_id":  "gopalakrishnan",
+    "name_key":  "C003_WIT_GOPALAKRISHNAN",
+    "role_key":  "C003_ROLE_GOPALAKRISHNAN",
+    "greeting_key":  "C003_DLG_GOPALAKRISHNAN_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_clk",
+                          "category":  "general",
+                          "question_key":  "C003_Q_GOPALAKRISHNAN_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C003_A_GOPALAKRISHNAN_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_sm_12min_fast",
+                                                "set_flag":  "learned_clock_fast"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

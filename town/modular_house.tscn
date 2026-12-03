@@ -1,0 +1,41 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://town/modular_building.gd" id="1_bldg_script"]
+[ext_resource type="PackedScene" path="res://investigation/placeholder_spot.tscn" id="2_spot_scene"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_house"]
+resource_local_to_scene = true
+size = Vector3(8, 4, 8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_house"]
+resource_local_to_scene = true
+size = Vector3(8, 4, 8)
+
+[node name="ModularHouse" type="StaticBody3D"]
+collision_layer = 1
+collision_mask = 0
+script = ExtResource("1_bldg_script")
+building_label = "House"
+building_size = Vector3(8, 4, 8)
+building_color = Color(0.88, 0.82, 0.72, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("BoxShape3D_house")
+
+[node name="BodyMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+visibility_range_end = 180.0
+mesh = SubResource("BoxMesh_house")
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.2, 0)
+visibility_range_end = 75.0
+billboard = 1
+text = "House"
+font_size = 42
+outline_size = 8
+
+[node name="PlaceholderSpot" parent="." instance=ExtResource("2_spot_scene")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 4.35)
+spot_type = "Doorbell"

@@ -1,0 +1,30 @@
+{
+    "npc_id":  "vignesh",
+    "name_key":  "C004_SUS_VIGNESH",
+    "role_key":  "C004_ROLE_VIGNESH",
+    "greeting_key":  "C004_DLG_VIGNESH_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_del",
+                          "category":  "last_seen",
+                          "question_key":  "C004_Q_VIGNESH_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C004_A_VIGNESH_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_vignesh_815",
+                                                "set_flag":  "vignes_saw_sandals"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

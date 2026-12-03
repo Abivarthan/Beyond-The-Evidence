@@ -1,0 +1,47 @@
+{
+  "npc_id": "murugan",
+  "name_key": "NPC_MURUGAN_NAME",
+  "role_key": "ROLE_TEA_SHOP",
+  "greeting_key": "C000_DLG_MURUGAN_GREET",
+  "questions": [
+    {
+      "id": "q_complaint",
+      "category": "last_seen",
+      "question_key": "C000_Q_MURUGAN_COMP",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C000_A_MURUGAN_COMP",
+          "answer_type": "truthful",
+          "set_flag": "talked_complainant"
+        }
+      ]
+    },
+    {
+      "id": "q_disputes",
+      "category": "disputes",
+      "question_key": "Q_DISPUTES",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C000_A_MURUGAN_DISPUTE",
+          "answer_type": "truthful"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "clue_weight": {
+      "answer_key": "C000_EV_MURUGAN_WEIGHT",
+      "answer_type": "truthful"
+    },
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

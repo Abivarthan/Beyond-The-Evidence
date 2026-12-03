@@ -1,0 +1,29 @@
+{
+    "npc_id":  "fisherman_murugan",
+    "name_key":  "C009_WIT_FISHERMAN_MURUGAN",
+    "role_key":  "C009_ROLE_FISHERMAN_MURUGAN",
+    "greeting_key":  "C009_DLG_FISHERMAN_MURUGAN_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_fm",
+                          "category":  "general",
+                          "question_key":  "C009_Q_FISHERMAN_MURUGAN_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C009_A_FISHERMAN_MURUGAN_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_river_grey_sand"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

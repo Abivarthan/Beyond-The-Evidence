@@ -1,0 +1,35 @@
+{
+  "npc_id": "kavitha",
+  "name_key": "C001_WIT_KAVITHA",
+  "role_key": "C001_ROLE_KAVITHA",
+  "greeting_key": "C001_DLG_KAVITHA_GREET",
+  "questions": [
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "case_001_solved",
+          "answer_key": "C001_A_KAVITHA_POSTSOLVE",
+          "answer_type": "truthful"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_KAVITHA_945",
+          "answer_type": "truthful",
+          "set_flag": "kavitha_945_flag",
+          "grant_statement": "stmt_kavitha_945"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

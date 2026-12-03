@@ -1,0 +1,521 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_006",
+    "level_number":  6,
+    "title_key":  "C006_TITLE",
+    "difficulty_tier":  2,
+    "category":  "multi_suspect",
+    "initial_description_key":  "C006_INIT_DESC",
+    "crime_location_id":  "cinema_hall",
+    "crime_scene_area":  {
+                             "position":  [
+                                              47,
+                                              0,
+                                              14
+                                          ]
+                         },
+    "initial_flags":  [
+
+                      ],
+    "post_solve_flag":  "case_006_solved",
+    "hints":  [
+                  "C006_HINT_1",
+                  "C006_HINT_2",
+                  "C006_HINT_3"
+              ],
+    "victim":  {
+                   "id":  "victim_subbiah",
+                   "name_key":  "C006_VICTIM_NAME",
+                   "age":  49,
+                   "occupation_key":  "C006_VICTIM_OCC",
+                   "last_known_location_id":  "cinema_hall",
+                   "relationships_key":  "C006_VICTIM_REL",
+                   "visible_cause_of_death_key":  "C006_VICTIM_COD",
+                   "estimated_time_of_death":  "22:00 - 22:20"
+               },
+    "complaint":  {
+                      "complainant_npc_id":  "mohan",
+                      "complaint_text_key":  "C006_COMPLAINT_TXT",
+                      "arrival_condition":  "case_start",
+                      "dialogue_file":  "dialogue/npc_case_006_mohan.json"
+                  },
+    "suspects":  [
+                     {
+                         "id":  "ravichandran",
+                         "name_key":  "C006_SUS_RAVICHANDRAN",
+                         "personality_key":  "C006_SUS_RAVICHANDRAN_PERS",
+                         "relationship_key":  "C006_SUS_RAVICHANDRAN_REL",
+                         "claimed_alibi_key":  "C006_SUS_RAVICHANDRAN_ALIBI",
+                         "routine_key":  "C006_SUS_RAVICHANDRAN_ROUT",
+                         "home_location_id":  "cinema_hall",
+                         "location_id":  "LOC_CINEMA_HALL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                42,
+                                                0,
+                                                10
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.28,
+                                             0.34,
+                                             0.44
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_006_ravichandran.json"
+                     },
+                     {
+                         "id":  "mohan",
+                         "name_key":  "C006_SUS_MOHAN",
+                         "personality_key":  "C006_SUS_MOHAN_PERS",
+                         "relationship_key":  "C006_SUS_MOHAN_REL",
+                         "claimed_alibi_key":  "C006_SUS_MOHAN_ALIBI",
+                         "routine_key":  "C006_SUS_MOHAN_ROUT",
+                         "home_location_id":  "cinema_hall",
+                         "location_id":  "LOC_CINEMA_HALL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                48,
+                                                0,
+                                                9
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.72,
+                                             0.36,
+                                             0.36
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_006_mohan.json"
+                     },
+                     {
+                         "id":  "saroja",
+                         "name_key":  "C006_SUS_SAROJA",
+                         "personality_key":  "C006_SUS_SAROJA_PERS",
+                         "relationship_key":  "C006_SUS_SAROJA_REL",
+                         "claimed_alibi_key":  "C006_SUS_SAROJA_ALIBI",
+                         "routine_key":  "C006_SUS_SAROJA_ROUT",
+                         "home_location_id":  "cinema_hall",
+                         "location_id":  "LOC_CINEMA_HALL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                52,
+                                                0,
+                                                11
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.78,
+                                             0.56,
+                                             0.32
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_006_saroja.json"
+                     },
+                     {
+                         "id":  "anand",
+                         "name_key":  "C006_SUS_ANAND",
+                         "personality_key":  "C006_SUS_ANAND_PERS",
+                         "relationship_key":  "C006_SUS_ANAND_REL",
+                         "claimed_alibi_key":  "C006_SUS_ANAND_ALIBI",
+                         "routine_key":  "C006_SUS_ANAND_ROUT",
+                         "home_location_id":  "cinema_hall",
+                         "location_id":  "LOC_CINEMA_HALL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                44,
+                                                0,
+                                                17
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.42,
+                                             0.58,
+                                             0.78
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_006_anand.json"
+                     }
+                 ],
+    "witnesses":  [
+                      {
+                          "id":  "guard_velu",
+                          "name_key":  "C006_WIT_GUARD_VELU",
+                          "role_key":  "C006_ROLE_GUARD_VELU",
+                          "location_id":  "LOC_CINEMA_HALL",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 46,
+                                                 0,
+                                                 7
+                                             ],
+                          "spawn_yaw_deg":  180,
+                          "shirt_color":  [
+                                              0.42,
+                                              0.48,
+                                              0.56
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_006_guard_velu.json"
+                      }
+                  ],
+    "other_npcs":  [
+
+                   ],
+    "evidence":  [
+                     {
+                         "id":  "c601",
+                         "name_key":  "C006_C601_NAME",
+                         "description_key":  "C006_C601_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "cinema_hall",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "ravichandran"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c6_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                47,
+                                                0.4,
+                                                14
+                                            ]
+                     },
+                     {
+                         "id":  "c602",
+                         "name_key":  "C006_C602_NAME",
+                         "description_key":  "C006_C602_DESC",
+                         "type":  "digital",
+                         "discovery_location_id":  "cinema_hall",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "ravichandran"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c6_usb"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                48.2,
+                                                0.4,
+                                                15
+                                            ]
+                     },
+                     {
+                         "id":  "c603",
+                         "name_key":  "C006_C603_NAME",
+                         "description_key":  "C006_C603_DESC",
+                         "type":  "financial",
+                         "discovery_location_id":  "cinema_hall",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "ravichandran"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c6_cash"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                42.5,
+                                                0.4,
+                                                11.2
+                                            ]
+                     },
+                     {
+                         "id":  "c604",
+                         "name_key":  "C006_C604_NAME",
+                         "description_key":  "C006_C604_DESC",
+                         "type":  "digital",
+                         "discovery_location_id":  "cinema_hall",
+                         "discovery_method":  "town_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "anand"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c6_freeze"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "cleared_anand",
+                         "world_position":  [
+                                                44.5,
+                                                0.4,
+                                                16.5
+                                            ]
+                     },
+                     {
+                         "id":  "c605",
+                         "name_key":  "C006_C605_NAME",
+                         "description_key":  "C006_C605_DESC",
+                         "type":  "financial",
+                         "discovery_location_id":  "cinema_hall",
+                         "discovery_method":  "town_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "saroja"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c6_usb"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "cleared_saroja",
+                         "world_position":  [
+                                                51.5,
+                                                0.4,
+                                                11.5
+                                            ]
+                     },
+                     {
+                         "id":  "c606",
+                         "name_key":  "C006_C606_NAME",
+                         "description_key":  "C006_C606_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "cinema_hall",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "mohan"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c6_freeze"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "cleared_mohan"
+                     }
+                 ],
+    "cctv_cameras":  [
+                         {
+                             "id":  "cam_theatre_lobby",
+                             "name_key":  "C006_CAM_CAM_THEATRE_LOBBY_NAME",
+                             "location_id":  "cinema_hall",
+                             "owner_npc_id":  "guard_velu",
+                             "time_range":  "21:30 - 23:00",
+                             "observation_key":  "C006_CAM_CAM_THEATRE_LOBBY_OBS",
+                             "summary_key":  "C006_CAM_CAM_THEATRE_LOBBY_OBS",
+                             "note_key":  "C006_CAM_CAM_THEATRE_LOBBY_OBS",
+                             "quality":  "useful",
+                             "unlock_flag":  "",
+                             "entries":  [
+                                             {
+                                                 "id":  "th1",
+                                                 "time":  "21:40",
+                                                 "still_icon_type":  "receipt",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C006_CAM_CAM_THEATRE_LOBBY_TH1_OBS"
+                                             },
+                                             {
+                                                 "id":  "th2",
+                                                 "time":  "22:07-22:20",
+                                                 "still_icon_type":  "person",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C006_CAM_CAM_THEATRE_LOBBY_TH2_OBS",
+                                                 "bookmark_clue_id":  "c606"
+                                             }
+                                         ]
+                         }
+                     ],
+    "motives":  [
+                    {
+                        "id":  "motive_film_piracy",
+                        "suspect_id":  "ravichandran",
+                        "label_key":  "C006_MOT_MOTIVE_FILM_PIRACY"
+                    },
+                    {
+                        "id":  "motive_canteen_rent",
+                        "suspect_id":  "saroja",
+                        "label_key":  "C006_MOT_MOTIVE_CANTEEN_RENT"
+                    },
+                    {
+                        "id":  "motive_usher_demote",
+                        "suspect_id":  "mohan",
+                        "label_key":  "C006_MOT_MOTIVE_USHER_DEMOTE"
+                    }
+                ],
+    "accusation_methods":  [
+                               {
+                                   "id":  "method_fire_extinguisher",
+                                   "label_key":  "C006_MET_METHOD_FIRE_EXTINGUISHER"
+                               },
+                               {
+                                   "id":  "method_projector_shock",
+                                   "label_key":  "C006_MET_METHOD_PROJECTOR_SHOCK"
+                               },
+                               {
+                                   "id":  "method_balcony_fall",
+                                   "label_key":  "C006_MET_METHOD_BALCONY_FALL"
+                               }
+                           ],
+    "timeline":  [
+                     {
+                         "id":  "tl_c6_cash",
+                         "time":  "21:40",
+                         "description_key":  "C006_TL_TL_C6_CASH",
+                         "actor_id":  "ravichandran",
+                         "supporting_evidence":  [
+                                                     "c603"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c6_usb",
+                         "time":  "22:02",
+                         "description_key":  "C006_TL_TL_C6_USB",
+                         "actor_id":  "ravichandran",
+                         "supporting_evidence":  [
+                                                     "c602",
+                                                     "c605"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c6_freeze",
+                         "time":  "22:10",
+                         "description_key":  "C006_TL_TL_C6_FREEZE",
+                         "actor_id":  "anand",
+                         "supporting_evidence":  [
+                                                     "c604",
+                                                     "c606"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c6_murder",
+                         "time":  "22:12",
+                         "description_key":  "C006_TL_TL_C6_MURDER",
+                         "actor_id":  "ravichandran",
+                         "supporting_evidence":  [
+                                                     "c601"
+                                                 ]
+                     }
+                 ],
+    "contradictions":  [
+                           {
+                               "id":  "con_ravi_cash",
+                               "title_key":  "C006_CON_CON_RAVI_CASH_T",
+                               "description_key":  "C006_CON_CON_RAVI_CASH_D",
+                               "claim_a_key":  "C006_CON_CON_RAVI_CASH_A",
+                               "evidence_b_key":  "C006_CON_CON_RAVI_CASH_B",
+                               "required_clues":  [
+                                                      "c603"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_ravi_cash_1030"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           },
+                           {
+                               "id":  "con_ravi_usb",
+                               "title_key":  "C006_CON_CON_RAVI_USB_T",
+                               "description_key":  "C006_CON_CON_RAVI_USB_D",
+                               "claim_a_key":  "C006_CON_CON_RAVI_USB_A",
+                               "evidence_b_key":  "C006_CON_CON_RAVI_USB_B",
+                               "required_clues":  [
+                                                      "c602"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_ravi_cash_1030"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           }
+                       ],
+    "evidence_connections":  [
+                                 {
+                                     "id":  "cn_piracy",
+                                     "clue_ids":  [
+                                                      "c601",
+                                                      "c602"
+                                                  ],
+                                     "note_key":  "C006_CONN_CN_PIRACY"
+                                 },
+                                 {
+                                     "id":  "cn_matrix",
+                                     "clue_ids":  [
+                                                      "c604",
+                                                      "c605",
+                                                      "c606"
+                                                  ],
+                                     "note_key":  "C006_CONN_CN_MATRIX"
+                                 }
+                             ],
+    "location_unlocks":  [
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "cinema_hall",
+                                 "initial_unlocked":  true
+                             }
+                         ],
+    "accusation_requirements":  {
+                                    "required_fields":  [
+                                                            "suspect",
+                                                            "motive",
+                                                            "evidence",
+                                                            "method"
+                                                        ],
+                                    "minimum_evidence_count":  3
+                                },
+    "ending":  {
+                   "news_report_key":  "C006_NEWS_BODY",
+                   "ending_text_key":  "C006_ENDING_TXT",
+                   "news_headline_key":  "C006_NEWS_HEAD",
+                   "arrest_sequence_id":  "case_006_arrest"
+               },
+    "case_board":  {
+                       "tab_title_key":  "NB_TAB_MATRIX",
+                       "title_key":  "C006_BOARD_TITLE",
+                       "description_key":  "C006_BOARD_DESC",
+                       "rows":  [
+                                    {
+                                        "label_key":  "C006_BR_1_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C006_BR_1_C1_S",
+                                                          "text_key":  "C006_BR_1_C1_V",
+                                                          "required_clue":  "c604",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "label_key":  "C006_BR_2_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C006_BR_2_C1_S",
+                                                          "text_key":  "C006_BR_2_C1_V",
+                                                          "required_clue":  "c605",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "label_key":  "C006_BR_3_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C006_BR_3_C1_S",
+                                                          "text_key":  "C006_BR_3_C1_V",
+                                                          "required_clue":  "c606",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "label_key":  "C006_BR_4_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C006_BR_4_C1_S",
+                                                          "text_key":  "C006_BR_4_C1_V",
+                                                          "required_clue":  "c603",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    }
+                                ]
+                   }
+}

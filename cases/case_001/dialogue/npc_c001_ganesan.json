@@ -1,0 +1,29 @@
+{
+  "npc_id": "ganesan",
+  "name_key": "C001_WIT_GANESAN",
+  "role_key": "C001_ROLE_GANESAN",
+  "greeting_key": "C001_DLG_GANESAN_GREET",
+  "questions": [
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_GANESAN_POOJA",
+          "answer_type": "truthful",
+          "grant_statement": "stmt_ganesan_pooja"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

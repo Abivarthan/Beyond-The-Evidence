@@ -1,0 +1,28 @@
+{
+  "npc_id": "revathi",
+  "name_key": "C001_WIT_REVATHI",
+  "role_key": "C001_ROLE_REVATHI",
+  "greeting_key": "C001_DLG_REVATHI_GREET",
+  "questions": [
+    {
+      "id": "q_suspicious",
+      "category": "suspicious",
+      "question_key": "Q_SUSPICIOUS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_REVATHI_CAM",
+          "answer_type": "truthful"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

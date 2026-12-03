@@ -1,0 +1,34 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_002",
+    "killer_id":  "sundaramoorthy",
+    "true_motive_id":  "motive_forged_fire_cert",
+    "true_method_id":  "method_copper_ladle",
+    "proof_evidence_ids":  [
+                               "c206",
+                               "c203",
+                               "c204",
+                               "c202",
+                               "c209",
+                               "c201",
+                               "c205"
+                           ],
+    "required_proof_groups":  [
+                                  [
+                                      "c206",
+                                      "c203"
+                                  ],
+                                  [
+                                      "c202",
+                                      "c209"
+                                  ]
+                              ],
+    "minimum_evidence_count":  3,
+    "true_timeline":  [
+                          "22:20 - Valliammal saw Palani alive writing notes.",
+                          "22:32 - Trustees left.",
+                          "22:40 - Manager struck Palani over fake fire cert.",
+                          "22:52 - Body placed in 2°C cold room to shift TOD.",
+                          "23:40 - Manager left gate."
+                      ]
+}

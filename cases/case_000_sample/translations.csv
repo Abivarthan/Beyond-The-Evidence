@@ -1,0 +1,115 @@
+keys,en,ta
+CASE_000_TITLE,Sample Case: The Midnight Ledger,மாதிரி வழக்கு: நள்ளிரவு கணக்குப் புத்தகம்
+CASE_000_INITIAL_DESC,Spice merchant Sundaram was found dead behind Velanur Market Stall 3 at night. Investigate the market and speak to suspects and witnesses.,வேலனூர் சந்தை கடை 3 பின்னால் மளிகை வியாபாரி சுந்தரம் இரவில் உயிரிழந்த நிலையில் கண்டெடுக்கப்பட்டார். சந்தையை ஆராய்ந்து சந்தேக நபர்களிடம் விசாரிக்கவும்.
+C000_VICTIM_NAME,Sundaram,சுந்தரம்
+C000_VICTIM_OCC,Spice Merchant,மளிகை / மசாலா வியாபாரி
+C000_VICTIM_REL,"Partner with Selvi (clerk), rival to Raghavan, employer of Velu.","செல்வி (கணக்கர்), ராகவன் (போட்டி வியாபாரி), வேலு (காவலாளி)."
+C000_VICTIM_COD,Blunt head trauma from a heavy iron object,கனமான இரும்புப் பொருளால் தலையில் அடிபட்டு மரணம்
+C000_COMPLAINT_TEXT,"Inspector, Sundaram never locked his stall last night and was found behind Stall 3 this morning.","இன்ஸ்பெக்டர், சுந்தரம் நேற்றிரவு கடையைப் பூட்டவில்லை; இன்று காலை கடை 3 பின்னால் சடலமாகக் கிடந்தார்."
+C000_ROLE_MERCHANT,Market Merchant,சந்தை வியாபாரி
+C000_ROLE_CLERK,Account Clerk,கணக்கர்
+C000_ROLE_WATCHMAN,Night Watchman,இரவுக் காவலாளி
+C000_ROLE_DELIVERY,Milk Delivery Boy,பால் விநியோகஸ்தர்
+C000_SUS_RAGHAVAN,Raghavan,ராகவன்
+C000_SUS_RAGHAVAN_PERS,Short-tempered and proud,முன்கோபம் மற்றும் கர்வம் கொண்டவர்
+C000_SUS_RAGHAVAN_REL,Rival spice merchant owed money to Sundaram,சுந்தரத்திற்கு கடன் பட்டிருந்த போட்டி வியாபாரி
+C000_SUS_RAGHAVAN_ALIBI,Claims he boarded the 9:45 PM bus home from Velanur Bus Stand.,இரவு 9:45 பேருந்தில் வேலனூர் பேருந்து நிலையத்தில் இருந்து வீடு திரும்பியதாகக் கூறுகிறார்.
+C000_SUS_RAGHAVAN_SECRET,Secretly lost money in wholesale spice bets.,மொத்த மசாலா வியாபாரத்தில் ரகசியமாக பணம் இழந்தவர்.
+C000_SUS_RAGHAVAN_ROUTINE,Closes Stall 2 at 9:30 PM and takes a bus home.,இரவு 9:30க்கு கடை 2ஐ மூடி பேருந்தில் செல்வார்.
+C000_SUS_SELVI,Selvi,செல்வி
+C000_SUS_SELVI_PERS,Cautious and anxious,எச்சரிக்கையும் பதட்டமும் கொண்டவர்
+C000_SUS_SELVI_REL,Accountant handling Sundaram's ledgers,சுந்தரத்தின் கணக்குகளைப் பார்த்த கணக்கர்
+C000_SUS_SELVI_ALIBI,Claims she was at Velanur Medical Shop at 10:00 PM.,இரவு 10:00 மணிக்கு வேலனூர் மருந்தகத்தில் இருந்ததாகக் கூறுகிறார்.
+C000_SUS_SELVI_SECRET,Met a private lender near Town Park to cover family debt.,குடும்பக் கடனுக்காக நகரப் பூங்கா அருகே ஒரு கடன் கொடுப்பவரைச் சந்தித்தார்.
+C000_SUS_SELVI_ROUTINE,Leaves the market around 8:00 PM.,இரவு 8:00 மணி அளவில் சந்தையை விட்டுப் போவார்.
+C000_SUS_VELU,Velu,வேலு
+C000_SUS_VELU_PERS,Blunt but honest,நேரடியாகப் பேசும் நேர்மையானவர்
+C000_SUS_VELU_REL,Night watchman hired by Sundaram,சுந்தரம் நியமித்த இரவுக் காவலாளி
+C000_SUS_VELU_ALIBI,Says he walked south toward Velanur Temple after 10:00 PM.,இரவு 10:00க்குப் பிறகு வேலனூர் கோவில் பக்கம் சென்றதாகக் கூறுகிறார்.
+C000_SUS_VELU_SECRET,Angry over three weeks of unpaid overtime wages.,மூன்று வார கூலி பாக்கியால் கோபமாக இருந்தார்.
+C000_SUS_VELU_ROUTINE,Checks market locks at 10:00 PM.,இரவு 10:00 மணிக்கு சந்தை பூட்டுகளைச் சரிபார்ப்பார்.
+C000_WIT_ANBU,Anbu,அன்பு
+C000_WIT_ANBU_PERS,Observant early riser,கவனிப்பு மிக்க இளைஞர்
+C000_WIT_ANBU_REL,Delivers milk near the Bus Stand and Market,பேருந்து நிலையம் மற்றும் சந்தை அருகே பால் போடுபவர்
+C000_WIT_ANBU_ALIBI,Working near the Bus Stand at 10:20 PM.,இரவு 10:20 மணிக்கு பேருந்து நிலையம் அருகே வேலை செய்தார்.
+C000_WIT_ANBU_SECRET,None,ஏதுமில்லை
+C000_WIT_ANBU_ROUTINE,Loads crates near Bus Stand late evenings.,இரவில் பேருந்து நிலையம் அருகே பெட்டிகளை ஏற்றுவார்.
+C000_WIT_ANBU_SAW,Saw a man hurrying out of the Market alley toward the Bus Stand at 10:20 PM.,இரவு 10:20க்கு சந்தை சந்து வழியாக பேருந்து நிலையம் நோக்கி ஒருவர் அவசரமாகச் சென்றதைப் பார்த்தார்.
+C000_CLUE_WEIGHT_NAME,Iron Scale Weight,இரும்பு தராசுக் கல்
+C000_CLUE_WEIGHT_DESC,A 2 kg iron market weight with a fresh red stain near Stall 3.,கடை 3 அருகே கறை படிந்த 2 கிலோ இரும்பு தராசுக் கல்.
+C000_CLUE_LEDGER_NAME,Torn Spice Ledger,கிழிந்த கணக்குப் புத்தகம்
+C000_CLUE_LEDGER_DESC,"Account page showing a Rs. 80,000 overdue debt marked 'R'.","'R' எனக் குறிக்கப்பட்ட ரூ. 80,000 கடன் நிலுவை கொண்ட கணக்குப் பக்கம்."
+C000_CLUE_SPECS_NAME,Cracked Spectacles,விரிசல் விழுந்த மூக்குக் கண்ணாடி
+C000_CLUE_SPECS_DESC,Reading glasses with a cracked left lens wedged behind Stall 3 crates.,கடை 3 பெட்டிகளுக்குப் பின்னால் சிக்கிய இடது கண்ணாடி விரிசல் விழுந்த மூக்குக் கண்ணாடி.
+C000_CLUE_RECEIPT_NAME,Medical Shop Receipt,மருந்தக ரசீது
+C000_CLUE_RECEIPT_DESC,Printed receipt timed 8:15 PM—confirming the shop closed at 8:30 PM.,இரவு 8:15 என அச்சிடப்பட்ட ரசீது—மருந்தகம் 8:30க்கு மூடப்பட்டதை உறுதி செய்கிறது.
+C000_CLUE_CCTV_BUS_NAME,Bus Stand CCTV Log,பேருந்து நிலைய CCTV பதிவு
+C000_CLUE_CCTV_BUS_DESC,Footage shows Raghavan entering the Bus Stand at 10:28 PM for the 10:30 PM bus.,இரவு 10:28 மணிக்கு ராகவன் 10:30 பேருந்தில் ஏற வந்ததைக் காட்டுகிறது.
+C000_CLUE_ANBU_STMT_NAME,Anbu's Alley Sighting,அன்புவின் சாட்சியம்
+C000_CLUE_ANBU_STMT_DESC,Anbu saw someone hurrying from the Market toward the Bus Stand at 10:20 PM.,இரவு 10:20க்கு சந்தையில் இருந்து பேருந்து நிலையம் நோக்கி ஒருவர் விரைந்ததை அன்பு பார்த்தார்.
+C000_CLUE_OPT_TIRE_NAME,Bicycle Tire Track (Optional),சைக்கிள் டயர் தடம் (விருப்பத் தடயம்)
+C000_CLUE_OPT_TIRE_DESC,A faint bicycle track along the north edge of the market.,சந்தையின் வடக்கு ஓரத்தில் மங்கிய சைக்கிள் டயர் தடம்.
+C000_CLUE_OPT_CUP_NAME,Chipped Clay Cup (Optional),உடைந்த மண் குவளை (விருப்பத் தடயம்)
+C000_CLUE_OPT_CUP_DESC,An old chipped tea cup left on a market bench.,சந்தை பெஞ்சில் விடப்பட்ட பழைய மண் குவளை.
+C000_CCTV_BUS_OBS,10:28 PM: Raghavan arrives breathing hard and boards the 10:30 PM bus.,இரவு 10:28: ராகவன் மூச்சிரைக்க வந்து 10:30 பேருந்தில் ஏறுகிறார்.
+C000_CCTV_MARKET_OBS,Market gate clock is 30 minutes fast; footage is blurry.,சந்தை கேட் கடிகாரம் 30 நிமிடம் முன் ஓடுகிறது; காட்சி மங்கலாக உள்ளது.
+C000_MOTIVE_DEBT,To silence a Rs. 80,000 debt demand,ரூ. 80,000 கடன் நெருக்கடியை மறைக்க
+C000_MOTIVE_LEDGER,To hide missing ledger funds,கணக்குப் புத்தகப் பணக் குறைவை மறைக்க
+C000_MOTIVE_WAGES,Anger over unpaid overtime wages,நிலுவைக் கூலி தராத கோபத்தால்
+C000_METHOD_WEIGHT,Struck with an iron scale weight,இரும்பு தராசுக் கல்லால் தாக்குதல்
+C000_METHOD_POISON,Poisoned tea,விஷம் கலந்த தேநீர்
+C000_METHOD_FALL,Accidental push down steps,படிக்கட்டில் தள்ளிவிடுதல்
+C000_TL_ARG,Loud argument over unpaid spice credit at Stall 1.,கடை 1ல் கடன் பாக்கி குறித்து சத்தமான வாக்குவாதம்.
+C000_TL_SELVI,Selvi bought medicine at 8:15 PM before the shop closed.,கடை மூடுவதற்கு முன் இரவு 8:15க்கு செல்வி மருந்து வாங்கினார்.
+C000_TL_ATTACK,Fatal struggle behind Market Stall 3.,சந்தை கடை 3 பின்னால் தாக்குதல் நடந்தது.
+C000_TL_FLEE,Someone hurried out of the Market alley toward Bus Stand.,சந்தை சந்தில் இருந்து ஒருவர் பேருந்து நிலையம் நோக்கி விரைந்தார்.
+C000_TL_BUS,Raghavan boarded the 10:30 PM bus at Velanur Bus Stand.,வேலனூர் பேருந்து நிலையத்தில் ராகவன் 10:30 பேருந்தில் ஏறினார்.
+C000_CONTRA_BUS_TITLE,Bus Stand Alibi Conflict,பேருந்து நிலைய நேர முரண்பாடு
+C000_CONTRA_BUS_DESC,Claimed 9:45 PM bus conflicts with 10:28 PM Bus Stand CCTV boarding.,9:45 பேருந்தில் சென்றேன் என்ற கூற்று 10:28 CCTV காட்சியுடன் முரண்படுகிறது.
+C000_CONTRA_MED_TITLE,Medical Shop Time Conflict,மருந்தக நேர முரண்பாடு
+C000_CONTRA_MED_DESC,Claimed 10:00 PM visit conflicts with 8:15 PM receipt and 8:30 PM closing time.,10:00க்கு சென்றேன் என்ற கூற்று 8:15 ரசீது மற்றும் 8:30 கடை மூடும் நேரத்துடன் முரண்படுகிறது.
+C000_CONN_DEBT_SPECS,The debt ledger and cracked spectacles point to the same confrontation behind Stall 3.,கடன் புத்தகமும் விரிசல் கண்ணாடியும் கடை 3 பின்னால் நடந்த மோதலை இணைக்கின்றன.
+C000_CONN_WEIGHT_FLEE,The iron scale weight timing matches the 10:20 PM alley sighting toward the Bus Stand.,இரும்புக் கல் தடயம் 10:20 மணிக்கு பேருந்து நிலையம் நோக்கி ஓடிய சாட்சியத்துடன் பொருந்துகிறது.
+C000_ENDING_TEXT,Case solved! The suspect was arrested in Velanur based on solid market and CCTV evidence.,வழக்கு முடிந்தது! சந்தை மற்றும் CCTV ஆதாரங்களின் அடிப்படையில் குற்றவாளி கைது செய்யப்பட்டார்.
+C000_NEWS_TEXT,VELANUR CHRONICLE: Police Inspector solves the {case_title} mystery after uncovering market ledger clues.,வேலனூர் முரசு: சந்தை கணக்கு தடயங்களைக் கொண்டு காவல் ஆய்வாளர் {case_title} வழக்கைத் தீர்த்தார்.
+C000_DLG_MURUGAN_GREET,Inspector! Sundaram's market stall was found open and empty behind Stall 3.,இன்ஸ்பெக்டர்! சுந்தரம் கடை திறந்திருந்தது; கடை 3 பின்னால் அவரைக் கண்டோம்.
+C000_Q_MURUGAN_COMP,Tell me what happened this morning.,இன்று காலை என்ன நடந்தது என்று சொல்லுங்கள்.
+C000_A_MURUGAN_COMP,Check Stall 3 behind Velanur Market right away. I heard loud shouting there yesterday evening.,உடனே வேலனூர் சந்தை கடை 3 பின்னால் பாருங்கள். நேற்று மாலை அங்கே சத்தம் கேட்டது.
+C000_A_MURUGAN_DISPUTE,Sundaram argued with Raghavan about overdue money, and Velu also complained about wages.,சுந்தரம் ராகவனிடம் கடன் பற்றி சண்டை போட்டார்; வேலுவும் கூலி பற்றி புகார் செய்தார்.
+C000_EV_MURUGAN_WEIGHT,That looks like an iron weight from the spice stalls.,இது மசாலா கடைகளில் பயன்படுத்தும் இரும்புக் கல் போல உள்ளது.
+C000_DLG_RAG_GREET,Why stop me here, Inspector? I have spice deliveries to manage.,என்னை ஏன் இங்கே நிறுத்துகிறீர்கள் இன்ஸ்பெக்டர்? எனக்கு வேலை உள்ளது.
+C000_A_RAG_WHERE_ALIBI,I left Stall 2 early and caught the 9:45 PM bus home from Velanur Bus Stand.,நான் கடை 2ஐ சீக்கிரம் மூடி 9:45 பேருந்தில் வீட்டிற்குச் சென்றுவிட்டேன்.
+C000_A_RAG_WHERE_CAUGHT,Alright, maybe I missed the 9:45 bus and waited around... that proves nothing!,சரி, 9:45 பேருந்து தவறியிருக்கலாம்... ஆனால் அது எதையும் நிரூபிக்காது!
+C000_A_RAG_LEDGER,Lots of merchants owe Sundaram money—that torn page could mean anyone!,பல வியாபாரிகள் சுந்தரத்திற்கு கடன் பட்டுள்ளனர்—அந்தத் தாள் யாரையும் குறிக்கலாம்!
+C000_A_RAG_LAST,I saw him packing spice sacks before dusk.,மாலையில் அவர் மசாலா மூட்டைகளைக் கட்டிக் கொண்டிருந்ததைப் பார்த்தேன்.
+C000_EV_RAG_SPECS,Glasses? Plenty of people wear frames like that in town.,மூக்குக் கண்ணாடியா? ஊரில் பலர் இப்படிப்பட்ட கண்ணாடி அணிவார்கள்.
+C000_EV_RAG_CCTV,Those bus stand cameras always have blurry timestamps!,பேருந்து நிலைய கேமராக்கள் எப்போதும் மங்கலாகவே இருக்கும்!
+C000_DLG_SELVI_GREET,Inspector... I am shocked about Sundaram sir.,இன்ஸ்பெக்டர்... சுந்தரம் சார் விஷயம் கேட்டு அதிர்ச்சியாக உள்ளது.
+C000_A_SELVI_WHERE_ALIBI,I was at Velanur Medical Shop around 10:00 PM buying tablets.,இரவு 10:00 மணிக்கு வேலனூர் மருந்தகத்தில் மாத்திரை வாங்கிக் கொண்டிருந்தேன்.
+C000_A_SELVI_WHERE_CONFESS,Okay, I bought medicine earlier at 8:15 PM and met a lender at the park at 10—I was ashamed to say it!,சரி, நான் 8:15க்கே மருந்து வாங்கிவிட்டு 10 மணிக்கு பூங்காவில் கடன் காரரைச் சந்தித்தேன்—சொல்லத் தயங்கினேன்!
+C000_A_SELVI_REL,I worked as his clerk for four years, though we disagreed about some account entries.,நான்கு ஆண்டுகள் கணக்கராக இருந்தேன், சில கணக்குகள் பற்றி கருத்து வேறுபாடு இருந்தது.
+C000_EV_SELVI_RECEIPT,Yes, that 8:15 PM medical receipt is mine. I lied about the 10 PM timing because of my personal debt.,ஆமாம், அந்த 8:15 ரசீது என்னுடையதுதான். என் தனிப்பட்ட கடன் காரணமாக 10 மணி எனப் பொய் சொன்னேன்.
+C000_DLG_VELU_GREET,Vanakkam Inspector. I guard the market gates honestly.,வணக்கம் இன்ஸ்பெக்டர். நான் சந்தை கேட்டை நேர்மையாகக் காவல் காப்பவன்.
+C000_A_VELU_WHERE,I locked the outer gate at 10:00 PM and walked south toward Velanur Temple.,இரவு 10:00க்கு வெளி கேட்டைப் பூட்டிவிட்டு கோவில் பக்கம் நடந்தேன்.
+C000_A_VELU_DISPUTE,Yes, Sundaram owed me three weeks of pay, and I told him off—nothing more.,ஆமாம், எனக்கு மூன்று வார சம்பளம் பாக்கி இருந்தது; அதைக் கேட்டேன், அவ்வளவுதான்.
+C000_EV_VELU_WEIGHT,Those 2 kg weights stay on the stall counters—anyone inside the market could grab one.,அந்த 2 கிலோ கற்கள் கடை மேசையில் இருக்கும்—உள்ளே இருந்த யார் வேண்டுமானாலும் எடுக்கலாம்.
+C000_DLG_ANBU_GREET,Inspector sir, I load milk crates near the Bus Stand every night.,இன்ஸ்பெக்டர் சார், நான் தினமும் இரவு பேருந்து நிலையம் அருகே வேலை செய்வேன்.
+C000_A_ANBU_SAW,Around 10:20 PM, a man rushed out of the Market alley toward the Bus Stand without his glasses!,இரவு 10:20க்கு ஒரு ஆள் சந்தை சந்தில் இருந்து கண்ணாடி இல்லாமல் பேருந்து நிலையம் நோக்கி வேகமாக ஓடினார்!
+
+C000_CLUE_HIDDEN_NOTE_NAME,Scrapped Debt Reminder Note (Hidden Clue),கிழிந்த கடன் நினைவூட்டல் குறிப்பு (மறைந்த தடயம்)
+C000_CLUE_HIDDEN_NOTE_DESC,"Tucked behind Stall 3 crates: 'Pay before Friday or I close the stall account.' Revealed only after checking the ledger.","கடை 3 பெட்டிகளுக்குப் பின்னால் மறைந்திருந்தது: 'வெள்ளிக்குள் கடன் அடைக்கவும்.' கணக்குப் புத்தகத்தைக் கண்டபின் கிடைத்தது."
+C000_CAM_BUS_NAME,Bus Stand Tea Stall Cam,பேருந்து நிலைய தேநீர் கடை கேமரா
+C000_CAM_BUS_2145_OBS,"21:45: Regular market shoppers board the late town bus calmly.","21:45: வழக்கமான சந்தை வாடிக்கையாளர்கள் அமைதியாக பேருந்தில் ஏறுகின்றனர்."
+C000_CAM_MARKET_NAME,Market Gate South Cam,சந்தை தெற்கு நுழைவு கேமரா
+C000_CAM_MKT_GAP_NOTE,Frames missing between 21:10 and 21:35,21:10 முதல் 21:35 வரை காட்சிகள் விடுபட்டுள்ளன
+C000_CAM_MKT_2115_OBS,"Power dip blacked out the market lane DVR for 25 minutes.","மின்தடையால் 25 நிமிடங்கள் பதிவு தடைபட்டது."
+C000_CAM_MKT_BLUR_NOTE,Streetlight glare obscures faces,தெருவிளக்கு ஒளியால் முகம் மங்கலாக உள்ளது
+C000_CAM_MKT_2212_OBS,"A dark figure passes the gate lane toward the temple side; height and face cannot be confirmed cleanly.","ஒரு நிழல் உருவம் கோவில் சாலை பக்கம் செல்கிறது; முகம் தெளிவாகத் தெரியவில்லை."
+C000_CAM_MKT_CLOCK_WARN,Displayed clock offset suspected,கடிகார நேரம் தவறாக இருக்கலாம்
+C000_CAM_MKT_CLOCK_NOTE,"Guard Velu mentioned the gate DVR clock runs 30 minutes fast compared to the temple bell.","கோவில் மணியை விட இந்த கேமரா கடிகாரம் 30 நிமிடம் முன் ஓடுவதாக வேலு குறிப்பிட்டார்."
+C000_CAM_TEMPLE_NAME,Temple Rear Alley Cam,கோவில் பின்புற சந்து கேமரா
+C000_CAM_TEMPLE_MISSING,"Recording missing — cable disconnected during afternoon temple maintenance.","பதிவு இல்லை — மதிய பராமரிப்பு வேலையில் கேபிள் துண்டிக்கப்பட்டது."
+
+C000_HINT_1,Hint 1: Switch to First-Person behind Velanur Market Stall 3 to inspect the ledger and spectacles.,உதவி 1: சந்தை கடை 3 பின்னால் முதல்-நபர் பார்வையில் கணக்குப் புத்தகம் மற்றும் கண்ணாடியை ஆய்வு செய்யுங்கள்.
+C000_HINT_2,Hint 2: After finding the ledger talk to Anbu at the Bus Stand and review his CCTV footage.,உதவி 2: கணக்குப் புத்தகத்தைக் கண்டபின் பேருந்து நிலைய அன்புவைச் சந்தித்து CCTV காட்சியைப் பாருங்கள்.
+C000_HINT_3,Hint 3: Compare each suspect's claimed bus or shop time against the CCTV and receipt times in your Notebook.,உதவி 3: குறிப்பேட்டில் சந்தேக நபர்களின் நேரக் கூற்றை CCTV மற்றும் ரசீது நேரத்துடன் ஒப்பிடுங்கள்.

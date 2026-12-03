@@ -1,0 +1,356 @@
+{
+    "schema_version":  1,
+    "total_levels":  50,
+    "cases":  [
+                  {
+                      "level_number":  1,
+                      "case_id":  "case_001",
+                      "title_key":  "CASE_001_TITLE",
+                      "folder":  "res://cases/case_001",
+                      "status":  "available"
+                  },
+                  {
+                      "level_number":  2,
+                      "case_id":  "case_002",
+                      "title_key":  "C002_TITLE",
+                      "folder":  "res://cases/case_002",
+                      "status":  "locked"
+                  },
+                  {
+                      "level_number":  3,
+                      "case_id":  "case_003",
+                      "title_key":  "C003_TITLE",
+                      "folder":  "res://cases/case_003",
+                      "status":  "locked"
+                  },
+                  {
+                      "level_number":  4,
+                      "case_id":  "case_004",
+                      "title_key":  "C004_TITLE",
+                      "folder":  "res://cases/case_004",
+                      "status":  "locked"
+                  },
+                  {
+                      "level_number":  5,
+                      "case_id":  "case_005",
+                      "title_key":  "C005_TITLE",
+                      "folder":  "res://cases/case_005",
+                      "status":  "locked"
+                  },
+                  {
+                      "level_number":  6,
+                      "case_id":  "case_006",
+                      "title_key":  "C006_TITLE",
+                      "folder":  "res://cases/case_006",
+                      "status":  "locked"
+                  },
+                  {
+                      "level_number":  7,
+                      "case_id":  "case_007",
+                      "title_key":  "C007_TITLE",
+                      "folder":  "res://cases/case_007",
+                      "status":  "locked"
+                  },
+                  {
+                      "level_number":  8,
+                      "case_id":  "case_008",
+                      "title_key":  "C008_TITLE",
+                      "folder":  "res://cases/case_008",
+                      "status":  "locked"
+                  },
+                  {
+                      "level_number":  9,
+                      "case_id":  "case_009",
+                      "title_key":  "C009_TITLE",
+                      "folder":  "res://cases/case_009",
+                      "status":  "locked"
+                  },
+                  {
+                      "level_number":  10,
+                      "case_id":  "case_010",
+                      "title_key":  "C010_TITLE",
+                      "folder":  "res://cases/case_010",
+                      "status":  "locked"
+                  },
+                  {
+                      "level_number":  11,
+                      "case_id":  "case_011",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  12,
+                      "case_id":  "case_012",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  13,
+                      "case_id":  "case_013",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  14,
+                      "case_id":  "case_014",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  15,
+                      "case_id":  "case_015",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  16,
+                      "case_id":  "case_016",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  17,
+                      "case_id":  "case_017",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  18,
+                      "case_id":  "case_018",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  19,
+                      "case_id":  "case_019",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  20,
+                      "case_id":  "case_020",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  21,
+                      "case_id":  "case_021",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  22,
+                      "case_id":  "case_022",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  23,
+                      "case_id":  "case_023",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  24,
+                      "case_id":  "case_024",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  25,
+                      "case_id":  "case_025",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  26,
+                      "case_id":  "case_026",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  27,
+                      "case_id":  "case_027",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  28,
+                      "case_id":  "case_028",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  29,
+                      "case_id":  "case_029",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  30,
+                      "case_id":  "case_030",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  31,
+                      "case_id":  "case_031",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  32,
+                      "case_id":  "case_032",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  33,
+                      "case_id":  "case_033",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  34,
+                      "case_id":  "case_034",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  35,
+                      "case_id":  "case_035",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  36,
+                      "case_id":  "case_036",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  37,
+                      "case_id":  "case_037",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  38,
+                      "case_id":  "case_038",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  39,
+                      "case_id":  "case_039",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  40,
+                      "case_id":  "case_040",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  41,
+                      "case_id":  "case_041",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  42,
+                      "case_id":  "case_042",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  43,
+                      "case_id":  "case_043",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  44,
+                      "case_id":  "case_044",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  45,
+                      "case_id":  "case_045",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  46,
+                      "case_id":  "case_046",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  47,
+                      "case_id":  "case_047",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  48,
+                      "case_id":  "case_048",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  49,
+                      "case_id":  "case_049",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  },
+                  {
+                      "level_number":  50,
+                      "case_id":  "case_050",
+                      "title_key":  "",
+                      "folder":  "",
+                      "status":  "coming_soon"
+                  }
+              ]
+}

@@ -1,0 +1,33 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_005",
+    "killer_id":  "prakash",
+    "true_motive_id":  "motive_house_fraud",
+    "true_method_id":  "method_pill_swap",
+    "proof_evidence_ids":  [
+                               "c501",
+                               "c502",
+                               "c505",
+                               "c504",
+                               "c506",
+                               "c503"
+                           ],
+    "required_proof_groups":  [
+                                  [
+                                      "c501",
+                                      "c502",
+                                      "c505"
+                                  ],
+                                  [
+                                      "c504",
+                                      "c503"
+                                  ]
+                              ],
+    "minimum_evidence_count":  3,
+    "true_timeline":  [
+                          "Tricked nearly-blind Ramanathan into signing Rs.18L sale deed.",
+                          "Intercepted cancellation post \u0026 daughter letters.",
+                          "Swapped heart tablets with vitamins.",
+                          "Phoned Dr. Sivakumar 7:35 AM before porch act."
+                      ]
+}

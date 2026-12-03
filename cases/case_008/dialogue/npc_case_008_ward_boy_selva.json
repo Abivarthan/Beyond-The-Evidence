@@ -1,0 +1,30 @@
+{
+    "npc_id":  "ward_boy_selva",
+    "name_key":  "C008_WIT_WARD_BOY_SELVA",
+    "role_key":  "C008_ROLE_WARD_BOY_SELVA",
+    "greeting_key":  "C008_DLG_WARD_BOY_SELVA_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_wb",
+                          "category":  "general",
+                          "question_key":  "C008_Q_WARD_BOY_SELVA_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C008_A_WARD_BOY_SELVA_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_wb_icu",
+                                                "set_flag":  "unlocked_hosp_cams"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

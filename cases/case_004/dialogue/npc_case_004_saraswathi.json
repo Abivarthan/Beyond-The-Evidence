@@ -1,0 +1,28 @@
+{
+    "npc_id":  "saraswathi",
+    "name_key":  "C004_WIT_SARASWATHI",
+    "role_key":  "C004_ROLE_SARASWATHI",
+    "greeting_key":  "C004_DLG_SARASWATHI_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_sar",
+                          "category":  "general",
+                          "question_key":  "C004_Q_SARASWATHI_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C004_A_SARASWATHI_1_1",
+                                                "answer_type":  "truthful"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

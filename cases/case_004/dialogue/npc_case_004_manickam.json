@@ -1,0 +1,30 @@
+{
+    "npc_id":  "manickam",
+    "name_key":  "C004_WIT_MANICKAM",
+    "role_key":  "C004_ROLE_MANICKAM",
+    "greeting_key":  "C004_DLG_MANICKAM_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_sch",
+                          "category":  "whereabouts",
+                          "question_key":  "C004_Q_MANICKAM_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C004_A_MANICKAM_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_school_gate_log",
+                                                "set_flag":  "learned_school_gate"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

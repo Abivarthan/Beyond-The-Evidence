@@ -1,0 +1,42 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://town/locked_area_barrier.gd" id="1_barrier_script"]
+[ext_resource type="FontFile" path="res://UI/tamil_fallback_font.tres" id="2_font"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_barrier"]
+resource_local_to_scene = true
+size = Vector3(6, 3, 0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_barrier"]
+resource_local_to_scene = true
+size = Vector3(6, 3, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_barrier"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0.95, 0.22, 0.16, 0.45)
+
+[node name="LockedAreaBarrier" type="StaticBody3D"]
+collision_layer = 1
+collision_mask = 0
+script = ExtResource("1_barrier_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_barrier")
+
+[node name="BarrierMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+visibility_range_end = 120.0
+mesh = SubResource("BoxMesh_barrier")
+surface_material_override/0 = SubResource("StandardMaterial3D_barrier")
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7, 0)
+visibility_range_end = 60.0
+billboard = 1
+modulate = Color(1, 0.85, 0.4, 1)
+font = ExtResource("2_font")
+text = "LOCKED AREA"
+font_size = 36
+outline_size = 8

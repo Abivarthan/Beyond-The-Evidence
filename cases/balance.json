@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "base_coins_by_tier": [
+    {"min_level": 1, "max_level": 5, "coins": 100},
+    {"min_level": 6, "max_level": 10, "coins": 150},
+    {"min_level": 11, "max_level": 15, "coins": 200},
+    {"min_level": 16, "max_level": 20, "coins": 250},
+    {"min_level": 21, "max_level": 25, "coins": 300},
+    {"min_level": 26, "max_level": 30, "coins": 350},
+    {"min_level": 31, "max_level": 35, "coins": 400},
+    {"min_level": 36, "max_level": 40, "coins": 450},
+    {"min_level": 41, "max_level": 45, "coins": 500},
+    {"min_level": 46, "max_level": 50, "coins": 600}
+  ],
+  "bonus_coins": {
+    "perfect_investigation": 40,
+    "correct_motive_and_method": 15,
+    "important_evidence": 20,
+    "correct_timeline": 15,
+    "no_wrong_accusations": 25
+  },
+  "deductions": {
+    "wrong_accusation_coins": 50,
+    "failed_investigation_coins": 25,
+    "serious_repeated_failure_coins": 75,
+    "repeated_failure_threshold": 2,
+    "retry_resume_coin_cost": 40
+  },
+  "scoring": {
+    "correct_suspect_points": 400,
+    "evidence_per_proof_points": 100,
+    "correct_motive_points": 120,
+    "correct_method_points": 120,
+    "consistent_timeline_points": 100,
+    "required_clues_full_points": 150,
+    "no_wrong_accusations_points": 100,
+    "wrong_accusation_point_penalty": 150,
+    "poor_investigation_point_penalty": 80,
+    "poor_investigation_threshold_percent": 50.0,
+    "star_thresholds": {
+      "star_1": 350,
+      "star_2": 750,
+      "star_3": 980
+    }
+  },
+  "reputation": {
+    "starting_reputation": 50,
+    "min_reputation": 0,
+    "star_1_gain": 4,
+    "star_2_gain": 8,
+    "star_3_gain": 14,
+    "wrong_accusation_loss": 5,
+    "case_failure_loss": 8
+  },
+  "difficulties": {
+    "easy": {
+      "label_key": "DIFF_EASY",
+      "desc_key": "DIFF_EASY_DESC",
+      "max_accusations": 5,
+      "hint_limit": 3,
+      "penalty_multiplier": 0.5,
+      "score_multiplier": 0.85,
+      "reputation_multiplier": 0.85,
+      "extra_proof_clues": 0,
+      "allow_b_nudge": true,
+      "retry_mode": "resume",
+      "retry_bonus_accusations": 2
+    },
+    "normal": {
+      "label_key": "DIFF_NORMAL",
+      "desc_key": "DIFF_NORMAL_DESC",
+      "max_accusations": 3,
+      "hint_limit": 1,
+      "penalty_multiplier": 1.0,
+      "score_multiplier": 1.0,
+      "reputation_multiplier": 1.0,
+      "extra_proof_clues": 0,
+      "allow_b_nudge": false,
+      "retry_mode": "resume",
+      "retry_bonus_accusations": 1
+    },
+    "detective": {
+      "label_key": "DIFF_DETECTIVE",
+      "desc_key": "DIFF_DETECTIVE_DESC",
+      "max_accusations": 2,
+      "hint_limit": 0,
+      "penalty_multiplier": 1.5,
+      "score_multiplier": 1.25,
+      "reputation_multiplier": 1.25,
+      "extra_proof_clues": 1,
+      "allow_b_nudge": false,
+      "retry_mode": "restart",
+      "retry_bonus_accusations": 0
+    }
+  }
+}

@@ -1,0 +1,504 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_009",
+    "level_number":  9,
+    "title_key":  "C009_TITLE",
+    "difficulty_tier":  2,
+    "category":  "multi_suspect",
+    "initial_description_key":  "C009_INIT_DESC",
+    "crime_location_id":  "river_bridge",
+    "crime_scene_area":  {
+                             "position":  [
+                                              95,
+                                              0,
+                                              12
+                                          ]
+                         },
+    "initial_flags":  [
+
+                      ],
+    "post_solve_flag":  "case_009_solved",
+    "hints":  [
+                  "C009_HINT_1",
+                  "C009_HINT_2",
+                  "C009_HINT_3"
+              ],
+    "victim":  {
+                   "id":  "victim_valarmathi",
+                   "name_key":  "C009_VICTIM_NAME",
+                   "age":  38,
+                   "occupation_key":  "C009_VICTIM_OCC",
+                   "last_known_location_id":  "river_bridge",
+                   "relationships_key":  "C009_VICTIM_REL",
+                   "visible_cause_of_death_key":  "C009_VICTIM_COD",
+                   "estimated_time_of_death":  "Monday ~18:10 PM (Carried to bridge 19:25 PM)"
+               },
+    "complaint":  {
+                      "complainant_npc_id":  "fisherman_murugan",
+                      "complaint_text_key":  "C009_COMPLAINT_TXT",
+                      "arrival_condition":  "case_start",
+                      "dialogue_file":  "dialogue/npc_case_009_fisherman_murugan.json"
+                  },
+    "suspects":  [
+                     {
+                         "id":  "ganapathy",
+                         "name_key":  "C009_SUS_GANAPATHY",
+                         "personality_key":  "C009_SUS_GANAPATHY_PERS",
+                         "relationship_key":  "C009_SUS_GANAPATHY_REL",
+                         "claimed_alibi_key":  "C009_SUS_GANAPATHY_ALIBI",
+                         "routine_key":  "C009_SUS_GANAPATHY_ROUT",
+                         "home_location_id":  "river_bridge",
+                         "location_id":  "LOC_RIVER_BRIDGE",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                86,
+                                                0,
+                                                4
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.92,
+                                             0.9,
+                                             0.86
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_009_ganapathy.json"
+                     },
+                     {
+                         "id":  "elango",
+                         "name_key":  "C009_SUS_ELANGO",
+                         "personality_key":  "C009_SUS_ELANGO_PERS",
+                         "relationship_key":  "C009_SUS_ELANGO_REL",
+                         "claimed_alibi_key":  "C009_SUS_ELANGO_ALIBI",
+                         "routine_key":  "C009_SUS_ELANGO_ROUT",
+                         "home_location_id":  "river_bridge",
+                         "location_id":  "LOC_HOUSE1",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -16,
+                                                0,
+                                                -39
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.42,
+                                             0.56,
+                                             0.72
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_009_elango.json"
+                     },
+                     {
+                         "id":  "sakthivel",
+                         "name_key":  "C009_SUS_SAKTHIVEL",
+                         "personality_key":  "C009_SUS_SAKTHIVEL_PERS",
+                         "relationship_key":  "C009_SUS_SAKTHIVEL_REL",
+                         "claimed_alibi_key":  "C009_SUS_SAKTHIVEL_ALIBI",
+                         "routine_key":  "C009_SUS_SAKTHIVEL_ROUT",
+                         "home_location_id":  "river_bridge",
+                         "location_id":  "LOC_BUS_STAND",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -64,
+                                                0,
+                                                12
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.74,
+                                             0.56,
+                                             0.34
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_009_sakthivel.json"
+                     },
+                     {
+                         "id":  "pandian",
+                         "name_key":  "C009_SUS_PANDIAN",
+                         "personality_key":  "C009_SUS_PANDIAN_PERS",
+                         "relationship_key":  "C009_SUS_PANDIAN_REL",
+                         "claimed_alibi_key":  "C009_SUS_PANDIAN_ALIBI",
+                         "routine_key":  "C009_SUS_PANDIAN_ROUT",
+                         "home_location_id":  "river_bridge",
+                         "location_id":  "LOC_SCHOOL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                46,
+                                                0,
+                                                -76
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.58,
+                                             0.54,
+                                             0.44
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_009_pandian.json"
+                     }
+                 ],
+    "witnesses":  [
+                      {
+                          "id":  "fisherman_murugan",
+                          "name_key":  "C009_WIT_FISHERMAN_MURUGAN",
+                          "role_key":  "C009_ROLE_FISHERMAN_MURUGAN",
+                          "location_id":  "LOC_POLICE_STATION",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -18.5,
+                                                 0,
+                                                 -14.5
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.38,
+                                              0.58,
+                                              0.72
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_009_fisherman_murugan.json"
+                      },
+                      {
+                          "id":  "kiln_worker_bus",
+                          "name_key":  "C009_WIT_KILN_WORKER_BUS",
+                          "role_key":  "C009_ROLE_KILN_WORKER_BUS",
+                          "location_id":  "LOC_RIVER_BRIDGE",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 82,
+                                                 0,
+                                                 12
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.62,
+                                              0.42,
+                                              0.34
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_009_kiln_worker_bus.json"
+                      }
+                  ],
+    "other_npcs":  [
+
+                   ],
+    "evidence":  [
+                     {
+                         "id":  "c901",
+                         "name_key":  "C009_C901_NAME",
+                         "description_key":  "C009_C901_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "river_bridge",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "ganapathy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c9_dump"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "found_c901",
+                         "world_position":  [
+                                                95,
+                                                0.4,
+                                                12
+                                            ]
+                     },
+                     {
+                         "id":  "c902",
+                         "name_key":  "C009_C902_NAME",
+                         "description_key":  "C009_C902_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "hospital",
+                         "discovery_method":  "town_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "ganapathy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c9_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                88,
+                                                0.4,
+                                                10
+                                            ]
+                     },
+                     {
+                         "id":  "c903",
+                         "name_key":  "C009_C903_NAME",
+                         "description_key":  "C009_C903_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "hospital",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "ganapathy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c9_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                64,
+                                                0.4,
+                                                -56
+                                            ]
+                     },
+                     {
+                         "id":  "c904",
+                         "name_key":  "C009_C904_NAME",
+                         "description_key":  "C009_C904_DESC",
+                         "type":  "digital",
+                         "discovery_location_id":  "river_bridge",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "ganapathy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c9_tower"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -60,
+                                                0.4,
+                                                -14
+                                            ]
+                     },
+                     {
+                         "id":  "c905",
+                         "name_key":  "C009_C905_NAME",
+                         "description_key":  "C009_C905_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "river_bridge",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "ganapathy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c9_dump"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  ""
+                     },
+                     {
+                         "id":  "c906",
+                         "name_key":  "C009_C906_NAME",
+                         "description_key":  "C009_C906_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "river_bridge",
+                         "discovery_method":  "container_search",
+                         "relevance":  "optional",
+                         "linked_suspects":  [
+                                                 "ganapathy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c9_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                84.5,
+                                                0.35,
+                                                3
+                                            ]
+                     },
+                     {
+                         "id":  "c907",
+                         "name_key":  "C009_C907_NAME",
+                         "description_key":  "C009_C907_DESC",
+                         "type":  "financial",
+                         "discovery_location_id":  "river_bridge",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "ganapathy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c9_tower"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "learned_land_deadline"
+                     }
+                 ],
+    "cctv_cameras":  [
+                         {
+                             "id":  "cam_karuppur_tea",
+                             "name_key":  "C009_CAM_CAM_KARUPPUR_TEA_NAME",
+                             "location_id":  "river_bridge",
+                             "owner_npc_id":  "kiln_worker_bus",
+                             "time_range":  "Mon 18:00 - 21:00",
+                             "observation_key":  "C009_CAM_CAM_KARUPPUR_TEA_OBS",
+                             "summary_key":  "C009_CAM_CAM_KARUPPUR_TEA_OBS",
+                             "note_key":  "C009_CAM_CAM_KARUPPUR_TEA_OBS",
+                             "quality":  "useful",
+                             "unlock_flag":  "",
+                             "entries":  [
+                                             {
+                                                 "id":  "kr1",
+                                                 "time":  "19:25",
+                                                 "still_icon_type":  "van",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C009_CAM_CAM_KARUPPUR_TEA_KR1_OBS",
+                                                 "bookmark_clue_id":  "c905"
+                                             },
+                                             {
+                                                 "id":  "kr2",
+                                                 "time":  "20:05",
+                                                 "still_icon_type":  "van",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C009_CAM_CAM_KARUPPUR_TEA_KR2_OBS"
+                                             }
+                                         ]
+                         }
+                     ],
+    "motives":  [
+                    {
+                        "id":  "motive_highway_land_compensation",
+                        "suspect_id":  "ganapathy",
+                        "label_key":  "C009_MOT_MOTIVE_HIGHWAY_LAND_COMPENSATION"
+                    },
+                    {
+                        "id":  "motive_marital_quarrel",
+                        "suspect_id":  "elango",
+                        "label_key":  "C009_MOT_MOTIVE_MARITAL_QUARREL"
+                    },
+                    {
+                        "id":  "motive_broker_commission",
+                        "suspect_id":  "sakthivel",
+                        "label_key":  "C009_MOT_MOTIVE_BROKER_COMMISSION"
+                    }
+                ],
+    "accusation_methods":  [
+                               {
+                                   "id":  "method_kiln_rod",
+                                   "label_key":  "C009_MET_METHOD_KILN_ROD"
+                               },
+                               {
+                                   "id":  "method_bridge_drown",
+                                   "label_key":  "C009_MET_METHOD_BRIDGE_DROWN"
+                               },
+                               {
+                                   "id":  "method_bus_accident",
+                                   "label_key":  "C009_MET_METHOD_BUS_ACCIDENT"
+                               }
+                           ],
+    "timeline":  [
+                     {
+                         "id":  "tl_c9_tower",
+                         "time":  "Mon 17:10",
+                         "description_key":  "C009_TL_TL_C9_TOWER",
+                         "actor_id":  "ganapathy",
+                         "supporting_evidence":  [
+                                                     "c904",
+                                                     "c907"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c9_murder",
+                         "time":  "Mon 18:10",
+                         "description_key":  "C009_TL_TL_C9_MURDER",
+                         "actor_id":  "ganapathy",
+                         "supporting_evidence":  [
+                                                     "c902",
+                                                     "c903",
+                                                     "c906"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c9_dump",
+                         "time":  "Mon 19:25",
+                         "description_key":  "C009_TL_TL_C9_DUMP",
+                         "actor_id":  "ganapathy",
+                         "supporting_evidence":  [
+                                                     "c901",
+                                                     "c905"
+                                                 ]
+                     }
+                 ],
+    "contradictions":  [
+                           {
+                               "id":  "con_gana_bus",
+                               "title_key":  "C009_CON_CON_GANA_BUS_T",
+                               "description_key":  "C009_CON_CON_GANA_BUS_D",
+                               "claim_a_key":  "C009_CON_CON_GANA_BUS_A",
+                               "evidence_b_key":  "C009_CON_CON_GANA_BUS_B",
+                               "required_clues":  [
+                                                      "c905",
+                                                      "c907"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_gana_bus_duty",
+                                                           "stmt_kiln_conductor"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           },
+                           {
+                               "id":  "con_suicide_mud",
+                               "title_key":  "C009_CON_CON_SUICIDE_MUD_T",
+                               "description_key":  "C009_CON_CON_SUICIDE_MUD_D",
+                               "claim_a_key":  "C009_CON_CON_SUICIDE_MUD_A",
+                               "evidence_b_key":  "C009_CON_CON_SUICIDE_MUD_B",
+                               "required_clues":  [
+                                                      "c901",
+                                                      "c902",
+                                                      "c903"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_river_grey_sand"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           }
+                       ],
+    "evidence_connections":  [
+                                 {
+                                     "id":  "cn_kiln_bridge",
+                                     "clue_ids":  [
+                                                      "c901",
+                                                      "c902",
+                                                      "c904"
+                                                  ],
+                                     "note_key":  "C009_CONN_CN_KILN_BRIDGE"
+                                 },
+                                 {
+                                     "id":  "cn_van_staging",
+                                     "clue_ids":  [
+                                                      "c903",
+                                                      "c905"
+                                                  ],
+                                     "note_key":  "C009_CONN_CN_VAN_STAGING"
+                                 }
+                             ],
+    "location_unlocks":  [
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "river_bridge",
+                                 "initial_unlocked":  true
+                             },
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "hospital",
+                                 "initial_unlocked":  true
+                             }
+                         ],
+    "accusation_requirements":  {
+                                    "required_fields":  [
+                                                            "suspect",
+                                                            "motive",
+                                                            "evidence",
+                                                            "method"
+                                                        ],
+                                    "minimum_evidence_count":  3
+                                },
+    "ending":  {
+                   "news_report_key":  "C009_NEWS_BODY",
+                   "ending_text_key":  "C009_ENDING_TXT",
+                   "news_headline_key":  "C009_NEWS_HEAD",
+                   "arrest_sequence_id":  "case_009_arrest"
+               }
+}

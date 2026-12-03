@@ -1,0 +1,218 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://investigation/accusation_ui.gd" id="1_acc_script"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dim"]
+bg_color = Color(0.03, 0.05, 0.08, 0.8)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.1, 0.13, 0.19, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.92, 0.65, 0.3, 0.92)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_form"]
+bg_color = Color(0.14, 0.18, 0.25, 0.95)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_confirm"]
+bg_color = Color(0.12, 0.14, 0.2, 0.99)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.72, 0.34, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="AccusationUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_acc_script")
+
+[node name="DimBackground" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dim")
+
+[node name="SafeMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 16.0
+offset_right = -24.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainPanel" type="PanelContainer" parent="SafeMargin"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="InnerMargin" type="MarginContainer" parent="SafeMargin/MainPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 14
+
+[node name="RootVBox" type="VBoxContainer" parent="SafeMargin/MainPanel/InnerMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderRow" type="HBoxContainer" parent="SafeMargin/MainPanel/InnerMargin/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.85, 0.45, 1)
+theme_override_font_sizes/font_size = 22
+text = "Make Accusation"
+
+[node name="AttemptsLabel" type="Label" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/HeaderRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "Normal | Left: 3/3"
+
+[node name="CloseButton" type="Button" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/HeaderRow"]
+custom_minimum_size = Vector2(110, 44)
+layout_mode = 2
+text = "Close"
+
+[node name="StatusBanner" type="Label" parent="SafeMargin/MainPanel/InnerMargin/RootVBox"]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Status message"
+autowrap_mode = 3
+
+[node name="FormScroll" type="ScrollContainer" parent="SafeMargin/MainPanel/InnerMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_form")
+
+[node name="FormVBox" type="VBoxContainer" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FormScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="SuspectLabel" type="Label" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FormScroll/FormVBox"]
+layout_mode = 2
+text = "1. Suspect"
+
+[node name="SuspectOption" type="OptionButton" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FormScroll/FormVBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+
+[node name="MotiveLabel" type="Label" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FormScroll/FormVBox"]
+layout_mode = 2
+text = "2. Motive"
+
+[node name="MotiveOption" type="OptionButton" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FormScroll/FormVBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+
+[node name="MethodLabel" type="Label" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FormScroll/FormVBox"]
+layout_mode = 2
+text = "3. Method"
+
+[node name="MethodOption" type="OptionButton" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FormScroll/FormVBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+
+[node name="EvidenceLabel" type="Label" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FormScroll/FormVBox"]
+layout_mode = 2
+text = "4. Supporting Evidence"
+
+[node name="EvidenceCheckList" type="VBoxContainer" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FormScroll/FormVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="FooterRow" type="HBoxContainer" parent="SafeMargin/MainPanel/InnerMargin/RootVBox"]
+layout_mode = 2
+alignment = 2
+
+[node name="SubmitButton" type="Button" parent="SafeMargin/MainPanel/InnerMargin/RootVBox/FooterRow"]
+custom_minimum_size = Vector2(230, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.88, 0.45, 1)
+text = "Submit Accusation"
+
+[node name="ConfirmOverlay" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -190.0
+offset_right = 300.0
+offset_bottom = 190.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_confirm")
+
+[node name="ConfirmMargin" type="MarginContainer" parent="ConfirmOverlay"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 18
+
+[node name="ConfirmVBox" type="VBoxContainer" parent="ConfirmOverlay/ConfirmMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ConfirmTitle" type="Label" parent="ConfirmOverlay/ConfirmMargin/ConfirmVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.4, 1)
+theme_override_font_sizes/font_size = 20
+text = "Confirm Charge"
+
+[node name="ConfirmBody" type="Label" parent="ConfirmOverlay/ConfirmMargin/ConfirmVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Summary"
+autowrap_mode = 3
+
+[node name="ConfirmBtns" type="HBoxContainer" parent="ConfirmOverlay/ConfirmMargin/ConfirmVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+
+[node name="CancelBtn" type="Button" parent="ConfirmOverlay/ConfirmMargin/ConfirmVBox/ConfirmBtns"]
+custom_minimum_size = Vector2(130, 48)
+layout_mode = 2
+text = "Cancel"
+
+[node name="ConfirmBtn" type="Button" parent="ConfirmOverlay/ConfirmMargin/ConfirmVBox/ConfirmBtns"]
+custom_minimum_size = Vector2(180, 48)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.65, 0.5, 1)
+text = "Confirm Charge"

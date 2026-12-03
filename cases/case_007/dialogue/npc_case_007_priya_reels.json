@@ -1,0 +1,30 @@
+{
+    "npc_id":  "priya_reels",
+    "name_key":  "C007_WIT_PRIYA_REELS",
+    "role_key":  "C007_ROLE_PRIYA_REELS",
+    "greeting_key":  "C007_DLG_PRIYA_REELS_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_pr",
+                          "category":  "evidence",
+                          "question_key":  "C007_Q_PRIYA_REELS_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C007_A_PRIYA_REELS_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_priya_gap",
+                                                "set_flag":  "verified_photo_gap"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

@@ -1,0 +1,30 @@
+{
+  "npc_id": "anbu",
+  "name_key": "C000_WIT_ANBU",
+  "role_key": "C000_ROLE_DELIVERY",
+  "greeting_key": "C000_DLG_ANBU_GREET",
+  "questions": [
+    {
+      "id": "q_suspicious",
+      "category": "suspicious",
+      "question_key": "Q_SUSPICIOUS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C000_A_ANBU_SAW",
+          "answer_type": "truthful",
+          "set_flag": "heard_anbu_1020",
+          "grant_statement": "stmt_anbu_witness"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

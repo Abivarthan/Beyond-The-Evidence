@@ -1,0 +1,35 @@
+{
+    "npc_id":  "ramalingam",
+    "name_key":  "C003_SUS_RAMALINGAM",
+    "role_key":  "C003_ROLE_RAMALINGAM",
+    "greeting_key":  "C003_DLG_RAMALINGAM_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_call",
+                          "category":  "last_seen",
+                          "question_key":  "C003_Q_RAMALINGAM_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C003_A_RAMALINGAM_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_rama_call_1015",
+                                                "set_flag":  "asked_rama_jewels"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c301":  {
+                                            "answer_key":  "C003_EVR_RAMALINGAM_C301",
+                                            "answer_type":  "truthful",
+                                            "set_flag":  "asked_rama_jewels"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

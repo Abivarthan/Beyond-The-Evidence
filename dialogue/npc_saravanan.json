@@ -1,0 +1,74 @@
+{
+  "npc_id": "saravanan",
+  "name_key": "NPC_SARAVANAN_NAME",
+  "role_key": "ROLE_GROCERY",
+  "greeting_key": "DLG_SARAVANAN_GREET",
+  "questions": [
+    {
+      "id": "q_last_seen",
+      "category": "last_seen",
+      "question_key": "Q_LAST_SEEN",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_SARAVANAN_LAST_SEEN",
+          "answer_type": "truthful"
+        }
+      ]
+    },
+    {
+      "id": "q_finances",
+      "category": "finances",
+      "question_key": "Q_FINANCES",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_SARAVANAN_FINANCES",
+          "answer_type": "incomplete"
+        }
+      ]
+    },
+    {
+      "id": "q_disputes",
+      "category": "disputes",
+      "question_key": "Q_DISPUTES",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_SARAVANAN_DISPUTES",
+          "answer_type": "lying"
+        }
+      ]
+    },
+    {
+      "id": "q_unlocked_receipt",
+      "category": "disputes",
+      "question_key": "Q_UNLOCKED_FLAG",
+      "required_flag": "found_evidence_test",
+      "repeatable": false,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_SARAVANAN_UNLOCKED",
+          "answer_type": "truthful"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "ev_broken_watch": {
+      "answer_key": "DLG_SARAVANAN_EV_WATCH",
+      "answer_type": "evasive"
+    },
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

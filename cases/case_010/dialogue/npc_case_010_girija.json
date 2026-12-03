@@ -1,0 +1,29 @@
+{
+    "npc_id":  "girija",
+    "name_key":  "C010_SUS_GIRIJA",
+    "role_key":  "C010_ROLE_GIRIJA",
+    "greeting_key":  "C010_DLG_GIRIJA_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_gj",
+                          "category":  "finances",
+                          "question_key":  "C010_Q_GIRIJA_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C010_A_GIRIJA_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_girija_relative"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

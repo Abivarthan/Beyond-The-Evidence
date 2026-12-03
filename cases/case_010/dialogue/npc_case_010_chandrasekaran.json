@@ -1,0 +1,37 @@
+{
+    "npc_id":  "chandrasekaran",
+    "name_key":  "C010_SUS_CHANDRASEKARAN",
+    "role_key":  "C010_ROLE_CHANDRASEKARAN",
+    "greeting_key":  "C010_DLG_CHANDRASEKARAN_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_van",
+                          "category":  "whereabouts",
+                          "question_key":  "C010_Q_CHANDRASEKARAN_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C010_A_CHANDRASEKARAN_1_1",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_chandra_raja_van"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c1004":  {
+                                             "answer_key":  "C010_EVR_CHANDRASEKARAN_C1004",
+                                             "answer_type":  "evasive"
+                                         },
+                               "c1006":  {
+                                             "answer_key":  "C010_EVR_CHANDRASEKARAN_C1006",
+                                             "answer_type":  "evasive"
+                                         },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

@@ -1,0 +1,29 @@
+{
+    "npc_id":  "tamilarasi",
+    "name_key":  "C007_SUS_TAMILARASI",
+    "role_key":  "C007_ROLE_TAMILARASI",
+    "greeting_key":  "C007_DLG_TAMILARASI_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_tm",
+                          "category":  "whereabouts",
+                          "question_key":  "C007_Q_TAMILARASI_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C007_A_TAMILARASI_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_tamil_white_shirt"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

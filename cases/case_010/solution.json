@@ -1,0 +1,33 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_010",
+    "killer_id":  "chandrasekaran",
+    "true_motive_id":  "motive_embezzled_maintenance_fund",
+    "true_method_id":  "method_staged_accidents_three",
+    "proof_evidence_ids":  [
+                               "c1004",
+                               "c1006",
+                               "c1001",
+                               "c1002",
+                               "c1003",
+                               "c1005"
+                           ],
+    "required_proof_groups":  [
+                                  [
+                                      "c1004",
+                                      "c1006"
+                                  ],
+                                  [
+                                      "c1001",
+                                      "c1002",
+                                      "c1003"
+                                  ]
+                              ],
+    "minimum_evidence_count":  3,
+    "true_timeline":  [
+                          "Siphoned Rs. 42 lakh into wife\u0027s cousin\u0027s fake \u0027Sri Sai\u0027 account.",
+                          "Week 1: Used spare key to loosen Subramaniam\u0027s balcony bolts.",
+                          "Week 2: Used spare key to tamper Annapoorani\u0027s gas fitting.",
+                          "Week 3: Signed out white van 5:50 AM to hit Ravi Shankar; planned Thursday basement ambush on Dr. Prabha."
+                      ]
+}

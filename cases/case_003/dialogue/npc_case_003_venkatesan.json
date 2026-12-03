@@ -1,0 +1,37 @@
+{
+    "npc_id":  "venkatesan",
+    "name_key":  "C003_SUS_VENKATESAN",
+    "role_key":  "C003_ROLE_VENKATESAN",
+    "greeting_key":  "C003_DLG_VENKATESAN_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_arrival",
+                          "category":  "whereabouts",
+                          "question_key":  "C003_Q_VENKATESAN_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C003_A_VENKATESAN_1_1",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_venk_bus_bench"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c304":  {
+                                            "answer_key":  "C003_EVR_VENKATESAN_C304",
+                                            "answer_type":  "evasive"
+                                        },
+                               "c306":  {
+                                            "answer_key":  "C003_EVR_VENKATESAN_C306",
+                                            "answer_type":  "evasive"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

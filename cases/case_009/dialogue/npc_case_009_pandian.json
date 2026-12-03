@@ -1,0 +1,29 @@
+{
+    "npc_id":  "pandian",
+    "name_key":  "C009_SUS_PANDIAN",
+    "role_key":  "C009_ROLE_PANDIAN",
+    "greeting_key":  "C009_DLG_PANDIAN_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_pd",
+                          "category":  "last_seen",
+                          "question_key":  "C009_Q_PANDIAN_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C009_A_PANDIAN_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_pandian_kiln"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

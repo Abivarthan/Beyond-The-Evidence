@@ -1,0 +1,40 @@
+{
+  "npc_id": "perumal",
+  "name_key": "C001_WIT_PERUMAL",
+  "role_key": "C001_ROLE_PERUMAL",
+  "greeting_key": "C001_DLG_PERUMAL_GREET",
+  "questions": [
+    {
+      "id": "q_finances",
+      "category": "finances",
+      "question_key": "Q_FINANCES",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "confronted_senthil",
+          "answer_key": "C001_A_PERUMAL_PAID",
+          "answer_type": "truthful",
+          "grant_statement": "stmt_perumal_905"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_PERUMAL_BUSY",
+          "answer_type": "evasive"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "c111": {
+      "answer_key": "C001_A_PERUMAL_PAID",
+      "answer_type": "truthful",
+      "set_flag": "confronted_senthil",
+      "grant_statement": "stmt_perumal_905"
+    },
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

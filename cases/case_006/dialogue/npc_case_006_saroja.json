@@ -1,0 +1,29 @@
+{
+    "npc_id":  "saroja",
+    "name_key":  "C006_SUS_SAROJA",
+    "role_key":  "C006_ROLE_SAROJA",
+    "greeting_key":  "C006_DLG_SAROJA_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_sr",
+                          "category":  "whereabouts",
+                          "question_key":  "C006_Q_SAROJA_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C006_A_SAROJA_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_saroja_bills"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

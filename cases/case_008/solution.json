@@ -1,0 +1,31 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_008",
+    "killer_id":  "dr_aravind",
+    "true_motive_id":  "motive_medical_record_coverup",
+    "true_method_id":  "method_roof_shove",
+    "proof_evidence_ids":  [
+                               "c803",
+                               "c804",
+                               "c805",
+                               "c801",
+                               "c802"
+                           ],
+    "required_proof_groups":  [
+                                  [
+                                      "c803",
+                                      "c804"
+                                  ],
+                                  [
+                                      "c805",
+                                      "c801"
+                                  ]
+                              ],
+    "minimum_evidence_count":  3,
+    "true_timeline":  [
+                          "01:55 - Aravind edited Ramu\u0027s ICU dosing chart.",
+                          "02:30 - Surgeon noticed edit.",
+                          "03:05 - Surgeon walked up to roof.",
+                          "03:12-03:24 - Aravind unlocked roof (Code #2) and shoved him over west parapet."
+                      ]
+}

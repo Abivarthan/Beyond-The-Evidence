@@ -1,0 +1,745 @@
+[gd_scene load_steps=20 format=3]
+
+[ext_resource type="Script" path="res://UI/hud.gd" id="1_hud_script"]
+[ext_resource type="PackedScene" path="res://UI/dialogue_ui.tscn" id="2_dialogue_scene"]
+[ext_resource type="PackedScene" path="res://UI/dev_case_debug_panel.tscn" id="3_dev_panel_scene"]
+[ext_resource type="PackedScene" path="res://UI/notebook_ui.tscn" id="4_notebook_scene"]
+[ext_resource type="PackedScene" path="res://investigation/evidence_inspection_ui.tscn" id="5_inspection_scene"]
+[ext_resource type="PackedScene" path="res://CCTV/cctv_viewer_ui.tscn" id="6_cctv_scene"]
+[ext_resource type="PackedScene" path="res://investigation/accusation_ui.tscn" id="7_acc_scene"]
+[ext_resource type="PackedScene" path="res://UI/case_failed_ui.tscn" id="8_fail_scene"]
+[ext_resource type="PackedScene" path="res://UI/case_solved_ui.tscn" id="9_solved_scene"]
+[ext_resource type="PackedScene" path="res://UI/start_menu_ui.tscn" id="10_menu_scene"]
+[ext_resource type="PackedScene" path="res://UI/case_registration_ui.tscn" id="11_reg_scene"]
+[ext_resource type="PackedScene" path="res://UI/tutorial_banner_ui.tscn" id="12_tut_scene"]
+[ext_resource type="PackedScene" path="res://scenes/cinematic_director.tscn" id="13_cin_scene"]
+[ext_resource type="PackedScene" path="res://UI/news_broadcast_ui.tscn" id="14_news_scene"]
+[ext_resource type="PackedScene" path="res://shop/outfit_shop_ui.tscn" id="15_wardrobe_scene"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_joystick"]
+bg_color = Color(1, 1, 1, 0.18)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.45)
+corner_radius_top_left = 75
+corner_radius_top_right = 75
+corner_radius_bottom_right = 75
+corner_radius_bottom_left = 75
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tip"]
+bg_color = Color(1, 1, 1, 0.55)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn"]
+bg_color = Color(0.12, 0.14, 0.18, 0.72)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.45)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+content_margin_left = 8.0
+content_margin_right = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_settings"]
+bg_color = Color(0.10, 0.12, 0.16, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.45, 0.68, 0.9, 0.75)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+content_margin_left = 22.0
+content_margin_top = 20.0
+content_margin_right = 22.0
+content_margin_bottom = 20.0
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud_script")
+
+[node name="SafeAreaMargin" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="RootUI" type="Control" parent="SafeAreaMargin"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="DebugPanel" type="PanelContainer" parent="SafeAreaMargin/RootUI"]
+layout_mode = 0
+offset_right = 260.0
+offset_bottom = 62.0
+
+[node name="DebugVBox" type="VBoxContainer" parent="SafeAreaMargin/RootUI/DebugPanel"]
+layout_mode = 2
+
+[node name="FPSLabel" type="Label" parent="SafeAreaMargin/RootUI/DebugPanel/DebugVBox"]
+layout_mode = 2
+text = "FPS: 0"
+
+[node name="CameraModeLabel" type="Label" parent="SafeAreaMargin/RootUI/DebugPanel/DebugVBox"]
+layout_mode = 2
+text = "Camera: Third-Person"
+
+[node name="SpeedLabel" type="Label" parent="SafeAreaMargin/RootUI/DebugPanel/DebugVBox"]
+visible = false
+layout_mode = 2
+text = "Speed: 0 km/h"
+
+[node name="EconomyLabel" type="Label" parent="SafeAreaMargin/RootUI/DebugPanel/DebugVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.52, 1)
+text = "Coins: 0 | Rep: 50"
+
+[node name="ClockLabel" type="Label" parent="SafeAreaMargin/RootUI/DebugPanel/DebugVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.9, 1, 1)
+text = "Day 1 | 07:00 AM"
+
+[node name="TopRightPanel" type="PanelContainer" parent="SafeAreaMargin/RootUI"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_bottom = 92.0
+grow_horizontal = 0
+mouse_filter = 2
+
+[node name="TopRightVBox" type="VBoxContainer" parent="SafeAreaMargin/RootUI/TopRightPanel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="Row1" type="HBoxContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox"]
+layout_mode = 2
+alignment = 2
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="SensMinusButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1"]
+custom_minimum_size = Vector2(38, 38)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/SensMinusButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "-"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SensLabel" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+text = "Sens: 1.0x"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SensPlusButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1"]
+custom_minimum_size = Vector2(38, 38)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/SensPlusButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NotebookButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1"]
+visible = false
+custom_minimum_size = Vector2(138, 38)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/NotebookButton"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.5, 1)
+text = "NOTEBOOK (N)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingsButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1"]
+custom_minimum_size = Vector2(96, 38)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/SettingsButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "LANG"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Row2" type="HBoxContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox"]
+layout_mode = 2
+alignment = 2
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="DebugLockButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2"]
+custom_minimum_size = Vector2(92, 38)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2/DebugLockButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "LOCK (L)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DebugCarButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2"]
+custom_minimum_size = Vector2(88, 38)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2/DebugCarButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "CAR (U)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DebugFlagButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2"]
+custom_minimum_size = Vector2(92, 38)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2/DebugFlagButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "FLAG (F)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DevCaseButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2"]
+custom_minimum_size = Vector2(88, 38)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2/DevCaseButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "DEV (F9)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PromptPanel" type="PanelContainer" parent="SafeAreaMargin/RootUI"]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -220.0
+offset_top = -135.0
+offset_right = 220.0
+offset_bottom = -90.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="PromptLabel" type="Label" parent="SafeAreaMargin/RootUI/PromptPanel"]
+layout_mode = 2
+text = "Press E / Tap to inspect"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FeedbackLabel" type="Label" parent="SafeAreaMargin/RootUI"]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -300.0
+offset_top = 96.0
+offset_right = 300.0
+offset_bottom = 136.0
+grow_horizontal = 2
+horizontal_alignment = 1
+
+[node name="TouchControls" type="Control" parent="SafeAreaMargin/RootUI"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LookDragArea" type="Control" parent="SafeAreaMargin/RootUI/TouchControls"]
+layout_mode = 1
+anchor_left = 0.45
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="VirtualJoystick" type="VirtualJoystick" parent="SafeAreaMargin/RootUI/TouchControls"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = -190.0
+offset_right = 194.0
+offset_bottom = -20.0
+grow_vertical = 0
+theme_override_styles/normal_joystick = SubResource("StyleBoxFlat_joystick")
+theme_override_styles/normal_tip = SubResource("StyleBoxFlat_tip")
+action_left = &"move_left"
+action_right = &"move_right"
+action_up = &"move_forward"
+action_down = &"move_back"
+deadzone_ratio = 0.15
+joystick_size = 150.0
+tip_size = 64.0
+
+[node name="ActionButtons" type="Control" parent="SafeAreaMargin/RootUI/TouchControls"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -290.0
+offset_top = -245.0
+offset_right = -10.0
+offset_bottom = -15.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="SwitchCameraButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TouchControls/ActionButtons"]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 10.0
+offset_right = 265.0
+offset_bottom = 72.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TouchControls/ActionButtons/SwitchCameraButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "CAM"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RunButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TouchControls/ActionButtons"]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 100.0
+offset_right = 265.0
+offset_bottom = 200.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TouchControls/ActionButtons/RunButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "RUN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InteractButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TouchControls/ActionButtons"]
+visible = false
+layout_mode = 0
+offset_left = 15.0
+offset_top = 100.0
+offset_right = 145.0
+offset_bottom = 200.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TouchControls/ActionButtons/InteractButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "USE / ENTER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DrivingTouchControls" type="Control" parent="SafeAreaMargin/RootUI"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DriveLookArea" type="Control" parent="SafeAreaMargin/RootUI/DrivingTouchControls"]
+layout_mode = 1
+anchor_left = 0.25
+anchor_right = 0.85
+anchor_bottom = 0.72
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="SteerButtons" type="Control" parent="SafeAreaMargin/RootUI/DrivingTouchControls"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -150.0
+offset_right = 260.0
+offset_bottom = -20.0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="SteerLeftButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/DrivingTouchControls/SteerButtons"]
+layout_mode = 0
+offset_right = 105.0
+offset_bottom = 110.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/DrivingTouchControls/SteerButtons/SteerLeftButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "< LEFT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SteerRightButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/DrivingTouchControls/SteerButtons"]
+layout_mode = 0
+offset_left = 125.0
+offset_right = 230.0
+offset_bottom = 110.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/DrivingTouchControls/SteerButtons/SteerRightButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "RIGHT >"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DriveActionButtons" type="Control" parent="SafeAreaMargin/RootUI/DrivingTouchControls"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -310.0
+offset_top = -245.0
+offset_right = -10.0
+offset_bottom = -15.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="ResetVehicleButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/DrivingTouchControls/DriveActionButtons"]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 10.0
+offset_right = 165.0
+offset_bottom = 72.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/DrivingTouchControls/DriveActionButtons/ResetVehicleButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "RESET"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExitVehicleButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/DrivingTouchControls/DriveActionButtons"]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 10.0
+offset_right = 285.0
+offset_bottom = 72.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/DrivingTouchControls/DriveActionButtons/ExitVehicleButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "EXIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BrakeButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/DrivingTouchControls/DriveActionButtons"]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 100.0
+offset_right = 165.0
+offset_bottom = 200.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/DrivingTouchControls/DriveActionButtons/BrakeButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "BRAKE / REV"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ThrottleButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/DrivingTouchControls/DriveActionButtons"]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 100.0
+offset_right = 285.0
+offset_bottom = 200.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/DrivingTouchControls/DriveActionButtons/ThrottleButton"]
+layout_mode = 2
+mouse_filter = 2
+text = "GAS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DialogueUI" parent="." instance=ExtResource("2_dialogue_scene")]
+
+[node name="NotebookUI" parent="." instance=ExtResource("4_notebook_scene")]
+
+[node name="CCTVViewerUI" parent="." instance=ExtResource("6_cctv_scene")]
+
+[node name="EvidenceInspectionUI" parent="." instance=ExtResource("5_inspection_scene")]
+
+[node name="AccusationUI" parent="." instance=ExtResource("7_acc_scene")]
+
+[node name="CaseFailedUI" parent="." instance=ExtResource("8_fail_scene")]
+
+[node name="CaseSolvedUI" parent="." instance=ExtResource("9_solved_scene")]
+
+[node name="StartMenuUI" parent="." instance=ExtResource("10_menu_scene")]
+
+[node name="CaseRegistrationUI" parent="." instance=ExtResource("11_reg_scene")]
+
+[node name="WardrobeUI" parent="." instance=ExtResource("15_wardrobe_scene")]
+
+[node name="NewsBroadcastUI" parent="." instance=ExtResource("14_news_scene")]
+
+[node name="CinematicDirector" parent="." instance=ExtResource("13_cin_scene")]
+
+[node name="TutorialBannerUI" parent="." instance=ExtResource("12_tut_scene")]
+
+[node name="SettingsOverlay" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+
+[node name="Dimmer" type="ColorRect" parent="SettingsOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+color = Color(0, 0, 0, 0.5)
+
+[node name="CenterBox" type="CenterContainer" parent="SettingsOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SettingsPanel" type="PanelContainer" parent="SettingsOverlay/CenterBox"]
+custom_minimum_size = Vector2(440, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_settings")
+
+[node name="SettingsVBox" type="VBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SettingsTitle" type="Label" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="LanguageLabel" type="Label" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+text = "Language"
+horizontal_alignment = 1
+
+[node name="LangRow" type="HBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="EnglishButton" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/LangRow"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "English"
+
+[node name="TamilButton" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/LangRow"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "தமிழ் (Tamil)"
+
+[node name="MusicRow" type="HBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MusicLabel" type="Label" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/MusicRow"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+text = "Music"
+
+[node name="MusicSlider" type="HSlider" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/MusicRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.05
+value = 0.75
+
+[node name="SFXRow" type="HBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SFXLabel" type="Label" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/SFXRow"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+text = "SFX"
+
+[node name="SFXSlider" type="HSlider" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/SFXRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.05
+value = 0.85
+
+[node name="VoiceRow" type="HBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="VoiceLabel" type="Label" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/VoiceRow"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+text = "Voice"
+
+[node name="VoiceSlider" type="HSlider" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/VoiceRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.05
+value = 0.9
+
+[node name="QualityLabel" type="Label" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+text = "Graphics Quality"
+horizontal_alignment = 1
+
+[node name="QualityRow" type="HBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="QualityLowBtn" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/QualityRow"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Low (Battery)"
+
+[node name="QualityMedBtn" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/QualityRow"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Medium"
+
+[node name="ActionRow" type="HBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SaveNowButton" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/ActionRow"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Save Game"
+
+[node name="OpenMenuButton" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/ActionRow"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Case & Save Menu"
+
+[node name="CreditsButton" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Asset Credits & Licenses"
+
+[node name="UtilRow" type="HBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PrivacyOptionsButton" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/UtilRow"]
+visible = false
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Ad Privacy Choices"
+
+[node name="ReportProblemButton" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/UtilRow"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Report a Problem"
+
+[node name="CreditsScroll" type="ScrollContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+visible = false
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+
+[node name="CreditsText" type="Label" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/CreditsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Credits"
+autowrap_mode = 3
+
+[node name="CloseSettingsButton" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "Close"
+
+[node name="DevCaseDebugPanel" parent="." instance=ExtResource("3_dev_panel_scene")]

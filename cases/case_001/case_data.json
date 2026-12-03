@@ -1,0 +1,727 @@
+{
+  "schema_version": 1,
+  "case_id": "case_001",
+  "level_number": 1,
+  "title_key": "CASE_001_TITLE",
+  "difficulty_tier": 1,
+  "category": "individual_murder",
+  "initial_description_key": "CASE_001_INITIAL_DESC",
+  "crime_location_id": "market_street",
+  "crime_scene_area": {
+    "position": [31.0, 0.0, -21.5]
+  },
+  "initial_flags": [],
+  "post_solve_flag": "case_001_solved",
+  "hints": [
+    "C001_HINT_1",
+    "C001_HINT_2",
+    "C001_HINT_3"
+  ],
+  "victim": {
+    "id": "victim_kandasamy",
+    "name_key": "C001_VICTIM_NAME",
+    "age": 58,
+    "occupation_key": "C001_VICTIM_OCC",
+    "last_known_location_id": "market_street",
+    "relationships_key": "C001_VICTIM_REL",
+    "visible_cause_of_death_key": "C001_VICTIM_COD",
+    "estimated_time_of_death": "20:50 - 21:30"
+  },
+  "complaint": {
+    "complainant_npc_id": "muthu",
+    "complaint_text_key": "C001_COMPLAINT_TEXT",
+    "arrival_condition": "case_start",
+    "dialogue_file": "dialogue/npc_c001_muthu.json"
+  },
+  "suspects": [
+    {
+      "id": "senthil",
+      "name_key": "C001_SUS_SENTHIL",
+      "personality_key": "C001_SUS_SENTHIL_PERS",
+      "relationship_key": "C001_SUS_SENTHIL_REL",
+      "claimed_alibi_key": "C001_SUS_SENTHIL_ALIBI",
+      "routine_key": "C001_SUS_SENTHIL_ROUTINE",
+      "home_location_id": "residential_district",
+      "location_id": "LOC_BAKERY",
+      "spawn_mode": "spawn",
+      "spawn_position": [-26.0, 0.0, 9.5],
+      "spawn_yaw_deg": 180.0,
+      "shirt_color": [0.28, 0.56, 0.72],
+      "dialogue_file": "dialogue/npc_c001_senthil.json"
+    },
+    {
+      "id": "meena",
+      "name_key": "C001_SUS_MEENA",
+      "personality_key": "C001_SUS_MEENA_PERS",
+      "relationship_key": "C001_SUS_MEENA_REL",
+      "claimed_alibi_key": "C001_SUS_MEENA_ALIBI",
+      "routine_key": "C001_SUS_MEENA_ROUTINE",
+      "home_location_id": "residential_district",
+      "location_id": "LOC_HOUSE2",
+      "spawn_mode": "spawn",
+      "spawn_position": [-33.0, 0.0, -39.5],
+      "spawn_yaw_deg": 0.0,
+      "shirt_color": [0.74, 0.34, 0.62],
+      "dialogue_file": "dialogue/npc_c001_meena.json"
+    },
+    {
+      "id": "rajendran",
+      "name_key": "C001_SUS_RAJENDRAN",
+      "personality_key": "C001_SUS_RAJ_PERS",
+      "relationship_key": "C001_SUS_RAJ_REL",
+      "claimed_alibi_key": "C001_SUS_RAJ_ALIBI",
+      "routine_key": "C001_SUS_RAJ_ROUTINE",
+      "home_location_id": "market_street",
+      "location_id": "LOC_MARKET",
+      "spawn_mode": "spawn",
+      "spawn_position": [22.0, 0.0, 38.0],
+      "spawn_yaw_deg": 180.0,
+      "shirt_color": [0.82, 0.76, 0.62],
+      "dialogue_file": "dialogue/npc_c001_rajendran.json"
+    },
+    {
+      "id": "gopi",
+      "name_key": "C001_SUS_GOPI",
+      "personality_key": "C001_SUS_GOPI_PERS",
+      "relationship_key": "C001_SUS_GOPI_REL",
+      "claimed_alibi_key": "C001_SUS_GOPI_ALIBI",
+      "routine_key": "C001_SUS_GOPI_ROUTINE",
+      "home_location_id": "market_street",
+      "location_id": "LOC_HARDWARE",
+      "spawn_mode": "spawn",
+      "spawn_position": [22.0, 0.0, 9.5],
+      "spawn_yaw_deg": 180.0,
+      "shirt_color": [0.42, 0.72, 0.45],
+      "dialogue_file": "dialogue/npc_c001_gopi.json"
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "muthu",
+      "name_key": "C001_WIT_MUTHU",
+      "personality_key": "C001_WIT_MUTHU_PERS",
+      "relationship_key": "C001_WIT_MUTHU_REL",
+      "claimed_alibi_key": "C001_WIT_MUTHU_ALIBI",
+      "home_location_id": "tea_shop",
+      "location_id": "LOC_C001_TEA_SHOP",
+      "spawn_mode": "spawn",
+      "spawn_position": [12.5, 0.0, -9.0],
+      "spawn_yaw_deg": 0.0,
+      "shirt_color": [0.78, 0.56, 0.25],
+      "dialogue_file": "dialogue/npc_c001_muthu.json"
+    },
+    {
+      "id": "revathi",
+      "name_key": "C001_WIT_REVATHI",
+      "personality_key": "C001_WIT_REVATHI_PERS",
+      "relationship_key": "C001_WIT_REVATHI_REL",
+      "claimed_alibi_key": "C001_WIT_REVATHI_ALIBI",
+      "home_location_id": "market_street",
+      "location_id": "LOC_C001_MEDICAL",
+      "spawn_mode": "spawn",
+      "spawn_position": [44.0, 0.0, -9.0],
+      "spawn_yaw_deg": 0.0,
+      "shirt_color": [0.9, 0.9, 0.94],
+      "dialogue_file": "dialogue/npc_c001_revathi.json"
+    },
+    {
+      "id": "kumar",
+      "name_key": "C001_WIT_KUMAR",
+      "personality_key": "C001_WIT_KUMAR_PERS",
+      "relationship_key": "C001_WIT_KUMAR_REL",
+      "claimed_alibi_key": "C001_WIT_KUMAR_ALIBI",
+      "home_location_id": "bus_stand",
+      "location_id": "LOC_C001_PETROL",
+      "spawn_mode": "spawn",
+      "spawn_position": [-60.0, 0.0, -9.0],
+      "spawn_yaw_deg": 0.0,
+      "shirt_color": [0.92, 0.42, 0.2],
+      "dialogue_file": "dialogue/npc_c001_kumar.json"
+    },
+    {
+      "id": "ganesan",
+      "name_key": "C001_WIT_GANESAN",
+      "personality_key": "C001_WIT_GANESAN_PERS",
+      "relationship_key": "C001_WIT_GANESAN_REL",
+      "claimed_alibi_key": "C001_WIT_GANESAN_ALIBI",
+      "home_location_id": "temple",
+      "location_id": "LOC_TEMPLE",
+      "spawn_mode": "spawn",
+      "spawn_position": [3.5, 0.0, 67.5],
+      "spawn_yaw_deg": 180.0,
+      "shirt_color": [0.95, 0.78, 0.35],
+      "dialogue_file": "dialogue/npc_c001_ganesan.json"
+    },
+    {
+      "id": "perumal",
+      "name_key": "C001_WIT_PERUMAL",
+      "personality_key": "C001_WIT_PERUMAL_PERS",
+      "relationship_key": "C001_WIT_PERUMAL_REL",
+      "claimed_alibi_key": "C001_WIT_PERUMAL_ALIBI",
+      "home_location_id": "bus_stand",
+      "location_id": "LOC_BUS_STAND",
+      "spawn_mode": "spawn",
+      "spawn_position": [-66.0, 0.0, 12.0],
+      "spawn_yaw_deg": 180.0,
+      "shirt_color": [0.52, 0.45, 0.36],
+      "dialogue_file": "dialogue/npc_c001_perumal.json"
+    },
+    {
+      "id": "kavitha",
+      "name_key": "C001_WIT_KAVITHA",
+      "personality_key": "C001_WIT_KAVITHA_PERS",
+      "relationship_key": "C001_WIT_KAVITHA_REL",
+      "claimed_alibi_key": "C001_WIT_KAVITHA_ALIBI",
+      "home_location_id": "residential_district",
+      "location_id": "LOC_HOUSE1",
+      "spawn_mode": "spawn",
+      "spawn_position": [-19.5, 0.0, -39.5],
+      "spawn_yaw_deg": 0.0,
+      "shirt_color": [0.35, 0.7, 0.65],
+      "dialogue_file": "dialogue/npc_c001_kavitha.json"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "c101",
+      "name_key": "C001_C101_NAME",
+      "description_key": "C001_C101_DESC",
+      "type": "blood",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [30.5, 0.35, -21.0],
+      "relevance": "required",
+      "linked_suspects": [],
+      "linked_timeline_events": ["tl_murder"],
+      "required_flag": "",
+      "sets_flag": "found_c101"
+    },
+    {
+      "id": "c102",
+      "name_key": "C001_C102_NAME",
+      "description_key": "C001_C102_DESC",
+      "type": "weapon",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [32.5, 0.35, -20.5],
+      "relevance": "optional",
+      "linked_suspects": [],
+      "linked_timeline_events": ["tl_murder"],
+      "required_flag": "",
+      "sets_flag": "found_c102"
+    },
+    {
+      "id": "c103",
+      "name_key": "C001_C103_NAME",
+      "description_key": "C001_C103_DESC",
+      "type": "document",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [31.5, 0.35, -22.5],
+      "relevance": "required",
+      "linked_suspects": ["rajendran"],
+      "linked_timeline_events": ["tl_murder"],
+      "required_flag": "",
+      "sets_flag": "found_c103"
+    },
+    {
+      "id": "c104",
+      "name_key": "C001_C104_NAME",
+      "description_key": "C001_C104_DESC",
+      "type": "footprint",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [29.5, 0.35, -22.0],
+      "relevance": "required",
+      "linked_suspects": ["rajendran"],
+      "linked_timeline_events": ["tl_murder"],
+      "required_flag": "",
+      "sets_flag": "found_c104"
+    },
+    {
+      "id": "c105",
+      "name_key": "C001_C105_NAME",
+      "description_key": "C001_C105_DESC",
+      "type": "phone",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [32.0, 0.35, -23.0],
+      "relevance": "required",
+      "linked_suspects": ["rajendran"],
+      "linked_timeline_events": ["tl_raj_call"],
+      "required_flag": "",
+      "sets_flag": "found_c105"
+    },
+    {
+      "id": "c106",
+      "name_key": "C001_C106_NAME",
+      "description_key": "C001_C106_DESC",
+      "type": "phone",
+      "discovery_location_id": "market_street",
+      "discovery_method": "container_search",
+      "world_position": [30.0, 0.35, -23.5],
+      "relevance": "required",
+      "linked_suspects": ["rajendran"],
+      "linked_timeline_events": [],
+      "required_flag": "",
+      "sets_flag": "found_c106"
+    },
+    {
+      "id": "c107",
+      "name_key": "C001_C107_NAME",
+      "description_key": "C001_C107_DESC",
+      "type": "document",
+      "discovery_location_id": "market_street",
+      "discovery_method": "container_search",
+      "world_position": [33.5, 0.35, -21.5],
+      "relevance": "optional",
+      "linked_suspects": ["meena"],
+      "linked_timeline_events": [],
+      "required_flag": "",
+      "sets_flag": "found_c107"
+    },
+    {
+      "id": "c108",
+      "name_key": "C001_C108_NAME",
+      "description_key": "C001_C108_DESC",
+      "type": "financial",
+      "discovery_location_id": "market_street",
+      "discovery_method": "container_search",
+      "world_position": [33.5, 0.35, -23.0],
+      "relevance": "optional",
+      "linked_suspects": ["senthil"],
+      "linked_timeline_events": [],
+      "required_flag": "",
+      "sets_flag": "found_c108"
+    },
+    {
+      "id": "c109",
+      "name_key": "C001_C109_NAME",
+      "description_key": "C001_C109_DESC",
+      "type": "fingerprint",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [28.5, 0.35, -20.0],
+      "relevance": "required",
+      "linked_suspects": ["rajendran"],
+      "linked_timeline_events": ["tl_murder"],
+      "required_flag": "",
+      "sets_flag": "found_c109"
+    },
+    {
+      "id": "c110",
+      "name_key": "C001_C110_NAME",
+      "description_key": "C001_C110_DESC",
+      "type": "cctv",
+      "discovery_location_id": "tea_shop",
+      "discovery_method": "cctv_review",
+      "relevance": "required",
+      "linked_suspects": ["rajendran"],
+      "linked_timeline_events": ["tl_truck_lane", "tl_truck_leave"],
+      "required_flag": "",
+      "sets_flag": "found_c110"
+    },
+    {
+      "id": "c111",
+      "name_key": "C001_C111_NAME",
+      "description_key": "C001_C111_DESC",
+      "type": "cctv",
+      "discovery_location_id": "market_street",
+      "discovery_method": "cctv_review",
+      "relevance": "required",
+      "linked_suspects": ["senthil"],
+      "linked_timeline_events": ["tl_senthil_leave"],
+      "required_flag": "",
+      "sets_flag": "found_c111"
+    },
+    {
+      "id": "c112",
+      "name_key": "C001_C112_NAME",
+      "description_key": "C001_C112_DESC",
+      "type": "financial",
+      "discovery_location_id": "bus_stand",
+      "discovery_method": "container_search",
+      "world_position": [-68.0, 0.35, 11.0],
+      "hidden_until_flag": true,
+      "relevance": "required",
+      "linked_suspects": ["senthil"],
+      "linked_timeline_events": ["tl_senthil_perumal"],
+      "required_flag": "confronted_senthil",
+      "sets_flag": "found_c112"
+    },
+    {
+      "id": "c113",
+      "name_key": "C001_C113_NAME",
+      "description_key": "C001_C113_DESC",
+      "type": "cctv",
+      "discovery_location_id": "bus_stand",
+      "discovery_method": "cctv_review",
+      "relevance": "required",
+      "linked_suspects": ["rajendran"],
+      "linked_timeline_events": ["tl_truck_town", "tl_raj_fuel"],
+      "required_flag": "",
+      "sets_flag": "found_c113"
+    },
+    {
+      "id": "c114",
+      "name_key": "C001_C114_NAME",
+      "description_key": "C001_C114_DESC",
+      "type": "cctv",
+      "discovery_location_id": "temple",
+      "discovery_method": "cctv_review",
+      "relevance": "required",
+      "linked_suspects": ["meena"],
+      "linked_timeline_events": ["tl_meena_temple"],
+      "required_flag": "",
+      "sets_flag": "found_c114"
+    },
+    {
+      "id": "c115",
+      "name_key": "C001_C115_NAME",
+      "description_key": "C001_C115_DESC",
+      "type": "broken_object",
+      "discovery_location_id": "market_street",
+      "discovery_method": "town_inspect",
+      "world_position": [29.0, 0.35, -18.0],
+      "relevance": "required",
+      "linked_suspects": ["meena"],
+      "linked_timeline_events": ["tl_meena_visit"],
+      "required_flag": "",
+      "sets_flag": "found_c115"
+    },
+    {
+      "id": "clue_muthu_supplier",
+      "name_key": "C001_MUTHU_SUPPLIER_NAME",
+      "description_key": "C001_MUTHU_SUPPLIER_DESC",
+      "type": "statement",
+      "discovery_location_id": "tea_shop",
+      "discovery_method": "npc_statement",
+      "relevance": "required",
+      "linked_suspects": ["rajendran"],
+      "linked_timeline_events": [],
+      "required_flag": "",
+      "sets_flag": "heard_muthu_supplier"
+    }
+  ],
+  "cctv_cameras": [
+    {
+      "id": "cctv_tea_shop",
+      "name_key": "C001_CAM_TEA_NAME",
+      "location_id": "tea_shop",
+      "owner_npc_id": "muthu",
+      "time_range": "20:00 - 21:40",
+      "observation_key": "C001_CAM_TEA_2052",
+      "quality": "incomplete",
+      "unlock_flag": "",
+      "entries": [
+        {
+          "id": "tea_2020",
+          "time": "20:20",
+          "still_icon_type": "figure",
+          "quality": "useful",
+          "observation_key": "C001_CAM_TEA_2020"
+        },
+        {
+          "id": "tea_2052",
+          "time": "20:52",
+          "still_icon_type": "vehicle",
+          "quality": "incomplete",
+          "quality_note_key": "C001_CAM_TEA_GAP",
+          "observation_key": "C001_CAM_TEA_2052",
+          "bookmark_clue_id": "c110"
+        },
+        {
+          "id": "tea_2120",
+          "time": "21:27",
+          "still_icon_type": "vehicle",
+          "quality": "useful",
+          "observation_key": "C001_CAM_TEA_2127",
+          "bookmark_clue_id": "c110"
+        }
+      ]
+    },
+    {
+      "id": "cctv_annai_medicals",
+      "name_key": "C001_CAM_MED_NAME",
+      "location_id": "market_street",
+      "owner_npc_id": "revathi",
+      "time_range": "20:00 - 21:30",
+      "observation_key": "C001_CAM_MED_2035",
+      "quality": "misleading",
+      "unlock_flag": "",
+      "entries": [
+        {
+          "id": "med_2035",
+          "time": "20:35",
+          "still_icon_type": "blur",
+          "quality": "misleading",
+          "quality_note_key": "C001_CAM_MED_NOTE",
+          "observation_key": "C001_CAM_MED_2035",
+          "bookmark_clue_id": "c111"
+        }
+      ]
+    },
+    {
+      "id": "cctv_petrol_bunk",
+      "name_key": "C001_CAM_PETROL_NAME",
+      "location_id": "bus_stand",
+      "owner_npc_id": "kumar",
+      "time_range": "20:30 - 22:00",
+      "observation_key": "C001_CAM_PETROL_2141",
+      "quality": "useful",
+      "unlock_flag": "",
+      "entries": [
+        {
+          "id": "petrol_2038",
+          "time": "20:38",
+          "still_icon_type": "vehicle",
+          "quality": "useful",
+          "observation_key": "C001_CAM_PETROL_2038",
+          "bookmark_clue_id": "c113"
+        },
+        {
+          "id": "petrol_2141",
+          "time": "21:41",
+          "still_icon_type": "figure",
+          "quality": "useful",
+          "observation_key": "C001_CAM_PETROL_2141",
+          "bookmark_clue_id": "c113"
+        }
+      ]
+    },
+    {
+      "id": "cctv_temple",
+      "name_key": "C001_CAM_TEMPLE_NAME",
+      "location_id": "temple",
+      "owner_npc_id": "ganesan",
+      "time_range": "20:30 - 21:45",
+      "observation_key": "C001_CAM_TEMPLE_2110",
+      "quality": "useful",
+      "unlock_flag": "",
+      "entries": [
+        {
+          "id": "temple_2110",
+          "time": "21:10",
+          "still_icon_type": "figure",
+          "quality": "useful",
+          "observation_key": "C001_CAM_TEMPLE_2110",
+          "bookmark_clue_id": "c114"
+        }
+      ]
+    },
+    {
+      "id": "cctv_bus_stand_broken",
+      "name_key": "C001_CAM_BUS_BROKEN_NAME",
+      "location_id": "bus_stand",
+      "owner_npc_id": "perumal",
+      "time_range": "20:00 - 22:00",
+      "observation_key": "C001_CAM_BUS_BROKEN_DESC",
+      "summary_key": "C001_CAM_BUS_BROKEN_DESC",
+      "note_key": "C001_CAM_BUS_BROKEN_DESC",
+      "quality": "missing",
+      "unlock_flag": "",
+      "entries": []
+    }
+  ],
+  "motives": [
+    {
+      "id": "motive_short_weight_rice",
+      "suspect_id": "rajendran",
+      "label_key": "C001_MOTIVE_RICE"
+    },
+    {
+      "id": "motive_missing_till",
+      "suspect_id": "senthil",
+      "label_key": "C001_MOTIVE_TILL"
+    },
+    {
+      "id": "motive_rent_sale",
+      "suspect_id": "meena",
+      "label_key": "C001_MOTIVE_RENT"
+    },
+    {
+      "id": "motive_scolding",
+      "suspect_id": "gopi",
+      "label_key": "C001_MOTIVE_SCOLD"
+    }
+  ],
+  "accusation_methods": [
+    {
+      "id": "method_iron_weight",
+      "label_key": "C001_METHOD_WEIGHT"
+    },
+    {
+      "id": "method_poison_tea",
+      "label_key": "C001_METHOD_POISON"
+    },
+    {
+      "id": "method_push_shelf",
+      "label_key": "C001_METHOD_SHELF"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl_meena_visit",
+      "time": "18:00",
+      "description_key": "C001_TL_MEENA_VISIT",
+      "actor_id": "meena",
+      "supporting_evidence": ["c115"]
+    },
+    {
+      "id": "tl_alive_tea",
+      "time": "20:20",
+      "description_key": "C001_TL_ALIVE",
+      "actor_id": "victim_kandasamy",
+      "supporting_evidence": ["c110"]
+    },
+    {
+      "id": "tl_senthil_leave",
+      "time": "20:35",
+      "description_key": "C001_TL_SENTHIL_LEAVE",
+      "actor_id": "senthil",
+      "supporting_evidence": ["c111"]
+    },
+    {
+      "id": "tl_truck_town",
+      "time": "20:38",
+      "description_key": "C001_TL_TRUCK_TOWN",
+      "actor_id": "rajendran",
+      "supporting_evidence": ["c113"]
+    },
+    {
+      "id": "tl_raj_call",
+      "time": "20:42",
+      "description_key": "C001_TL_RAJ_CALL",
+      "actor_id": "rajendran",
+      "supporting_evidence": ["c105"]
+    },
+    {
+      "id": "tl_truck_lane",
+      "time": "20:52",
+      "description_key": "C001_TL_TRUCK_LANE",
+      "actor_id": "rajendran",
+      "supporting_evidence": ["c110"]
+    },
+    {
+      "id": "tl_murder",
+      "time": "21:05",
+      "description_key": "C001_TL_MURDER",
+      "actor_id": "victim_kandasamy",
+      "supporting_evidence": ["c101", "c103", "c104", "c109"]
+    },
+    {
+      "id": "tl_senthil_perumal",
+      "time": "21:05",
+      "description_key": "C001_TL_PERUMAL",
+      "actor_id": "senthil",
+      "supporting_evidence": ["c112"]
+    },
+    {
+      "id": "tl_meena_temple",
+      "time": "21:10",
+      "description_key": "C001_TL_TEMPLE",
+      "actor_id": "meena",
+      "supporting_evidence": ["c114"]
+    },
+    {
+      "id": "tl_truck_leave",
+      "time": "21:27",
+      "description_key": "C001_TL_TRUCK_LEAVE",
+      "actor_id": "rajendran",
+      "supporting_evidence": ["c110"]
+    },
+    {
+      "id": "tl_raj_fuel",
+      "time": "21:41",
+      "description_key": "C001_TL_FUEL",
+      "actor_id": "rajendran",
+      "supporting_evidence": ["c113"]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "contra_raj_town",
+      "title_key": "C001_CONTRA_RAJ_TOWN_TITLE",
+      "description_key": "C001_CONTRA_RAJ_TOWN_DESC",
+      "claim_a_key": "C001_A_RAJ_ALIBI",
+      "evidence_b_key": "C001_C113_DESC",
+      "required_clues": ["c113"],
+      "required_statements": ["stmt_raj_never_town"],
+      "required_flags": []
+    },
+    {
+      "id": "contra_raj_call",
+      "title_key": "C001_CONTRA_RAJ_CALL_TITLE",
+      "description_key": "C001_CONTRA_RAJ_CALL_DESC",
+      "claim_a_key": "C001_A_RAJ_MONDAY",
+      "evidence_b_key": "C001_C105_DESC",
+      "required_clues": ["c105"],
+      "required_statements": ["stmt_raj_monday_call"],
+      "required_flags": []
+    },
+    {
+      "id": "contra_senthil_home",
+      "title_key": "C001_CONTRA_SEN_TITLE",
+      "description_key": "C001_CONTRA_SEN_DESC",
+      "claim_a_key": "C001_A_SEN_ALIBI",
+      "evidence_b_key": "C001_A_KAVITHA_945",
+      "required_clues": ["c111"],
+      "required_statements": ["stmt_senthil_home", "stmt_kavitha_945"],
+      "required_flags": []
+    },
+    {
+      "id": "contra_meena_visit",
+      "title_key": "C001_CONTRA_MEENA_TITLE",
+      "description_key": "C001_CONTRA_MEENA_DESC",
+      "claim_a_key": "C001_A_MEENA_NEVER",
+      "evidence_b_key": "C001_C115_DESC",
+      "required_clues": ["c115"],
+      "required_statements": ["stmt_meena_not_visited", "stmt_muthu_saw_meena"],
+      "required_flags": []
+    }
+  ],
+  "evidence_connections": [
+    {
+      "id": "conn_rice_scale",
+      "clue_ids": ["c103", "c106"],
+      "note_key": "C001_CONN_LEDGER_PHOTO"
+    },
+    {
+      "id": "conn_truck_bunk",
+      "clue_ids": ["c110", "c113"],
+      "note_key": "C001_CONN_TRUCK_BUNK"
+    },
+    {
+      "id": "conn_ink_boots",
+      "clue_ids": ["c104", "c109"],
+      "note_key": "C001_CONN_INK_BOOTS"
+    }
+  ],
+  "location_unlocks": [
+    {
+      "location_id": "market_street",
+      "initial_unlocked": false,
+      "unlock_flag": "case_001_registered"
+    },
+    {
+      "location_id": "bus_stand",
+      "initial_unlocked": true,
+      "unlock_flag": ""
+    },
+    {
+      "location_id": "mortuary",
+      "initial_unlocked": false,
+      "unlock_flag": "found_c101"
+    }
+  ],
+  "accusation_requirements": {
+    "required_fields": ["suspect", "motive", "evidence", "method"],
+    "minimum_evidence_count": 3
+  },
+  "ending": {
+    "ending_text_key": "C001_ENDING_TEXT",
+    "arrest_sequence_id": "case_001_arrest",
+    "news_headline_key": "C001_NEWS_HEADLINE",
+    "news_report_key": "C001_NEWS_BODY"
+  }
+}

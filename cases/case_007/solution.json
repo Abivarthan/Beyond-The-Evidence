@@ -1,0 +1,30 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_007",
+    "killer_id":  "arumugam",
+    "true_motive_id":  "motive_land_record_fraud",
+    "true_method_id":  "method_brass_paperweight",
+    "proof_evidence_ids":  [
+                               "c702",
+                               "c703",
+                               "c704",
+                               "c701"
+                           ],
+    "required_proof_groups":  [
+                                  [
+                                      "c702",
+                                      "c703"
+                                  ],
+                                  [
+                                      "c704",
+                                      "c701"
+                                  ]
+                              ],
+    "minimum_evidence_count":  3,
+    "true_timeline":  [
+                          "22:05 - Dance stops for 15-min thaali pooja break.",
+                          "22:10-22:15 - Ilango/Selvam/Tamilarasi captured in crowd media.",
+                          "22:15 - Arumugam kills Veerasamy over 17 fake land transfers.",
+                          "22:24 - Rejoins crowd unaware pot stunt ran after break."
+                      ]
+}

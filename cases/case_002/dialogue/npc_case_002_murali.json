@@ -1,0 +1,30 @@
+{
+    "npc_id":  "murali",
+    "name_key":  "C002_WIT_MURALI",
+    "role_key":  "C002_ROLE_MURALI",
+    "greeting_key":  "C002_DLG_MURALI_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_lic",
+                          "category":  "motive",
+                          "question_key":  "C002_Q_MURALI_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C002_A_MURALI_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_murali_forged_cert",
+                                                "set_flag":  "learned_fire_cert"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

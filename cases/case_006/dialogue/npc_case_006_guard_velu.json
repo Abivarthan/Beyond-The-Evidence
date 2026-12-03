@@ -1,0 +1,29 @@
+{
+    "npc_id":  "guard_velu",
+    "name_key":  "C006_WIT_GUARD_VELU",
+    "role_key":  "C006_ROLE_GUARD_VELU",
+    "greeting_key":  "C006_DLG_GUARD_VELU_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_g",
+                          "category":  "general",
+                          "question_key":  "C006_Q_GUARD_VELU_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C006_A_GUARD_VELU_1_1",
+                                                "answer_type":  "truthful",
+                                                "set_flag":  "unlocked_lobby_cam"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

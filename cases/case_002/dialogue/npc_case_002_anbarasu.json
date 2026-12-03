@@ -1,0 +1,29 @@
+{
+    "npc_id":  "anbarasu",
+    "name_key":  "C002_SUS_ANBARASU",
+    "role_key":  "C002_ROLE_ANBARASU",
+    "greeting_key":  "C002_DLG_ANBARASU_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_msg",
+                          "category":  "whereabouts",
+                          "question_key":  "C002_Q_ANBARASU_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C002_A_ANBARASU_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_anbarasu_flowers"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

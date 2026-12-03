@@ -1,0 +1,13 @@
+{
+  "_comment": "HIDDEN FILE: Only AccusationChecker may read this file. Never reference killer_id in case_data.json or dialogue JSONs.",
+  "schema_version": 1,
+  "case_id": "case_XXX",
+  "killer_id": "suspect_1",
+  "true_motive_id": "motive_1",
+  "true_method_id": "method_1",
+  "proof_evidence_ids": ["clue_1"],
+  "minimum_evidence_count": 1,
+  "true_timeline": [
+    "21:30 - Describe what actually happened here."
+  ]
+}

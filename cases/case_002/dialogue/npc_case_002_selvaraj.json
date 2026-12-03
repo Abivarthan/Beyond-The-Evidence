@@ -1,0 +1,29 @@
+{
+    "npc_id":  "selvaraj",
+    "name_key":  "C002_SUS_SELVARAJ",
+    "role_key":  "C002_ROLE_SELVARAJ",
+    "greeting_key":  "C002_DLG_SELVARAJ_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_fight",
+                          "category":  "motive",
+                          "question_key":  "C002_Q_SELVARAJ_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C002_A_SELVARAJ_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_selvaraj_dinesh"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

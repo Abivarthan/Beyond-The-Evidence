@@ -1,0 +1,66 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/case_validator_tool.gd" id="1_val_script"]
+
+[node name="CaseValidatorTool" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_val_script")
+
+[node name="BG" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.1, 0.14, 1)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "THE LAST CLUE - Case Validator Tool (Dev Only)"
+
+[node name="TopRow" type="HBoxContainer" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PathEdit" type="LineEdit" parent="Margin/VBox/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "res://cases/case_000_sample"
+
+[node name="ValidateButton" type="Button" parent="Margin/VBox/TopRow"]
+custom_minimum_size = Vector2(160, 44)
+layout_mode = 2
+text = "Validate Case"
+
+[node name="SelfTestButton" type="Button" parent="Margin/VBox/TopRow"]
+custom_minimum_size = Vector2(220, 44)
+layout_mode = 2
+text = "Run Planted-Error Self-Test"
+
+[node name="ReportBox" type="RichTextLabel" parent="Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Ready."

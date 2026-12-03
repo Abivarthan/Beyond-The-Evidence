@@ -1,0 +1,37 @@
+{
+    "npc_id":  "dr_aravind",
+    "name_key":  "C008_SUS_DR_ARAVIND",
+    "role_key":  "C008_ROLE_DR_ARAVIND",
+    "greeting_key":  "C008_DLG_DR_ARAVIND_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_cas",
+                          "category":  "whereabouts",
+                          "question_key":  "C008_Q_DR_ARAVIND_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C008_A_DR_ARAVIND_1_1",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_aravind_casualty"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c803":  {
+                                            "answer_key":  "C008_EVR_DR_ARAVIND_C803",
+                                            "answer_type":  "evasive"
+                                        },
+                               "c805":  {
+                                            "answer_key":  "C008_EVR_DR_ARAVIND_C805",
+                                            "answer_type":  "evasive"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

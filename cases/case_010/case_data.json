@@ -1,0 +1,551 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_010",
+    "level_number":  10,
+    "title_key":  "C010_TITLE",
+    "difficulty_tier":  2,
+    "category":  "multi_victim",
+    "initial_description_key":  "C010_INIT_DESC",
+    "crime_location_id":  "kannan_nagar",
+    "crime_scene_area":  {
+                             "position":  [
+                                              0,
+                                              0,
+                                              -76
+                                          ]
+                         },
+    "initial_flags":  [
+
+                      ],
+    "post_solve_flag":  "case_010_solved",
+    "hints":  [
+                  "C010_HINT_1",
+                  "C010_HINT_2",
+                  "C010_HINT_3"
+              ],
+    "victim":  {
+                   "id":  "victim_three",
+                   "name_key":  "C010_VICTIM_NAME",
+                   "age":  62,
+                   "occupation_key":  "C010_VICTIM_OCC",
+                   "last_known_location_id":  "kannan_nagar",
+                   "relationships_key":  "C010_VICTIM_REL",
+                   "visible_cause_of_death_key":  "C010_VICTIM_COD",
+                   "estimated_time_of_death":  "3 Weeks Sequence -\u003e Ambush Tonight 21:00"
+               },
+    "complaint":  {
+                      "complainant_npc_id":  "dr_prabha",
+                      "complaint_text_key":  "C010_COMPLAINT_TXT",
+                      "arrival_condition":  "case_start",
+                      "dialogue_file":  "dialogue/npc_case_010_dr_prabha.json"
+                  },
+    "suspects":  [
+                     {
+                         "id":  "chandrasekaran",
+                         "name_key":  "C010_SUS_CHANDRASEKARAN",
+                         "personality_key":  "C010_SUS_CHANDRASEKARAN_PERS",
+                         "relationship_key":  "C010_SUS_CHANDRASEKARAN_REL",
+                         "claimed_alibi_key":  "C010_SUS_CHANDRASEKARAN_ALIBI",
+                         "routine_key":  "C010_SUS_CHANDRASEKARAN_ROUT",
+                         "home_location_id":  "kannan_nagar",
+                         "location_id":  "LOC_KANNAN_NAGAR",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                4,
+                                                0,
+                                                -72
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.92,
+                                             0.9,
+                                             0.84
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_010_chandrasekaran.json"
+                     },
+                     {
+                         "id":  "balakrishnan",
+                         "name_key":  "C010_SUS_BALAKRISHNAN",
+                         "personality_key":  "C010_SUS_BALAKRISHNAN_PERS",
+                         "relationship_key":  "C010_SUS_BALAKRISHNAN_REL",
+                         "claimed_alibi_key":  "C010_SUS_BALAKRISHNAN_ALIBI",
+                         "routine_key":  "C010_SUS_BALAKRISHNAN_ROUT",
+                         "home_location_id":  "kannan_nagar",
+                         "location_id":  "LOC_KANNAN_NAGAR",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -6,
+                                                0,
+                                                -72
+                                            ],
+                         "spawn_yaw_deg":  90,
+                         "shirt_color":  [
+                                             0.68,
+                                             0.72,
+                                             0.78
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_010_balakrishnan.json"
+                     },
+                     {
+                         "id":  "girija",
+                         "name_key":  "C010_SUS_GIRIJA",
+                         "personality_key":  "C010_SUS_GIRIJA_PERS",
+                         "relationship_key":  "C010_SUS_GIRIJA_REL",
+                         "claimed_alibi_key":  "C010_SUS_GIRIJA_ALIBI",
+                         "routine_key":  "C010_SUS_GIRIJA_ROUT",
+                         "home_location_id":  "kannan_nagar",
+                         "location_id":  "LOC_KANNAN_NAGAR",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -4,
+                                                0,
+                                                -82
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.68,
+                                             0.42,
+                                             0.62
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_010_girija.json"
+                     },
+                     {
+                         "id":  "raja",
+                         "name_key":  "C010_SUS_RAJA",
+                         "personality_key":  "C010_SUS_RAJA_PERS",
+                         "relationship_key":  "C010_SUS_RAJA_REL",
+                         "claimed_alibi_key":  "C010_SUS_RAJA_ALIBI",
+                         "routine_key":  "C010_SUS_RAJA_ROUT",
+                         "home_location_id":  "kannan_nagar",
+                         "location_id":  "LOC_MARKET",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                18,
+                                                0,
+                                                42
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.76,
+                                             0.48,
+                                             0.28
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_010_raja.json"
+                     }
+                 ],
+    "witnesses":  [
+                      {
+                          "id":  "dr_prabha",
+                          "name_key":  "C010_WIT_DR_PRABHA",
+                          "role_key":  "C010_ROLE_DR_PRABHA",
+                          "location_id":  "LOC_POLICE_STATION",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -18.5,
+                                                 0,
+                                                 -14.5
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.92,
+                                              0.94,
+                                              0.96
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_010_dr_prabha.json"
+                      },
+                      {
+                          "id":  "garage_mechanic",
+                          "name_key":  "C010_WIT_GARAGE_MECHANIC",
+                          "role_key":  "C010_ROLE_GARAGE_MECHANIC",
+                          "location_id":  "LOC_KANNAN_NAGAR",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 8,
+                                                 0,
+                                                 -78
+                                             ],
+                          "spawn_yaw_deg":  -90,
+                          "shirt_color":  [
+                                              0.34,
+                                              0.42,
+                                              0.56
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_010_garage_mechanic.json"
+                      }
+                  ],
+    "other_npcs":  [
+
+                   ],
+    "evidence":  [
+                     {
+                         "id":  "c1001",
+                         "name_key":  "C010_C1001_NAME",
+                         "description_key":  "C010_C1001_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "kannan_nagar",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "chandrasekaran"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c10_s1"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -1,
+                                                0.4,
+                                                -75.5
+                                            ]
+                     },
+                     {
+                         "id":  "c1002",
+                         "name_key":  "C010_C1002_NAME",
+                         "description_key":  "C010_C1002_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "kannan_nagar",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "chandrasekaran"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c10_s2"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                1.5,
+                                                0.4,
+                                                -76.5
+                                            ]
+                     },
+                     {
+                         "id":  "c1003",
+                         "name_key":  "C010_C1003_NAME",
+                         "description_key":  "C010_C1003_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "kannan_nagar",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "chandrasekaran"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c10_s3"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  ""
+                     },
+                     {
+                         "id":  "c1004",
+                         "name_key":  "C010_C1004_NAME",
+                         "description_key":  "C010_C1004_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "kannan_nagar",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "chandrasekaran"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c10_s1",
+                                                        "tl_c10_s2",
+                                                        "tl_c10_s3"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                3.5,
+                                                0.4,
+                                                -73
+                                            ]
+                     },
+                     {
+                         "id":  "c1005",
+                         "name_key":  "C010_C1005_NAME",
+                         "description_key":  "C010_C1005_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "market_street",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "raja",
+                                                 "chandrasekaran"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c10_s1"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "raja_cleared_site"
+                     },
+                     {
+                         "id":  "c1006",
+                         "name_key":  "C010_C1006_NAME",
+                         "description_key":  "C010_C1006_DESC",
+                         "type":  "financial",
+                         "discovery_location_id":  "kannan_nagar",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "chandrasekaran"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c10_audit"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -2.5,
+                                                0.4,
+                                                -77.5
+                                            ]
+                     }
+                 ],
+    "cctv_cameras":  [
+                         {
+                             "id":  "cam_kannan_gate",
+                             "name_key":  "C010_CAM_CAM_KANNAN_GATE_NAME",
+                             "location_id":  "kannan_nagar",
+                             "owner_npc_id":  "garage_mechanic",
+                             "time_range":  "Tue 05:30 - 07:00",
+                             "observation_key":  "C010_CAM_CAM_KANNAN_GATE_OBS",
+                             "summary_key":  "C010_CAM_CAM_KANNAN_GATE_OBS",
+                             "note_key":  "C010_CAM_CAM_KANNAN_GATE_OBS",
+                             "quality":  "useful",
+                             "unlock_flag":  "",
+                             "entries":  [
+                                             {
+                                                 "id":  "kn1",
+                                                 "time":  "06:05",
+                                                 "still_icon_type":  "van",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C010_CAM_CAM_KANNAN_GATE_KN1_OBS",
+                                                 "bookmark_clue_id":  "c1003"
+                                             }
+                                         ]
+                         }
+                     ],
+    "motives":  [
+                    {
+                        "id":  "motive_embezzled_maintenance_fund",
+                        "suspect_id":  "chandrasekaran",
+                        "label_key":  "C010_MOT_MOTIVE_EMBEZZLED_MAINTENANCE_FUND"
+                    },
+                    {
+                        "id":  "motive_personal_loan",
+                        "suspect_id":  "balakrishnan",
+                        "label_key":  "C010_MOT_MOTIVE_PERSONAL_LOAN"
+                    },
+                    {
+                        "id":  "motive_cheque_signatures",
+                        "suspect_id":  "girija",
+                        "label_key":  "C010_MOT_MOTIVE_CHEQUE_SIGNATURES"
+                    }
+                ],
+    "accusation_methods":  [
+                               {
+                                   "id":  "method_staged_accidents_three",
+                                   "label_key":  "C010_MET_METHOD_STAGED_ACCIDENTS_THREE"
+                               },
+                               {
+                                   "id":  "method_faulty_contractor",
+                                   "label_key":  "C010_MET_METHOD_FAULTY_CONTRACTOR"
+                               },
+                               {
+                                   "id":  "method_food_poisoning",
+                                   "label_key":  "C010_MET_METHOD_FOOD_POISONING"
+                               }
+                           ],
+    "timeline":  [
+                     {
+                         "id":  "tl_c10_audit",
+                         "time":  "Months Ago",
+                         "description_key":  "C010_TL_TL_C10_AUDIT",
+                         "actor_id":  "chandrasekaran",
+                         "supporting_evidence":  [
+                                                     "c1006"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c10_s1",
+                         "time":  "Week 1",
+                         "description_key":  "C010_TL_TL_C10_S1",
+                         "actor_id":  "chandrasekaran",
+                         "supporting_evidence":  [
+                                                     "c1001",
+                                                     "c1004",
+                                                     "c1005"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c10_s2",
+                         "time":  "Week 2",
+                         "description_key":  "C010_TL_TL_C10_S2",
+                         "actor_id":  "chandrasekaran",
+                         "supporting_evidence":  [
+                                                     "c1002",
+                                                     "c1004"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c10_s3",
+                         "time":  "Week 3 Tue",
+                         "description_key":  "C010_TL_TL_C10_S3",
+                         "actor_id":  "chandrasekaran",
+                         "supporting_evidence":  [
+                                                     "c1003",
+                                                     "c1004"
+                                                 ]
+                     }
+                 ],
+    "contradictions":  [
+                           {
+                               "id":  "con_raja_forged",
+                               "title_key":  "C010_CON_CON_RAJA_FORGED_T",
+                               "description_key":  "C010_CON_CON_RAJA_FORGED_D",
+                               "claim_a_key":  "C010_CON_CON_RAJA_FORGED_A",
+                               "evidence_b_key":  "C010_CON_CON_RAJA_FORGED_B",
+                               "required_clues":  [
+                                                      "c1005"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_chandra_raja_van"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           },
+                           {
+                               "id":  "con_van_keylog",
+                               "title_key":  "C010_CON_CON_VAN_KEYLOG_T",
+                               "description_key":  "C010_CON_CON_VAN_KEYLOG_D",
+                               "claim_a_key":  "C010_CON_CON_VAN_KEYLOG_A",
+                               "evidence_b_key":  "C010_CON_CON_VAN_KEYLOG_B",
+                               "required_clues":  [
+                                                      "c1004",
+                                                      "c1003"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_chandra_raja_van"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           },
+                           {
+                               "id":  "con_amc_42l",
+                               "title_key":  "C010_CON_CON_AMC_42L_T",
+                               "description_key":  "C010_CON_CON_AMC_42L_D",
+                               "claim_a_key":  "C010_CON_CON_AMC_42L_A",
+                               "evidence_b_key":  "C010_CON_CON_AMC_42L_B",
+                               "required_clues":  [
+                                                      "c1006",
+                                                      "c1001"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_two_lifts"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           }
+                       ],
+    "evidence_connections":  [
+                                 {
+                                     "id":  "cn_three_scenes",
+                                     "clue_ids":  [
+                                                      "c1001",
+                                                      "c1002",
+                                                      "c1003"
+                                                  ],
+                                     "note_key":  "C010_CONN_CN_THREE_SCENES"
+                                 },
+                                 {
+                                     "id":  "cn_42l_scam",
+                                     "clue_ids":  [
+                                                      "c1004",
+                                                      "c1006"
+                                                  ],
+                                     "note_key":  "C010_CONN_CN_42L_SCAM"
+                                 }
+                             ],
+    "location_unlocks":  [
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "kannan_nagar",
+                                 "initial_unlocked":  true
+                             }
+                         ],
+    "accusation_requirements":  {
+                                    "required_fields":  [
+                                                            "suspect",
+                                                            "motive",
+                                                            "evidence",
+                                                            "method"
+                                                        ],
+                                    "minimum_evidence_count":  3
+                                },
+    "ending":  {
+                   "news_report_key":  "C010_NEWS_BODY",
+                   "ending_text_key":  "C010_ENDING_TXT",
+                   "news_headline_key":  "C010_NEWS_HEAD",
+                   "arrest_sequence_id":  "case_010_arrest"
+               },
+    "case_board":  {
+                       "tab_title_key":  "NB_TAB_MATRIX",
+                       "title_key":  "C010_BOARD_TITLE",
+                       "description_key":  "C010_BOARD_DESC",
+                       "rows":  [
+                                    {
+                                        "label_key":  "C010_BR_1_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C010_BR_1_C1_S",
+                                                          "text_key":  "C010_BR_1_C1_V",
+                                                          "required_clue":  "c1001",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "label_key":  "C010_BR_2_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C010_BR_2_C1_S",
+                                                          "text_key":  "C010_BR_2_C1_V",
+                                                          "required_clue":  "c1002",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "label_key":  "C010_BR_3_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C010_BR_3_C1_S",
+                                                          "text_key":  "C010_BR_3_C1_V",
+                                                          "required_clue":  "c1003",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "label_key":  "C010_BR_4_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C010_BR_4_C1_S",
+                                                          "text_key":  "C010_BR_4_C1_V",
+                                                          "required_clue":  "c1004",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    }
+                                ]
+                   }
+}

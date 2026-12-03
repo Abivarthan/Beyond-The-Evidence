@@ -1,0 +1,120 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://UI/case_failed_ui.gd" id="1_fail_script"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dim"]
+bg_color = Color(0.06, 0.02, 0.03, 0.84)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.14, 0.09, 0.11, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.92, 0.36, 0.36, 0.92)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="CaseFailedUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fail_script")
+
+[node name="DimBackground" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dim")
+
+[node name="CenterBox" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 18.0
+offset_right = -24.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="CenterBox"]
+custom_minimum_size = Vector2(680, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Margin" type="MarginContainer" parent="CenterBox/Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 20
+
+[node name="VBox" type="VBoxContainer" parent="CenterBox/Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="CenterBox/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.48, 0.48, 1)
+theme_override_font_sizes/font_size = 24
+text = "Case Suspended"
+horizontal_alignment = 1
+
+[node name="ReasonLabel" type="Label" parent="CenterBox/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+text = "Out of accusations"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PenaltyLabel" type="Label" parent="CenterBox/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.48, 1)
+text = "Penalty details"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ModeInfoLabel" type="Label" parent="CenterBox/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8, 0.88, 0.96, 1)
+text = "Retry options"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="AdStatusLabel" type="Label" parent="CenterBox/Panel/Margin/VBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.95, 0.72, 1)
+text = "Simulating ad..."
+horizontal_alignment = 1
+
+[node name="BtnRow" type="VBoxContainer" parent="CenterBox/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="AdRetryButton" type="Button" parent="CenterBox/Panel/Margin/VBox/BtnRow"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.96, 0.7, 1)
+text = "Watch Ad to Resume"
+
+[node name="CoinRetryButton" type="Button" parent="CenterBox/Panel/Margin/VBox/BtnRow"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.88, 0.48, 1)
+text = "Resume with Coins"
+
+[node name="FreeRestartButton" type="Button" parent="CenterBox/Panel/Margin/VBox/BtnRow"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "Restart Case for Free"

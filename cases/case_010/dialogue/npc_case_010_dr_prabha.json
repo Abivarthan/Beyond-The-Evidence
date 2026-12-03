@@ -1,0 +1,28 @@
+{
+    "npc_id":  "dr_prabha",
+    "name_key":  "C010_WIT_DR_PRABHA",
+    "role_key":  "C010_ROLE_DR_PRABHA",
+    "greeting_key":  "C010_DLG_DR_PRABHA_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_pb",
+                          "category":  "general",
+                          "question_key":  "C010_Q_DR_PRABHA_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C010_A_DR_PRABHA_1_1",
+                                                "answer_type":  "truthful"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

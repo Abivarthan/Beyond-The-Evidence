@@ -1,0 +1,110 @@
+keys,en,ta
+C004_A_KAMALA_DEVI_1_1,Never! I chaired the PTA meeting and stayed at my desk until my 9:00 PM vote of thanks.,இல்லை! 9 மணி நன்றி உரை வரை பள்ளி அலுவலகத்தில் தான் இருந்தேன்!
+C004_A_LAKSHMANAN_1_1,Never! Stayed at the tea bench the whole time.,"இல்லை, தேநீர் கடையிலேயே இருந்தேன்."
+C004_A_MANICKAM_1_1,No Sir! The gate register shows she walked out at 7:52 PM saying 'phone call' and returned hurried at 8:48 PM—before the 9:00 vote of thanks!,இல்லை ஐயா! 7:52க்கு வெளியே சென்றுவிட்டு 8:48க்குத் தான் அவசரமாகத் திரும்பினார்!
+C004_A_SARASWATHI_1_1,Whoever came looked for hidden papers—check behind his wall cupboard!,எதோ முக்கிய காகிதங்களைத் தேடியிருக்கிறார்கள்; சுவர் அலமாரியைச் சோதியுங்கள்!
+C004_A_STUDENT_KAVIN_1_1,I only glimpsed her under the green staircase tube light! Check the street colour camera outside Selvi Stationery!,படிக்கட்டில் உள்ள பச்சை விளக்கின் கீழ் பார்த்தேன்! வெளியிலுள்ள கலர் கேமராவில் பார்க்கலாம்!
+C004_A_SURESH_KUMAR_1_1,Shame over my daughter's marks! Check Vignesh—he fed Bala Sir alive at 8:15 after I left at 8:08!,அவமானத்தால் மறைத்தேன்! 8:08க்கு நான் கிளம்பிய பிறகு 8:15க்கு பாலா சார் உயிரோடு சாப்பிட்டுக் கொண்டிருந்தார்!
+C004_A_VIGNESH_1_1,"Alive and opening his tiffin at 8:15 PM! When I rode out at 8:18, a woman's sandals were right outside his upstairs door!",8:15க்கு நன்றாகச் சாப்பிட்டுக் கொண்டிருந்தார்! நான் கீழே இறங்கும்போது வாசலில் ஒரு பெண்ணின் செருப்பு இருந்தது!
+C004_C401_DESC,Green tube light tints stairwell colours green; victim has a round rim blow matching a heavy brass bell.,படிக்கட்டு பச்சை விளக்கு நிறத்தை மாற்றும்; தலையில் வெண்கல மணி விளிம்பு காயம்.
+C004_C401_NAME,Stairwell Green Tube Light & Brass-Bell Wound,படிக்கட்டு பச்சை விளக்கு & வெண்கல மணி காயம்
+C004_C402_DESC,White-lit street camera clears Suresh (left 8:08) & Vignesh (left 8:15); captures woman in PALE BLUE saree 8:18-8:34 PM!,"வெள்ளை விளக்கு கேமராவில் சுரேஷ் (8:08), விக்னேஷ் (8:15) வெளியேறிய பின் வெளிர் நீலச் சேலைப் பெண் 8:18-8:34க்கு பதிவாகியுள்ளார்!"
+C004_C402_NAME,Selvi Stationery Colour Night Camera,செல்வி ஸ்டேஷனரி கலர் இரவு கேமரா
+C004_C403_DESC,"False wall panel held leak payment entries ('K.D. 15,000') and handwritten half-yearly answer keys (forced desk drawer was a decoy).",சுவர் அலமாரி பின்புறம் கமலா தேவிக்குக் கொடுத்த பணக் கணக்கும் கையெழுத்து விடைத்தாளும் கிடைத்தன.
+C004_C403_NAME,"Hidden Cabinet Notebook ('K.D. Rs.15,000') & Answer Key","மறைக்கப்பட்ட 'K.D. ரூ.15,000' நோட்டு & விடைத்தாள்"
+C004_C404_DESC,Side-by-side handwriting check matches the leaked answer key strokes identically to Headmistress Kamala Devi's school notices.,கசிந்த விடைத்தாள் கையெழுத்து தலைமை ஆசிரியை கமலா தேவியின் பள்ளிப் பதிவேடு கையெழுத்துடன் 100% ஒத்துள்ளது.
+C004_C404_NAME,Handwriting Comparison (Notice vs Answer Key),கையெழுத்து ஒப்பீடு (பள்ளி அறிவிப்பு vs விடைத்தாள்)
+C004_C405_DESC,Signed log + PTA confirmation proving Kamala Devi left the school grounds from 7:52 to 8:48 PM.,கமலா தேவி 7:52 முதல் 8:48 வரை பள்ளியில் இல்லை என்பதற்கான வாசல் பதிவேடு.
+C004_C405_NAME,"School Gate Register (Out 7:52, In 8:48 PM)","பள்ளி வாசல் பதிவேடு (வெளியே 7:52, உள்ளே 8:48)"
+C004_C406_DESC,Heavy desk brass bell matches the round impact on the back of Bala Sir's head.,மேசையிலிருந்த கனமான பித்தளை மணித் தடம்.
+C004_C406_NAME,Moved Brass School Bell,நகர்த்தப்பட்ட பித்தளை பள்ளி மணி
+C004_CAM_CAM_STATIONERY_NAME,Selvi Stationery Outside Colour Camera,செல்வி ஸ்டேஷனரி வெளிப்புற கலர் கேமரா
+C004_CAM_CAM_STATIONERY_OBS,Lit by white streetlamp—true clothing colours visible!,வெள்ளை தெருவிளக்கு வெளிச்சத்தில் உண்மையான சேலை நிறம் தெரிகிறது!
+C004_CAM_CAM_STATIONERY_SC1_OBS,Parent Suresh arrives angry (7:55) and walks away at 8:08 PM.,பெற்றோர் சுரேஷ் 7:55க்கு வந்து 8:08க்கு செல்கிறார்.
+C004_CAM_CAM_STATIONERY_SC2_OBS,Delivery rider Vignesh in black helmet leaves at 8:15 PM.,டெலிவரி விக்னேஷ் 8:15க்கு செல்கிறார்.
+C004_CAM_CAM_STATIONERY_SC3_OBS,"Woman in PALE BLUE saree & cloth bag enters 8:18, hurries out 8:34 PM! (Bookmark)",வெளிர் நீலச் சேலை & துணிப் பையுடன் பெண் 8:18க்கு உள்ளே சென்று 8:34க்கு வெளியேறுகிறார்!
+C004_CIN_ARR,Annual-day rehearsals pause as Headmistress Kamala Devi is escorted out of school grounds.,பள்ளி வளாகத்திலிருந்து தலைமை ஆசிரியை கைது செய்யப்பட்டு அழைத்துச் செல்லப்பட்டார்.
+C004_CIN_CONCL,Three true memories rebuilt one hidden crime as Case 4 concludes.,மூன்று உண்மையான சாட்சிகள் ஒரு மறைந்த உண்மையை வெளிப்படுத்தின.
+C004_CIN_CONF,"Place your school register beside the answer keys in Bala Sir's cupboard, Madam Headmistress.",பள்ளிப் பதிவேட்டையும் மறைக்கப்பட்ட விடைத்தாள் கையெழுத்தையும் ஒப்பிட்டுப் பாருங்கள் அம்மா.
+C004_CIN_DISC,Green tube light on the stairwell... and a forced desk drawer covering a hidden cupboard panel.,படிக்கட்டில் பச்சை விளக்கு... மேசை டிராயர் கவனத்தைத் திசைதிருப்ப உடைக்கப்பட்டுள்ளது.
+C004_CIN_OPEN,Everyone talks about three different people—how could my brother meet all three?,மூன்று மாணவர்கள் மூன்று விதமான நபர்களைப் பார்த்ததாகச் சொல்கிறார்களே!
+C004_COMPLAINT_TXT,I brought dinner for my brother Bala Sir at 9:10 PM and found him at the bottom of the stairs!,இரவு 9:10க்கு அண்ணனுக்கு டிபன் கொண்டு வந்தபோது படிக்கட்டில் இறந்து கிடந்தார்!
+C004_CON_CON_GREEN_BLUE_A,Witness: Green saree upstairs,சாட்சி: பச்சைப் புடவை
+C004_CON_CON_GREEN_BLUE_B,Outside Colour Cam: Pale blue saree,வெளி கேமரா: வெளிர் நீலச் சேலை
+C004_CON_CON_GREEN_BLUE_D,Stairwell green bulb distorted pale blue saree into green for Kavin; street colour cam proves pale blue.,படிக்கட்டு பச்சை விளக்கால் நீலச் சேலை பச்சையாகத் தெரிந்தது.
+C004_CON_CON_GREEN_BLUE_T,Green Stair Light vs Blue Saree,பச்சை விளக்கு vs நீலச் சேலை
+C004_CON_CON_KD_OFFICE_A,Claim: Stayed at school all evening,கூற்று: பள்ளியிலேயே இருந்தேன்
+C004_CON_CON_KD_OFFICE_B,Gate register 7:52 out / 8:48 in,பள்ளி வாசல்: 7:52 வெளியே / 8:48 உள்ளே
+C004_CON_CON_KD_OFFICE_D,Gate log shows 7:52-8:48 absence matching pale-blue saree camera 8:18-8:34.,7:52-8:48 பள்ளி வெளியேற்றம் 8:18-8:34 கடை கேமராவுடன் பொருந்துகிறது.
+C004_CON_CON_KD_OFFICE_T,Headmistress Left School Grounds,தலைமை ஆசிரியை பள்ளியில் இல்லை
+C004_CONN_CN_HANDWRITING,Hidden notebook payments + matching handwriting prove exam-leak conspiracy.,பணக் கணக்கும் கையெழுத்தும் வினாத்தாள் கசிவை நிரூபிக்கின்றன.
+C004_CONN_CN_THREE_VISITORS,"Suresh (8:08), Vignesh (8:15), and Kamala Devi (8:18-8:34) visited sequentially.",மூவரும் வெவ்வேறு நேரங்களில் வந்ததால் மூன்று சாட்சிகளும் உண்மை.
+C004_DLG_KAMALA_DEVI_GREET,"Twenty-eight years in education, Inspector—how dare rumours touch my school?",28 ஆண்டுகள் நேர்மையான சேவை செய்த என்னிடம் சந்தேகமா?
+C004_DLG_LAKSHMANAN_GREET,I only watched students coming and going from across the road—the stall camera saw me!,எதிர் தேநீர் கடையில் நின்று பார்த்தேன்; கடை கேமரா சாட்சி!
+C004_DLG_MANICKAM_GREET,"Every staff exit from the school gate is logged, Inspector.",பள்ளி வாசலில் ஒவ்வொருவர் வெளியேறும் நேரமும் பதிவாகிறது.
+C004_DLG_SARASWATHI_GREET,"Everyone outside talks about an angry man, a green saree, and a helmet rider!","கோபமான ஆண், பச்சைப் புடவைப் பெண், ஹெல்மெட் நபர் என மூன்று பேரைச் சொல்கிறார்கள்!"
+C004_DLG_STUDENT_KAVIN_GREET,"Harini saw an angry man, I saw a woman in a green saree upstairs, Priya saw a black helmet!",ஹரிணி கோபமான ஆணைப் பார்த்தாள்; நான் படிக்கட்டில் பச்சைப் புடவைப் பெண்ணைப் பார்த்தேன்; பிரியா ஹெல்மெட்டைப் பார்த்தாள்!
+C004_DLG_SURESH_KUMAR_GREET,"Fine! I shouted at him at 7:55 PM because my daughter failed, and left by 8:08 PM!",7:55க்கு சத்தம் போட்டுவிட்டு 8:08க்கே கீழே இறங்கிவிட்டேன்!
+C004_DLG_VIGNESH_GREET,That was me in the black helmet! I delivered parcel at 8:12 PM!,கருப்பு ஹெல்மெட் போட்டது நான் தான்; 8:12க்கு உணவு கொடுத்தேன்!
+C004_ENDING_TXT,"Standing beneath the school banner 'Honesty is Our Policy', Kamala Devi breaks down beside her matching handwriting.",'நேர்மையே எமது கொள்கை' பதாகையின் கீழ் தன் கையெழுத்து ஆதாரத்தைக் கண்டதும் கமலா தேவி உடைந்து போனார்.
+C004_EVR_KAMALA_DEVI_C404,Anyone can forge neat cursive... stay out of my office register!,என் கையெழுத்தைப் போல யாரோ எழுதியிருக்கிறார்கள்...
+C004_EVR_KAMALA_DEVI_C405,I merely stepped out for an urgent phone call... not to tuition centre!,அவசர போன் பேச மட்டும் வெளியே சென்றேன்...
+C004_HINT_1,Look carefully at the three students' descriptions—could all three visitors have visited at different times? Check the stationery shop colour camera.,மூன்று மாணவர்களும் வெவ்வேறு நேரங்களில் வந்த மூவரைப் பார்த்தார்களா என ஸ்டேஷனரி கடை கேமராவில் பாருங்கள்.
+C004_HINT_2,Notice the green stairwell tube light vs the outside white streetlamp: green light turns a pale blue saree green!,படிக்கட்டில் உள்ள பச்சை விளக்கு வெளிர் நீலச் சேலையைப் பச்சையாகக் காட்டுவதைச் சரிபார்க்கவும்.
+C004_HINT_3,Find Bala's hidden cabinet notebook and compare its handwriting against Kamala Devi's school register.,அலமாரியின் மறைக்கப்பட்ட நோட்டில் உள்ள கையெழுத்தைக் கமலா தேவியின் பள்ளிப் பதிவேட்டுடன் ஒப்பிடுங்கள்.
+C004_INIT_DESC,Maths tutor Bala Sir found dead below the stairs of Sri Vidya Tuition Centre. Three students saw three completely different visitors!,ஸ்ரீ வித்யா டியூஷன் சென்டர் படிக்கட்டில் கணித ஆசிரியர் பாலா சார் சடலமாகக் கிடந்தார். மூன்று மாணவர்கள் வெவ்வேறு நபர்களைப் பார்த்ததாகக் கூறுகின்றனர்!
+C004_MET_METHOD_ACCIDENTAL_SLIP,Accidental slip down stairs,படிக்கட்டில் தற்செயலாக வழுக்கி விழுதல்
+C004_MET_METHOD_BRASS_BELL_PUSH,Brass bell strike + staged stair fall,பித்தளை மணியால் அடித்துப் படியில் தள்ளுதல்
+C004_MET_METHOD_POISON_TIFFIN,Poisoned dinner parcel,விஷ உணவு
+C004_MOT_MOTIVE_DAUGHTER_FAIL,Revenge for Failed Daughter,மகளின் தேர்வுத் தோல்விக் கோபம்
+C004_MOT_MOTIVE_EXAM_PAPER_LEAK,Silence Tutor Over Exam-Paper Leak,தேர்வு வினாத்தாள் கசிவை மறைக்க
+C004_MOT_MOTIVE_TUITION_RIVALRY,Eliminate Coaching Competitor,டியூஷன் தொழில் போட்டி
+C004_NEWS_BODY,Police exposed a two-year exam paper racket after matching leaked answer-key handwriting and outside colour camera footage.,கையெழுத்து ஆய்வு மற்றும் கலர் கேமரா மூலம் வினாத்தாள் கசிவு மோசடியையும் கொலையையும் காவல்துறை கண்டுபிடித்தது.
+C004_NEWS_HEAD,Headmistress Arrested in Tuition Master's Murder; Exam Leak Exposed,டியூஷன் ஆசிரியர் கொலை: தலைமை ஆசிரியை கைது; வினாத்தாள் கசிவு அம்பலம்
+C004_Q_KAMALA_DEVI_1,Did you ever leave the school grounds between 7:45 and 9:00 PM?,7:45 முதல் 9:00 வரை பள்ளியை விட்டு வெளியே சென்றீர்களா?
+C004_Q_LAKSHMANAN_1,Did you cross the street?,நீங்கள் சாலையைக் கடந்து சென்றீர்களா?
+C004_Q_MANICKAM_1,Did Headmistress Kamala Devi stay inside all evening?,தலைமை ஆசிரியை மாலை முழுவதும் உள்ளேயே இருந்தாரா?
+C004_Q_SARASWATHI_1,Why was the office drawer broken?,மேசை டிராயர் ஏன் உடைக்கப்பட்டிருந்தது?
+C004_Q_STUDENT_KAVIN_1,Why did the saree look green to you?,சேலை உங்களுக்குப் பச்சையாகத் தெரிந்தது ஏன்?
+C004_Q_SURESH_KUMAR_1,Why lie earlier?,முதலில் ஏன் பொய் சொன்னீர்கள்?
+C004_Q_VIGNESH_1,Was Bala Sir okay at 8:15 PM?,8:15க்கு பாலா சார் நலமாக இருந்தாரா?
+C004_ROLE_KAMALA_DEVI,Government School Headmistress,தலைமை ஆசிரியை
+C004_ROLE_LAKSHMANAN,Rival Tutor,போட்டி டியூஷன் ஆசிரியர்
+C004_ROLE_MANICKAM,School Watchman & PTA,பள்ளி காவலாளி
+C004_ROLE_SARASWATHI,Bala's Sister (Complainant),சகோதரி (புகார்தாரர்)
+C004_ROLE_STUDENT_KAVIN,Stationery Shop Witness,ஸ்டேஷனரி கடை சாட்சி
+C004_ROLE_SURESH_KUMAR,Angry Parent,கோபமான பெற்றோர்
+C004_ROLE_VIGNESH,Food Delivery Rider,உணவு டெலிவரி ஊழியர்
+C004_SUS_KAMALA_DEVI,Kamala Devi,கமலா தேவி
+C004_SUS_KAMALA_DEVI_ALIBI,Claims she stayed inside school PTA meeting & office all evening.,மாலை முழுவதும் பள்ளி PTA கூட்டம் மற்றும் அலுவலகத்தில் இருந்தேன்.
+C004_SUS_KAMALA_DEVI_PERS,"Dignified, authoritative, 28 years of service",கண்ணியமான 28 ஆண்டு அனுபவத் தலைமை ஆசிரியை
+C004_SUS_KAMALA_DEVI_REL,Secretly leaked half-yearly exam papers to Bala,பாலாவிற்குத் தேர்வு வினாத்தாள்களைக் கொடுத்தவர்
+C004_SUS_KAMALA_DEVI_ROUT,Government Girls High School,அரசு மகளிர் பள்ளி
+C004_SUS_LAKSHMANAN,Lakshmanan,லக்ஷ்மணன்
+C004_SUS_LAKSHMANAN_ALIBI,Watched opposite tea stall (confirmed by camera).,எதிர் தேநீர் கடையில் நின்றிருந்தார் (கேமரா உறுதி).
+C004_SUS_LAKSHMANAN_PERS,Gossipy competitor,பொறாமை கொண்ட போட்டியாளர்
+C004_SUS_LAKSHMANAN_REL,Spread rumours about Bala,பாலாவைப் பற்றி வதந்தி பரப்பியவர்
+C004_SUS_LAKSHMANAN_ROUT,Bakery opposite,பேக்கரி அருகில்
+C004_SUS_SURESH_KUMAR,Suresh Kumar,சுரேஷ் குமார்
+C004_SUS_SURESH_KUMAR_ALIBI,"Initially denied visiting, then cleared by 8:08 camera exit.",முதலில் மறுத்தார்; 8:08 கேமராவில் கிளம்பியது பதிவானது.
+C004_SUS_SURESH_KUMAR_PERS,"Loud, embarrassed by his daughter's fail mark",மகளின் தோல்வியால் கோபமும் அவமானமும் கொண்டவர்
+C004_SUS_SURESH_KUMAR_REL,Shouted at Bala Sir over marks,மதிப்பெண்கள் குறித்துத் தகராறு செய்தவர்
+C004_SUS_SURESH_KUMAR_ROUT,Market shop,சந்தை கடை
+C004_SUS_VIGNESH,Vignesh,விக்னேஷ்
+C004_SUS_VIGNESH_ALIBI,Left at 8:15 PM; Bala alive!,8:15க்கு கிளம்பினார்; பாலா உயிரோடு இருந்தார்!
+C004_SUS_VIGNESH_PERS,Hasty rider in a black helmet,கருப்பு ஹெல்மெட் அணிந்த ஊழியர்
+C004_SUS_VIGNESH_REL,Delivered dinner at 8:12 PM,8:12க்கு உணவு கொடுத்தவர்
+C004_SUS_VIGNESH_ROUT,Parking delivery bike,பைக் நிறுத்தம்
+C004_TITLE,Case 4: The Tuition Master,வழக்கு 4: டியூஷன் மாஸ்டர்
+C004_TL_TL_C4_KD_ARRIVE,Woman in pale blue saree (looks green under stairwell light) enters.,8:18க்கு வெளிர் நீலச் சேலை அணிந்த கமலா தேவி நுழைகிறார்.
+C004_TL_TL_C4_KD_OUT,Kamala Devi exits school gate; Suresh argues 7:55-8:08.,7:52க்கு கமலா தேவி பள்ளியிலிருந்து வெளியேறுகிறார்; சுரேஷ் 8:08க்கு செல்கிறார்.
+C004_TL_TL_C4_MURDER,"Struck with brass bell, pushed down stairs, drawer searched as decoy.",பித்தளை மணியால் அடித்துப் படிக்கட்டில் தள்ளிவிட்டு டிராயரைத் தேடினார்.
+C004_TL_TL_C4_NOTEBOOK,Kamala returns for 9:00 vote of thanks while real answer keys sit behind cabinet.,8:48க்கு பள்ளி திரும்புகிறார்; அசல் விடைத்தாள் சுவர் அலமாரியில் இருந்தது.
+C004_TL_TL_C4_VIGNESH,Vignesh delivers food to living Bala Sir at 8:15 PM.,8:15க்கு விக்னேஷ் உணவு கொடுக்கும்போது பாலா சார் உயிரோடு இருந்தார்.
+C004_VICTIM_COD,Stair fall plus second circular wound matching brass bell rim,மாடி வீழ்ச்சியுடன் வெண்கல மணி விளிம்பு அடி காயம்
+C004_VICTIM_NAME,Balamurugan (Bala Sir),பாலமுருகன் (பாலா சார்)
+C004_VICTIM_OCC,Maths Tutor,கணித டியூஷன் ஆசிரியர்
+C004_VICTIM_REL,Brother of Saraswathi; leaked half-yearly papers earlier,சரஸ்வதியின் சகோதரர்
+C004_WIT_MANICKAM,Watchman Manickam,காவலாளி மாணிக்கம்
+C004_WIT_SARASWATHI,Saraswathi,சரஸ்வதி
+C004_WIT_STUDENT_KAVIN,Student Kavin (15),மாணவர் கவின் (15)

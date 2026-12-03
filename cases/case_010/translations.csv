@@ -1,0 +1,120 @@
+keys,en,ta
+C010_A_BALAKRISHNAN_1_1,Only TWO lifts! Wait—why do the AMC bills charge for THREE?!,இரண்டு லிஃப்ட்கள் மட்டுமே உள்ளன—பில்களில் ஏன் மூன்றுக்குக் கணக்கு?!
+C010_A_CHANDRASEKARAN_1_1,Never! Ask the register—contractor Raja from Sri Sai Maintenance signed into every flat! I never handled the van Tuesday morning!,ஒருபோதும் இல்லை! ஸ்ரீ சாய் ராஜா தான் எல்லா வீடுகளுக்கும் சென்றார்; செவ்வாய் காலை நான் வேனைத் தொடவே இல்லை!
+C010_A_DR_PRABHA_1_1,Generator bills every quarter—yet check the generator itself and count the lifts!,ஜெனரேட்டர் பராமரிப்புப் பில்களையும் லிஃப்ட் எண்ணிக்கையையும் நேரடியாகப் பாருங்கள்!
+C010_A_GARAGE_MECHANIC_1_1,"Chandrasekaran's brother-in-law, right after the pre-dawn hit on Ravi Shankar!",சந்திரசேகரனின் மைத்துனர் தான் அன்று காலை ரொக்கமாகக் கட்டினார்!
+C010_A_GIRIJA_1_1,Check the bank account link—my cousin in bank compliance noticed the GST was fake and the account belongs to Chandrasekaran's wife's cousin!,வங்கி கணக்கும் அதன் உரிமையும் சந்திரசேகரனின் மனைவி உறவினருடையது!
+C010_A_RAJA_1_1,My contractor's site attendance ledger across town proves I was pouring concrete all day on every single one of those dates!,என் கட்டிடத் தள வருகைப் பதிவேட்டில் அந்த மூன்று நாட்களும் முழு நாள் வேலை செய்த பதிவு உள்ளது!
+C010_BOARD_DESC,"Compare Balcony (Wk 1), Kitchen (Wk 2), Gate Road (Wk 3), and Across-Scene Logs side by side.","பால்கனி, சமையலறை, வாசல் சாலை மற்றும் பொதுப் பதிவுகளை ஒப்பிடுங்கள்."
+C010_BOARD_TITLE,3-Scene Audit Link Board (Kannan Nagar Finale),3 சம்பவ இட இணைப்புப் பலகை (கண்ணன் நகர்)
+C010_BR_1_C1_S,Evidence,ஆதாரம்
+C010_BR_1_C1_V,"Removed bolts in generator room + '3 lifts billed, 2 exist'","போல்ட்கள் & '3 லிஃப்ட் பில், 2 மட்டுமே'"
+C010_BR_1_LBL,Scene 1: 4th Balcony (Subramaniam),இடம் 1: பால்கனி (சுப்ரமணியம்)
+C010_BR_2_C1_S,Evidence,ஆதாரம்
+C010_BR_2_C1_V,Same spanner tool scratches + 'Sri Sai GST invalid',அதே ஸ்பேனர் கீறல் + 'GST போலி'
+C010_BR_2_LBL,Scene 2: Kitchen Fire (Annapoorani),இடம் 2: சமையலறை (அன்னபூரணி)
+C010_BR_3_C1_S,Evidence,ஆதாரம்
+C010_BR_3_C1_V,6:05 AM white van + headlight paid by in-law,6:05 வெள்ளை வேன் + மைத்துனர் ரொக்கம்
+C010_BR_3_LBL,Scene 3: Dark Gate Road (Ravi Shankar),இடம் 3: வாசல் சாலை (ரவிசங்கர்)
+C010_BR_4_C1_S,Master Link,முக்கிய இணைப்பு
+C010_BR_4_C1_V,Spare-key log + Rs.42L cousin account + cleared Raja,சாவிப் பதிவு + ரூ.42 லட்ச கணக்கு
+C010_BR_4_LBL,Across All 3 Scenes,பொதுவான பதிவுகள்
+C010_C1001_DESC,"Removed railing bolts found hidden in generator room; note: 'AMC bills 3 lifts, only 2 exist!' Same spanner marks as Scene 2.","ஜெனரேட்டர் அறையில் மறைக்கப்பட்ட பால்கனி போல்ட்கள்; '3 லிஃப்ட் பில், 2 மட்டுமே உள்ளன' குறிப்பு."
+C010_C1001_NAME,Scene 1: Balcony Bolts & Subramaniam Note (3 Lifts vs 2),இடம் 1: பால்கனி போல்ட்கள் & 2 லிஃப்ட் குறிப்பு
+C010_C1002_DESC,Fresh tool marks matching Scene 1 spanner; Annapoorani's tax note: 'Sri Sai Maintenance GST invalid'.,இடம் 1 ஸ்பேனர் தடத்துடன் ஒத்த எரிவாயு குழாய் கீறல் & 'ஸ்ரீ சாய் GST போலி' குறிப்பு.
+C010_C1002_NAME,Scene 2: Gas Fitting Scratches & Invalid GST Note,இடம் 2: எரிவாயு குழாய் கீறல் & போலி GST குறிப்பு
+C010_C1003_DESC,Association white van leaves gate at 6:05 AM; mechanic verifies same-morning cracked headlight replacement paid by Chandrasekaran's in-law.,6:05க்கு வெள்ளை வேன் வெளியேற்றம்; உடைந்த ஹெட்லைட் மாற்ற ரொக்கம் கொடுத்தது செயலாளர் உறவினர்.
+C010_C1003_NAME,Scene 3: 6:05 AM White Van Gate Cam & Garage Receipt,இடம் 3: 6:05 AM வெள்ளை வேன் கேமரா & ஹெட்லைட் பில்
+C010_C1004_DESC,"Chandrasekaran signed out Subramaniam's flat key, Annapoorani's flat key, and the white van keys at 5:50 AM!","இரு வீடுகளின் உதிரிச் சாவிகளையும், 5:50க்கு வெள்ளை வேன் சாவியையும் சந்திரசேகரன் கையெழுத்திட்டு எடுத்துள்ளார்!"
+C010_C1004_NAME,Spare-Key Cabinet Log (Signed Out Before All 3 Deaths),உதிரிச் சாவிப் பதிவேடு (3 மரணங்களுக்கு முன்பும் எடுத்த பதிவு)
+C010_C1005_DESC,Proves visitor register entries for 'Raja' before all three deaths were forged while Raja worked across town.,மூன்று நாட்களிலும் ராஜா வேறொரு தளத்தில் வேலை செய்ததற்கான பதிவேடு.
+C010_C1005_NAME,Construction Site Attendance (Clears Framed Contractor),கட்டிடத் தள வருகைப் பதிவேடு (ராஜா நிரபராதி)
+C010_C1006_DESC,Generator sticker untouched for 4 years while Rs. 42 lakh went to wife's cousin's fake 'Sri Sai Maintenance' account!,4 ஆண்டாக சர்வீஸ் செய்யாத ஜெனரேட்டருக்குப் பெயரில் ரூ.42 லட்சம் மனைவி உறவினர் கணக்கிற்குச் சென்றது!
+C010_C1006_NAME,"Rs. 42 Lakh Ledger, Cousin Account & 4-Yr-Old Generator Sticker",ரூ.42 லட்ச வங்கிக் கணக்கு & 4 ஆண்டு பழைய ஜெனரேட்டர் ஸ்டிக்கர்
+C010_CAM_CAM_KANNAN_GATE_KN1_OBS,Association's white van leaves gate at 6:05 AM before Ravi Shankar hit at 6:20 AM (Bookmark).,6:05க்கு சங்க வெள்ளை வேன் வெளியே செல்கிறது; 6:20க்கு ரவிசங்கர் மீது மோதல்.
+C010_CAM_CAM_KANNAN_GATE_NAME,Kannan Nagar Dark Gate Road CCTV,கண்ணன் நகர் பிரதான வாசல் கேமரா
+C010_CAM_CAM_KANNAN_GATE_OBS,Covers morning gate exits onto gate road.,அதிகாலை வாசல் வாகனப் போக்குவரத்தைக் காட்டுகிறது.
+C010_CIN_ARR,Thursday night's basement ambush ends with Chandrasekaran in handcuffs and Kannan Nagar safe.,வியாழன் இரவு பேஸ்மெண்ட் சதி முறியடிக்கப்பட்டு சந்திரசேகரன் கைது செய்யப்பட்டார்.
+C010_CIN_CONCL,Ten original cases across Velanur complete—thank you for playing THE LAST CLUE Launch Edition!,வேலனூரின் 10 வழக்குகளும் வெற்றிகரமாக முடிந்தன!
+C010_CIN_CONF,"Dr. Prabha isn't alone tonight, Chandrasekaran. Read your own spare-key log and Rs. 42 lakh bank sheet.",டாக்டர் பிரபா தனியாக வரவில்லை சந்திரசேகரன். உங்கள் சாவிப் பதிவேட்டையும் ரூ. 42 லட்ச வங்கிக் கணக்கையும் பாருங்கள்.
+C010_CIN_DISC,"A missing bolt, a scratched gas valve, a white van—all built on repairs stolen money left undone.","கழன்ற போல்ட், சேதப்பட்ட எரிவாயுக் குழாய், வெள்ளை வேன்—ஒரே செயலாளரின் கைவரிசை!"
+C010_CIN_OPEN,Three of us on the audit committee are dead—and tonight he invited me to the basement alone!,தணிக்கைக் குழுவில் மூவர் இறந்துவிட்டனர்—இன்று இரவு என்னைப் பேஸ்மெண்டிற்கு வரச் சொல்லியுள்ளார்!
+C010_COMPLAINT_TXT,"Subramaniam, Annapoorani, Ravi Shankar—all three were on the 4-member audit committee with me! Now I am invited to the basement tonight!",இறந்த மூவரும் என்னோடு தணிக்கைக் குழுவில் இருந்தவர்கள்! இன்று இரவு என்னைப் பேஸ்மெண்டிற்கு வரச் சொல்லியுள்ளார்கள்!
+C010_CON_CON_AMC_42L_A,Ledger: Quarterly lift & generator work,கணக்கு: 3 லிஃப்ட் & காலாண்டு பராமரிப்பு
+C010_CON_CON_AMC_42L_B,2 lifts exist; 4-yr-old sticker,2 லிஃப்ட்; 4 ஆண்டு பழைய ஸ்டிக்கர்
+C010_CON_CON_AMC_42L_D,"Quarterly bills claim 3 lifts and serviced generator, yet building has 2 lifts and a 4-year-old sticker.","2 லிஃப்ட்களே இருக்க 3க்குப் பில் போட்டும், 4 ஆண்டாகப் பழுதடையாத ஸ்டிக்கரும் திருட்டை நிரூபிக்கின்றன."
+C010_CON_CON_AMC_42L_T,3 Lifts Billed vs 2 Exist + 4-Yr Generator,2 லிஃப்ட் மட்டுமே உள்ளன + 4 ஆண்டு பழைய ஜெனரேட்டர்
+C010_CON_CON_RAJA_FORGED_A,Claim: Raja visited every flat before deaths,கூற்று: ராஜா வீடுகளுக்குச் சென்றார்
+C010_CON_CON_RAJA_FORGED_B,Site attendance across town,கட்டிடத் தள வருகைப் பதிவேடு
+C010_CON_CON_RAJA_FORGED_D,Raja's construction-site ledger clears him on all three dates—someone forged the apartment visitor log.,ராஜா வேறொரு தளத்தில் இருந்ததால் சங்க வருகைப் பதிவேடு போலியானது என நிரூபணமானது.
+C010_CON_CON_RAJA_FORGED_T,Visitor Register Framing Disproved,வருகைப் பதிவேட்டுச் சதி அம்பலம்
+C010_CON_CON_VAN_KEYLOG_A,Claim: Never touched van or keys,கூற்று: சாவியையோ வேனையோ தொடவில்லை
+C010_CON_CON_VAN_KEYLOG_B,Signed key log + 6:05 gate cam,கையெழுத்துச் சாவிப் பதிவு + 6:05 கேமரா
+C010_CON_CON_VAN_KEYLOG_D,Chandrasekaran signed out both victims' flat keys AND the 5:50 AM van key.,மூன்று மரணங்களுக்கு முன்பும் சாவிகளைச் சந்திரசேகரன் எடுத்துள்ளார்.
+C010_CON_CON_VAN_KEYLOG_T,Spare-Key Log Places Secretary at All 3,உதிரிச் சாவிப் பதிவேடு மூன்றிலும் செயலாளரைக் காட்டுகிறது
+C010_CONN_CN_42L_SCAM,Rs. 42 lakh 'Sri Sai' cousin account explains silencing every audit member.,ரூ. 42 லட்ச மோசடியை மறைக்கத் தணிக்கைக் குழுவினர் கொல்லப்பட்டனர்.
+C010_CONN_CN_THREE_SCENES,Matching spanner tool marks + spare-key access link all 3 'accidents' into one pattern.,ஒரே ஸ்பேனர் தடமும் உதிரிச் சாவியும் மூன்று விபத்துகளையும் இணைக்கின்றன.
+C010_DLG_BALAKRISHNAN_GREET,I took a small personal loan and paid part back—that's my only fault! On Annapoorani's fire night I was admitted in hospital!,தனிப்பட்ட சிறிய கடன் மட்டுமே என் தவறு! தீ விபத்து இரவு நான் மருத்துவமனையில் அனுமதிக்கப்பட்டிருந்தேன்!
+C010_DLG_CHANDRASEKARAN_GREET,What a tragedy! I called you myself about our building safety—wait till I show Dr. Prabha the AMC files tonight!,கட்டிடப் பாதுகாப்பு பற்றி நானே தான் புகார் கொடுத்தேன்! பிரபாவுக்குக் கணக்கு காட்ட இருக்கிறேன்.
+C010_DLG_DR_PRABHA_GREET,All three victims audited the maintenance fund with me—now Chandrasekaran asked me to meet alone in the basement tonight!,இறந்த மூவரும் தணிக்கைக் குழு! இன்று இரவு என்னைத் தனியாகப் பேஸ்மெண்டிற்கு வரச் சொல்லியுள்ளார்கள்!
+C010_DLG_GARAGE_MECHANIC_GREET,Look at that white association van leaving Gate at 6:05 AM Tuesday—same morning someone paid cash to swap its cracked headlight cover!,செவ்வாய் காலை 6:05க்கு வெள்ளை வேன் வாசலை விட்டு வெளியேறியது; அதே காலை உடைந்த ஹெட்லைட்டை ரொக்கம் கொடுத்து மாற்றியவர் செயலாளர் மைத்துனர்!
+C010_DLG_GIRIJA_GREET,Chandrasekaran rushed me saying lifts would halt unless I pre-signed cheques! I never saw the 'Sri Sai Maintenance' bills till later!,லிஃப்ட் நின்றுவிடும் என அவசரப்படுத்தி வெற்றுக் காசோலையில் கையெழுத்து வாங்கினார்!
+C010_DLG_RAJA_GREET,"Sir, please! Chandrasekaran paid me Rs. 500 cash just to sign blank maintenance slips! I NEVER stepped inside Kannan Nagar on those days!",பில் தாளில் கையொப்பமிட மட்டுமே ரூ. 500 கொடுத்தார்—நான் கண்ணன் நகர் பக்கமே செல்லவில்லை!
+C010_ENDING_TXT,"At 8:55 PM Thursday, protected by police beside Dr. Prabha at the basement stairs, you place the spare-key log on Chandrasekaran's table—protecting the fourth auditor.",வியாழன் இரவு 8:55க்கு டாக்டர் பிரபாவைக் காத்து பேஸ்மெண்ட் மேசையில் உதிரிச் சாவிப் பதிவேட்டை வைத்ததும் சந்திரசேகரன் பிடிபட்டார்.
+C010_EVR_CHANDRASEKARAN_C1004,Spare-key log?! Someone... someone forged my initials on all three key entries!,சாவிப் பதிவேட்டில் என் கையெழுத்தா?! யாரோ போலியாகப் போட்டிருப்பார்கள்!
+C010_EVR_CHANDRASEKARAN_C1006,Rs. 42 lakh?! Maintenance bills were checked by Girija's cheques!,ரூ. 42 லட்சம்?! காசோலையில் கிரிஜா கையெழுத்து உள்ளதே!
+C010_HINT_1,"Inspect all three scenes inside Kannan Nagar (Balcony Bolts, Gas Fitting, Gate Road Van + Mechanic) and fill the 3-Scene Case Board in Notebook!",கண்ணன் நகர் மூன்று சம்பவ இடங்களையும் ஆராய்ந்து குறிப்பேட்டின் 'வழக்குப் பலகை'யில் இணையுங்கள்!
+C010_HINT_2,"Count the actual lifts vs AMC bills (3 billed, 2 exist!) and trace Rs. 42 lakh paid to 'Sri Sai Maintenance' in the ledger & bank statement.","லிஃப்ட் எண்ணிக்கையையும் (2 மட்டுமே உள்ளன, 3க்குப் பில்!), 'ஸ்ரீ சாய் மெயின்டனன்ஸ்' ரூ.42 லட்ச வங்கி வரவையும் பாருங்கள்."
+C010_HINT_3,Check the Association spare-key cabinet log + Raja's construction attendance sheet proving who framed Raja and moved keys & van!,"சங்க உதிரிச் சாவிப் பதிவேட்டையும், ராஜாவின் கட்டிடத் தள வருகைப் பதிவையும் ஒப்பிடுங்கள்!"
+C010_INIT_DESC,Three Kannan Nagar audit-committee members died in 'accidents' over three weeks. Sole survivor Dr. Prabha fears Thursday night—link all three scenes!,மூன்று வாரங்களில் தணிக்கைக் குழுவின் மூன்று உறுப்பினர்கள் 'விபத்துகளில்' இறந்தனர். உயிருடன் உள்ள டாக்டர் பிரபாவுக்கு அச்சுறுத்தல்—மூன்று இடங்களையும் இணைத்துப் பாருங்கள்!
+C010_MET_METHOD_FAULTY_CONTRACTOR,Negligent contractor repairs,ஒப்பந்ததாரர் அலட்சியப் பழுது
+C010_MET_METHOD_FOOD_POISONING,Contaminated tank water,மாசுபட்ட குடிநீர்
+C010_MET_METHOD_STAGED_ACCIDENTS_THREE,Spare keys + van used to stage 3 building accidents,உதிரிச் சாவி & வேன் மூலம் 3 கட்டிட விபத்து நாடகங்கள்
+C010_MOT_MOTIVE_CHEQUE_SIGNATURES,Fear Over Signed Association Cheques,கையெழுத்திட்ட காசோலைப் பயம்
+C010_MOT_MOTIVE_EMBEZZLED_MAINTENANCE_FUND,Silence Audit Committee Over Rs. 42L Theft,ரூ. 42 லட்ச பராமரிப்பு நிதித் திருட்டை மறைக்க
+C010_MOT_MOTIVE_PERSONAL_LOAN,Hide President's Small Loan,சிறிய தனிப்பட்ட கடனை மறைக்க
+C010_NEWS_BODY,"By linking three staged building accidents to a Rs. 42 lakh embezzlement scheme, Velanur Police saved the fourth audit member.",மூன்று விபத்துகளையும் ரூ. 42 லட்சம் பராமரிப்பு நிதித் திருட்டுடன் இணைத்து நான்காவது தணிக்கையாளரைக் காவல்துறை காப்பாற்றியது.
+C010_NEWS_HEAD,Association Secretary Arrested in Three Kannan Nagar Deaths; Rs.42L Fraud Exposed,கண்ணன் நகர் 3 மரணங்கள்: செயலாளர் கைது; ரூ.42 லட்ச நிதி மோசடி அம்பலம்
+C010_Q_BALAKRISHNAN_1,How many lifts does Kannan Nagar actually have?,கண்ணன் நகரில் மொத்தம் எத்தனை லிஃப்ட்கள் உள்ளன?
+C010_Q_CHANDRASEKARAN_1,Did you touch spare keys or the white van on any of those mornings?,இறப்புகளுக்கு முன் உதிரிச் சாவியையோ வெள்ளை வேனையோ எடுத்தீர்களா?
+C010_Q_DR_PRABHA_1,What did your audit find before they died?,உங்கள் தணிக்கையில் என்ன கண்டுபிடித்தீர்கள்?
+C010_Q_GARAGE_MECHANIC_1,Who paid cash for the cracked headlight cover?,உடைந்த ஹெட்லைட் மாற்றப் பணம் கொடுத்தது யார்?
+C010_Q_GIRIJA_1,Who owns Sri Sai Maintenance?,ஸ்ரீ சாய் மெயின்டனன்ஸ் யார் நிறுவனம்?
+C010_Q_RAJA_1,Where can we verify where you worked on those three dates?,அந்த மூன்று நாட்களிலும் எங்கே வேலை செய்தீர்கள் என்பதற்கு ஆதாரம் உள்ளதா?
+C010_ROLE_BALAKRISHNAN,Association President,அசோசியேஷன் தலைவர்
+C010_ROLE_CHANDRASEKARAN,Association Secretary,அசோசியேஷன் செயலாளர்
+C010_ROLE_DR_PRABHA,4th Audit Member (Complainant),4வது தணிக்கைக் குழு உறுப்பினர் (புகார்தாரர்)
+C010_ROLE_GARAGE_MECHANIC,Gate & Repair Witnesses,வாசல் & பழுதுபார்த்த சாட்சிகள்
+C010_ROLE_GIRIJA,Association Treasurer,சங்கப் பொருளாளர்
+C010_ROLE_RAJA,Construction Labourer,கட்டிடத் தொழிலாளி
+C010_SUS_BALAKRISHNAN,Balakrishnan,பாலகிருஷ்ணன்
+C010_SUS_BALAKRISHNAN_ALIBI,In hospital the night of Annapoorani's fire; partly repaid loan.,தீ விபத்து இரவு மருத்துவமனையில் இருந்தார் (ஆதாரம் உண்டு).
+C010_SUS_BALAKRISHNAN_PERS,"Elderly, ashamed of small personal loan",சிறிய தனிப்பட்ட கடனால் தயங்கும் முதியவர்
+C010_SUS_BALAKRISHNAN_REL,Elderly president,சங்கத் தலைவர்
+C010_SUS_BALAKRISHNAN_ROUT,Block A bench,பிளாக் A
+C010_SUS_CHANDRASEKARAN,Chandrasekaran,சந்திரசேகரன்
+C010_SUS_CHANDRASEKARAN_ALIBI,Blames contractor Raja & insists he never handled the association white van Tuesday morning.,ஒப்பந்த ஊழியர் ராஜா மீது பழி போட்டு செவ்வாய் காலை வேனைத் தொடவே இல்லை என்கிறார்.
+C010_SUS_CHANDRASEKARAN_PERS,"Tireless, warm neighbour calling police over 'safety'",மிகவும் அக்கறை உள்ளவர் போல் நடிக்கும் செயலாளர்
+C010_SUS_CHANDRASEKARAN_REL,Controlled Rs. 42 lakh fund + spare keys; cousin owns Sri Sai,ரூ. 42 லட்ச மோசடி & உதிரிச் சாவிகளைக் கட்டுப்படுத்தியவர்
+C010_SUS_CHANDRASEKARAN_ROUT,Basement generator & office,அசோசியேஷன் அலுவலகம்
+C010_SUS_GIRIJA,Treasurer Girija,பொருளாளர் கிரிஜா
+C010_SUS_GIRIJA_ALIBI,Chandrasekaran filled bills after her signature.,கையெழுத்துக்குப் பின் செயலாளரே பில்களை நிரப்பினார்.
+C010_SUS_GIRIJA_PERS,Overwhelmed volunteer,அவசரத்தில் கையொப்பமிட்ட பொருளாளர்
+C010_SUS_GIRIJA_REL,Signed blank cheques pressured by Secretary,செயலாளர் அழுத்தத்தில் வெற்று காசோலை கையெழுத்திட்டவர்
+C010_SUS_GIRIJA_ROUT,Block B steps,பிளாக் B
+C010_SUS_RAJA,Labourer Raja,தொழிலாளி ராஜா
+C010_SUS_RAJA_ALIBI,At construction site across town all those days (site attendance verified).,மறுபுறம் உள்ள கட்டிடத் தள வருகைப் பதிவில் உள்ளார்.
+C010_SUS_RAJA_PERS,Scared day-wage labourer paid to sign blank bills,வெற்று ரசீதில் கையொப்பமிட்ட கூலித் தொழிலாளி
+C010_SUS_RAJA_REL,Name forged in apartment visitor register,வருகைப் பதிவேட்டில் பெயர் போலியாக எழுதப்பட்டது
+C010_SUS_RAJA_ROUT,Market hardware lane,சந்தை வன்பொருள் கடை
+C010_TITLE,Case 10: Three Deaths in Kannan Nagar,வழக்கு 10: கண்ணன் நகரில் மூன்று மரணங்கள்
+C010_TL_TL_C10_AUDIT,Chandrasekaran siphons Rs. 42 lakh via cousin's fake 'Sri Sai'; audit committee forms.,போலி நிறுவனம் மூலம் ரூ. 42 லட்சம் திருட்டு; தணிக்கைக் குழு அமைப்பு.
+C010_TL_TL_C10_S1,"Signs out Subramaniam's spare key, loosens 4th balcony bolts, forges Raja's register entry.",வாரம் 1: சுப்ரமணியம் பால்கனி போல்ட் கழற்றப்பட்டு ராஜா பெயர் பொய்யாகப் பதியப்பட்டது.
+C010_TL_TL_C10_S2,"Signs out Annapoorani's spare key Friday, tampers kitchen gas fitting before Saturday fire.",வாரம் 2: அன்னபூரணி எரிவாயுக் குழாய் சேதப்படுத்தப்பட்டது.
+C010_TL_TL_C10_S3,"Signs out white van key 5:50 AM, exits gate 6:05 AM, hits Ravi Shankar 6:20 AM.",வாரம் 3: 5:50க்கு வேன் சாவி எடுத்து 6:20க்கு ரவிசங்கர் மீது மோதினார்.
+C010_VICTIM_COD,"Unbolted 4th balcony, tampered kitchen gas fitting, pre-dawn white-van hit","கழற்றப்பட்ட பால்கனி போல்ட்கள், சமையலறை எரிவாயு கசிவு, வெள்ளை வேன் மோதல்"
+C010_VICTIM_NAME,"Subramaniam, Annapoorani & Ravi Shankar","சுப்ரமணியம், அன்னபூரணி & ரவிசங்கர்"
+C010_VICTIM_OCC,Kannan Nagar Audit Committee (3 Members),கண்ணன் நகர் தணிக்கைக் குழு உறுப்பினர்கள்
+C010_VICTIM_REL,Three of the four auditors investigating missing Rs. 42 lakh funds,ரூ. 42 லட்சம் கணக்கைத் தணிக்கை செய்த நால்வரில் மூவர்
+C010_WIT_DR_PRABHA,Dr. Prabha,டாக்டர் பிரபா
+C010_WIT_GARAGE_MECHANIC,Guard & Garage Mechanic,காவலாளி & மெக்கானிக்

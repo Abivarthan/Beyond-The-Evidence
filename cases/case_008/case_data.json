@@ -1,0 +1,435 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_008",
+    "level_number":  8,
+    "title_key":  "C008_TITLE",
+    "difficulty_tier":  2,
+    "category":  "multi_suspect",
+    "initial_description_key":  "C008_INIT_DESC",
+    "crime_location_id":  "hospital",
+    "crime_scene_area":  {
+                             "position":  [
+                                              64,
+                                              0,
+                                              -56
+                                          ]
+                         },
+    "initial_flags":  [
+
+                      ],
+    "post_solve_flag":  "case_008_solved",
+    "hints":  [
+                  "C008_HINT_1",
+                  "C008_HINT_2",
+                  "C008_HINT_3"
+              ],
+    "victim":  {
+                   "id":  "victim_chidambaram",
+                   "name_key":  "C008_VICTIM_NAME",
+                   "age":  55,
+                   "occupation_key":  "C008_VICTIM_OCC",
+                   "last_known_location_id":  "hospital",
+                   "relationships_key":  "C008_VICTIM_REL",
+                   "visible_cause_of_death_key":  "C008_VICTIM_COD",
+                   "estimated_time_of_death":  "03:10 - 03:25 AM"
+               },
+    "complaint":  {
+                      "complainant_npc_id":  "ward_boy_selva",
+                      "complaint_text_key":  "C008_COMPLAINT_TXT",
+                      "arrival_condition":  "case_start",
+                      "dialogue_file":  "dialogue/npc_case_008_ward_boy_selva.json"
+                  },
+    "suspects":  [
+                     {
+                         "id":  "dr_aravind",
+                         "name_key":  "C008_SUS_DR_ARAVIND",
+                         "personality_key":  "C008_SUS_DR_ARAVIND_PERS",
+                         "relationship_key":  "C008_SUS_DR_ARAVIND_REL",
+                         "claimed_alibi_key":  "C008_SUS_DR_ARAVIND_ALIBI",
+                         "routine_key":  "C008_SUS_DR_ARAVIND_ROUT",
+                         "home_location_id":  "hospital",
+                         "location_id":  "LOC_HOSPITAL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                68,
+                                                0,
+                                                -52
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.62,
+                                             0.64,
+                                             0.68
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_008_dr_aravind.json"
+                     },
+                     {
+                         "id":  "thenmozhi",
+                         "name_key":  "C008_SUS_THENMOZHI",
+                         "personality_key":  "C008_SUS_THENMOZHI_PERS",
+                         "relationship_key":  "C008_SUS_THENMOZHI_REL",
+                         "claimed_alibi_key":  "C008_SUS_THENMOZHI_ALIBI",
+                         "routine_key":  "C008_SUS_THENMOZHI_ROUT",
+                         "home_location_id":  "hospital",
+                         "location_id":  "LOC_POLICE_STATION",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -16,
+                                                0,
+                                                -14
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.28,
+                                             0.56,
+                                             0.72
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_008_thenmozhi.json"
+                     },
+                     {
+                         "id":  "balaji",
+                         "name_key":  "C008_SUS_BALAJI",
+                         "personality_key":  "C008_SUS_BALAJI_PERS",
+                         "relationship_key":  "C008_SUS_BALAJI_REL",
+                         "claimed_alibi_key":  "C008_SUS_BALAJI_ALIBI",
+                         "routine_key":  "C008_SUS_BALAJI_ROUT",
+                         "home_location_id":  "hospital",
+                         "location_id":  "LOC_HOSPITAL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                60,
+                                                0,
+                                                -58
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.74,
+                                             0.56,
+                                             0.34
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_008_balaji.json"
+                     },
+                     {
+                         "id":  "dr_shanthi",
+                         "name_key":  "C008_SUS_DR_SHANTHI",
+                         "personality_key":  "C008_SUS_DR_SHANTHI_PERS",
+                         "relationship_key":  "C008_SUS_DR_SHANTHI_REL",
+                         "claimed_alibi_key":  "C008_SUS_DR_SHANTHI_ALIBI",
+                         "routine_key":  "C008_SUS_DR_SHANTHI_ROUT",
+                         "home_location_id":  "hospital",
+                         "location_id":  "LOC_HOSPITAL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                66,
+                                                0,
+                                                -62
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.34,
+                                             0.68,
+                                             0.68
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_008_dr_shanthi.json"
+                     }
+                 ],
+    "witnesses":  [
+                      {
+                          "id":  "ward_boy_selva",
+                          "name_key":  "C008_WIT_WARD_BOY_SELVA",
+                          "role_key":  "C008_ROLE_WARD_BOY_SELVA",
+                          "location_id":  "LOC_HOSPITAL",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 58,
+                                                 0,
+                                                 -54
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.52,
+                                              0.72,
+                                              0.42
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_008_ward_boy_selva.json"
+                      }
+                  ],
+    "other_npcs":  [
+
+                   ],
+    "evidence":  [
+                     {
+                         "id":  "c801",
+                         "name_key":  "C008_C801_NAME",
+                         "description_key":  "C008_C801_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "hospital",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "thenmozhi",
+                                                 "dr_aravind"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c8_shove"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "found_c801",
+                         "world_position":  [
+                                                64,
+                                                0.35,
+                                                -56
+                                            ]
+                     },
+                     {
+                         "id":  "c802",
+                         "name_key":  "C008_C802_NAME",
+                         "description_key":  "C008_C802_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "hospital",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "thenmozhi",
+                                                 "dr_aravind"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c8_icu"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  ""
+                     },
+                     {
+                         "id":  "c803",
+                         "name_key":  "C008_C803_NAME",
+                         "description_key":  "C008_C803_DESC",
+                         "type":  "digital",
+                         "discovery_location_id":  "hospital",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "dr_aravind"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c8_shove"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                66,
+                                                0.4,
+                                                -55
+                                            ]
+                     },
+                     {
+                         "id":  "c804",
+                         "name_key":  "C008_C804_NAME",
+                         "description_key":  "C008_C804_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "hospital",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "dr_aravind"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c8_shove"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  ""
+                     },
+                     {
+                         "id":  "c805",
+                         "name_key":  "C008_C805_NAME",
+                         "description_key":  "C008_C805_DESC",
+                         "type":  "digital",
+                         "discovery_location_id":  "hospital",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "dr_aravind"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c8_edit"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                62.5,
+                                                0.4,
+                                                -54
+                                            ]
+                     }
+                 ],
+    "cctv_cameras":  [
+                         {
+                             "id":  "cam_hosp_icu_stairs",
+                             "name_key":  "C008_CAM_CAM_HOSP_ICU_STAIRS_NAME",
+                             "location_id":  "hospital",
+                             "owner_npc_id":  "ward_boy_selva",
+                             "time_range":  "01:50 - 04:00",
+                             "observation_key":  "C008_CAM_CAM_HOSP_ICU_STAIRS_OBS",
+                             "summary_key":  "C008_CAM_CAM_HOSP_ICU_STAIRS_OBS",
+                             "note_key":  "C008_CAM_CAM_HOSP_ICU_STAIRS_OBS",
+                             "quality":  "useful",
+                             "unlock_flag":  "",
+                             "entries":  [
+                                             {
+                                                 "id":  "h1",
+                                                 "time":  "02:00-03:00",
+                                                 "still_icon_type":  "person",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C008_CAM_CAM_HOSP_ICU_STAIRS_H1_OBS",
+                                                 "bookmark_clue_id":  "c802"
+                                             },
+                                             {
+                                                 "id":  "h2",
+                                                 "time":  "03:26",
+                                                 "still_icon_type":  "person",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C008_CAM_CAM_HOSP_ICU_STAIRS_H2_OBS",
+                                                 "bookmark_clue_id":  "c804"
+                                             }
+                                         ]
+                         }
+                     ],
+    "motives":  [
+                    {
+                        "id":  "motive_medical_record_coverup",
+                        "suspect_id":  "dr_aravind",
+                        "label_key":  "C008_MOT_MOTIVE_MEDICAL_RECORD_COVERUP"
+                    },
+                    {
+                        "id":  "motive_harassment_confession",
+                        "suspect_id":  "thenmozhi",
+                        "label_key":  "C008_MOT_MOTIVE_HARASSMENT_CONFESSION"
+                    },
+                    {
+                        "id":  "motive_expired_meds",
+                        "suspect_id":  "balaji",
+                        "label_key":  "C008_MOT_MOTIVE_EXPIRED_MEDS"
+                    }
+                ],
+    "accusation_methods":  [
+                               {
+                                   "id":  "method_roof_shove",
+                                   "label_key":  "C008_MET_METHOD_ROOF_SHOVE"
+                               },
+                               {
+                                   "id":  "method_back_east_push",
+                                   "label_key":  "C008_MET_METHOD_BACK_EAST_PUSH"
+                               },
+                               {
+                                   "id":  "method_sedative_overdose",
+                                   "label_key":  "C008_MET_METHOD_SEDATIVE_OVERDOSE"
+                               }
+                           ],
+    "timeline":  [
+                     {
+                         "id":  "tl_c8_edit",
+                         "time":  "01:55",
+                         "description_key":  "C008_TL_TL_C8_EDIT",
+                         "actor_id":  "dr_aravind",
+                         "supporting_evidence":  [
+                                                     "c805"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c8_icu",
+                         "time":  "03:05",
+                         "description_key":  "C008_TL_TL_C8_ICU",
+                         "actor_id":  "victim_chidambaram",
+                         "supporting_evidence":  [
+                                                     "c802"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c8_shove",
+                         "time":  "03:12",
+                         "description_key":  "C008_TL_TL_C8_SHOVE",
+                         "actor_id":  "dr_aravind",
+                         "supporting_evidence":  [
+                                                     "c801",
+                                                     "c803",
+                                                     "c804"
+                                                 ]
+                     }
+                 ],
+    "contradictions":  [
+                           {
+                               "id":  "con_thenmozhi_4x",
+                               "title_key":  "C008_CON_CON_THENMOZHI_4X_T",
+                               "description_key":  "C008_CON_CON_THENMOZHI_4X_D",
+                               "claim_a_key":  "C008_CON_CON_THENMOZHI_4X_A",
+                               "evidence_b_key":  "C008_CON_CON_THENMOZHI_4X_B",
+                               "required_clues":  [
+                                                      "c801",
+                                                      "c802"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_thenmozhi_confession"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           },
+                           {
+                               "id":  "con_aravind_roof",
+                               "title_key":  "C008_CON_CON_ARAVIND_ROOF_T",
+                               "description_key":  "C008_CON_CON_ARAVIND_ROOF_D",
+                               "claim_a_key":  "C008_CON_CON_ARAVIND_ROOF_A",
+                               "evidence_b_key":  "C008_CON_CON_ARAVIND_ROOF_B",
+                               "required_clues":  [
+                                                      "c803",
+                                                      "c804"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_aravind_casualty"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           }
+                       ],
+    "evidence_connections":  [
+                                 {
+                                     "id":  "cn_disprove_conf",
+                                     "clue_ids":  [
+                                                      "c801",
+                                                      "c802"
+                                                  ],
+                                     "note_key":  "C008_CONN_CN_DISPROVE_CONF"
+                                 },
+                                 {
+                                     "id":  "cn_aravind_guilt",
+                                     "clue_ids":  [
+                                                      "c803",
+                                                      "c804",
+                                                      "c805"
+                                                  ],
+                                     "note_key":  "C008_CONN_CN_ARAVIND_GUILT"
+                                 }
+                             ],
+    "location_unlocks":  [
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "hospital",
+                                 "initial_unlocked":  true
+                             }
+                         ],
+    "accusation_requirements":  {
+                                    "required_fields":  [
+                                                            "suspect",
+                                                            "motive",
+                                                            "evidence",
+                                                            "method"
+                                                        ],
+                                    "minimum_evidence_count":  3
+                                },
+    "ending":  {
+                   "news_report_key":  "C008_NEWS_BODY",
+                   "ending_text_key":  "C008_ENDING_TXT",
+                   "news_headline_key":  "C008_NEWS_HEAD",
+                   "arrest_sequence_id":  "case_008_arrest"
+               }
+}

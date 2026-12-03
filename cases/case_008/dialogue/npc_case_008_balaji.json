@@ -1,0 +1,28 @@
+{
+    "npc_id":  "balaji",
+    "name_key":  "C008_SUS_BALAJI",
+    "role_key":  "C008_ROLE_BALAJI",
+    "greeting_key":  "C008_DLG_BALAJI_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_bl",
+                          "category":  "whereabouts",
+                          "question_key":  "C008_Q_BALAJI_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C008_A_BALAJI_1_1",
+                                                "answer_type":  "truthful"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

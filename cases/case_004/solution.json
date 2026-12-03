@@ -1,0 +1,32 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_004",
+    "killer_id":  "kamala_devi",
+    "true_motive_id":  "motive_exam_paper_leak",
+    "true_method_id":  "method_brass_bell_push",
+    "proof_evidence_ids":  [
+                               "c404",
+                               "c403",
+                               "c405",
+                               "c402",
+                               "c401"
+                           ],
+    "required_proof_groups":  [
+                                  [
+                                      "c404",
+                                      "c403"
+                                  ],
+                                  [
+                                      "c405",
+                                      "c402"
+                                  ]
+                              ],
+    "minimum_evidence_count":  3,
+    "true_timeline":  [
+                          "19:52 - Kamala slipped out of PTA.",
+                          "20:08 - Suresh left.",
+                          "20:15 - Vignesh fed living Bala Sir.",
+                          "20:18-20:34 - Pale-blue saree woman attacked Bala with brass bell.",
+                          "20:48 - Returned for 9:00 vote of thanks."
+                      ]
+}

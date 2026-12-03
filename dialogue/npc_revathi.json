@@ -1,0 +1,56 @@
+{
+  "npc_id": "revathi",
+  "name_key": "NPC_REVATHI_NAME",
+  "role_key": "ROLE_RESIDENT",
+  "greeting_key": "DLG_REVATHI_GREET",
+  "questions": [
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_REVATHI_WHERE",
+          "answer_type": "evasive"
+        }
+      ]
+    },
+    {
+      "id": "q_disputes",
+      "category": "disputes",
+      "question_key": "Q_DISPUTES",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_REVATHI_DISPUTES",
+          "answer_type": "lying"
+        }
+      ]
+    },
+    {
+      "id": "q_finances",
+      "category": "finances",
+      "question_key": "Q_FINANCES",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_REVATHI_FINANCES",
+          "answer_type": "reveals_more_later"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "evasive"
+    }
+  }
+}

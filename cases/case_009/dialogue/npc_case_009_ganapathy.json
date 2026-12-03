@@ -1,0 +1,37 @@
+{
+    "npc_id":  "ganapathy",
+    "name_key":  "C009_SUS_GANAPATHY",
+    "role_key":  "C009_ROLE_GANAPATHY",
+    "greeting_key":  "C009_DLG_GANAPATHY_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_bus",
+                          "category":  "whereabouts",
+                          "question_key":  "C009_Q_GANAPATHY_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C009_A_GANAPATHY_1_1",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_gana_bus_duty"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c905":  {
+                                            "answer_key":  "C009_EVR_GANAPATHY_C905",
+                                            "answer_type":  "evasive"
+                                        },
+                               "c902":  {
+                                            "answer_key":  "C009_EVR_GANAPATHY_C902",
+                                            "answer_type":  "evasive"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

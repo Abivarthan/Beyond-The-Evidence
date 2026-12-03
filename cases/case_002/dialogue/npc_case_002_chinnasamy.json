@@ -1,0 +1,28 @@
+{
+    "npc_id":  "chinnasamy",
+    "name_key":  "C002_WIT_CHINNASAMY",
+    "role_key":  "C002_ROLE_CHINNASAMY",
+    "greeting_key":  "C002_DLG_CHINNASAMY_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_comp",
+                          "category":  "general",
+                          "question_key":  "C002_Q_CHINNASAMY_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C002_A_CHINNASAMY_1_1",
+                                                "answer_type":  "truthful"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

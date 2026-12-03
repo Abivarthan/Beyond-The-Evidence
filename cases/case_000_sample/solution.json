@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "case_id": "case_000_sample",
+  "killer_id": "raghavan",
+  "true_motive_id": "motive_debt_silence",
+  "true_method_id": "method_blunt_weight",
+  "proof_evidence_ids": [
+    "clue_weight",
+    "clue_ledger",
+    "clue_spectacles",
+    "clue_cctv_bus"
+  ],
+  "minimum_evidence_count": 3,
+  "true_timeline": [
+    "19:00 - Raghavan argued with Sundaram over the Rs. 80,000 spice debt.",
+    "22:15 - Raghavan confronted Sundaram behind Stall 3, dropped his spectacles, and struck him with the iron scale weight.",
+    "22:20 - Anbu witnessed the suspect running toward the Bus Stand.",
+    "22:28 - Bus Stand CCTV captured Raghavan boarding the 10:30 PM bus, disproving his 9:45 PM alibi."
+  ]
+}

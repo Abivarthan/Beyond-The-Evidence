@@ -1,0 +1,523 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_004",
+    "level_number":  4,
+    "title_key":  "C004_TITLE",
+    "difficulty_tier":  1,
+    "category":  "individual_murder",
+    "initial_description_key":  "C004_INIT_DESC",
+    "crime_location_id":  "tuition_centre",
+    "crime_scene_area":  {
+                             "position":  [
+                                              18,
+                                              0,
+                                              14
+                                          ]
+                         },
+    "initial_flags":  [
+
+                      ],
+    "post_solve_flag":  "case_004_solved",
+    "hints":  [
+                  "C004_HINT_1",
+                  "C004_HINT_2",
+                  "C004_HINT_3"
+              ],
+    "victim":  {
+                   "id":  "victim_bala",
+                   "name_key":  "C004_VICTIM_NAME",
+                   "age":  44,
+                   "occupation_key":  "C004_VICTIM_OCC",
+                   "last_known_location_id":  "tuition_centre",
+                   "relationships_key":  "C004_VICTIM_REL",
+                   "visible_cause_of_death_key":  "C004_VICTIM_COD",
+                   "estimated_time_of_death":  "20:15 - 20:35"
+               },
+    "complaint":  {
+                      "complainant_npc_id":  "saraswathi",
+                      "complaint_text_key":  "C004_COMPLAINT_TXT",
+                      "arrival_condition":  "case_start",
+                      "dialogue_file":  "dialogue/npc_case_004_saraswathi.json"
+                  },
+    "suspects":  [
+                     {
+                         "id":  "kamala_devi",
+                         "name_key":  "C004_SUS_KAMALA_DEVI",
+                         "personality_key":  "C004_SUS_KAMALA_DEVI_PERS",
+                         "relationship_key":  "C004_SUS_KAMALA_DEVI_REL",
+                         "claimed_alibi_key":  "C004_SUS_KAMALA_DEVI_ALIBI",
+                         "routine_key":  "C004_SUS_KAMALA_DEVI_ROUT",
+                         "home_location_id":  "tuition_centre",
+                         "location_id":  "LOC_SCHOOL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                46,
+                                                0,
+                                                -78
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.42,
+                                             0.68,
+                                             0.88
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_004_kamala_devi.json"
+                     },
+                     {
+                         "id":  "suresh_kumar",
+                         "name_key":  "C004_SUS_SURESH_KUMAR",
+                         "personality_key":  "C004_SUS_SURESH_KUMAR_PERS",
+                         "relationship_key":  "C004_SUS_SURESH_KUMAR_REL",
+                         "claimed_alibi_key":  "C004_SUS_SURESH_KUMAR_ALIBI",
+                         "routine_key":  "C004_SUS_SURESH_KUMAR_ROUT",
+                         "home_location_id":  "tuition_centre",
+                         "location_id":  "LOC_MARKET",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                14,
+                                                0,
+                                                22
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.72,
+                                             0.38,
+                                             0.34
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_004_suresh_kumar.json"
+                     },
+                     {
+                         "id":  "lakshmanan",
+                         "name_key":  "C004_SUS_LAKSHMANAN",
+                         "personality_key":  "C004_SUS_LAKSHMANAN_PERS",
+                         "relationship_key":  "C004_SUS_LAKSHMANAN_REL",
+                         "claimed_alibi_key":  "C004_SUS_LAKSHMANAN_ALIBI",
+                         "routine_key":  "C004_SUS_LAKSHMANAN_ROUT",
+                         "home_location_id":  "tuition_centre",
+                         "location_id":  "LOC_BAKERY",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -24,
+                                                0,
+                                                12
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.56,
+                                             0.56,
+                                             0.42
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_004_lakshmanan.json"
+                     },
+                     {
+                         "id":  "vignesh",
+                         "name_key":  "C004_SUS_VIGNESH",
+                         "personality_key":  "C004_SUS_VIGNESH_PERS",
+                         "relationship_key":  "C004_SUS_VIGNESH_REL",
+                         "claimed_alibi_key":  "C004_SUS_VIGNESH_ALIBI",
+                         "routine_key":  "C004_SUS_VIGNESH_ROUT",
+                         "home_location_id":  "tuition_centre",
+                         "location_id":  "LOC_BUS_STAND",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -60,
+                                                0,
+                                                14
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.22,
+                                             0.24,
+                                             0.28
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_004_vignesh.json"
+                     }
+                 ],
+    "witnesses":  [
+                      {
+                          "id":  "saraswathi",
+                          "name_key":  "C004_WIT_SARASWATHI",
+                          "role_key":  "C004_ROLE_SARASWATHI",
+                          "location_id":  "LOC_POLICE_STATION",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -18.5,
+                                                 0,
+                                                 -14.5
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.62,
+                                              0.42,
+                                              0.56
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_004_saraswathi.json"
+                      },
+                      {
+                          "id":  "student_kavin",
+                          "name_key":  "C004_WIT_STUDENT_KAVIN",
+                          "role_key":  "C004_ROLE_STUDENT_KAVIN",
+                          "location_id":  "LOC_MARKET",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 22,
+                                                 0,
+                                                 12
+                                             ],
+                          "spawn_yaw_deg":  180,
+                          "shirt_color":  [
+                                              0.48,
+                                              0.72,
+                                              0.88
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_004_student_kavin.json"
+                      },
+                      {
+                          "id":  "manickam",
+                          "name_key":  "C004_WIT_MANICKAM",
+                          "role_key":  "C004_ROLE_MANICKAM",
+                          "location_id":  "LOC_SCHOOL",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 40,
+                                                 0,
+                                                 -76
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.42,
+                                              0.48,
+                                              0.56
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_004_manickam.json"
+                      }
+                  ],
+    "other_npcs":  [
+
+                   ],
+    "evidence":  [
+                     {
+                         "id":  "c401",
+                         "name_key":  "C004_C401_NAME",
+                         "description_key":  "C004_C401_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "tuition_centre",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "kamala_devi"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c4_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                18,
+                                                0.35,
+                                                14
+                                            ]
+                     },
+                     {
+                         "id":  "c402",
+                         "name_key":  "C004_C402_NAME",
+                         "description_key":  "C004_C402_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "tuition_centre",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "kamala_devi",
+                                                 "suresh_kumar",
+                                                 "vignesh"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c4_kd_arrive"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  ""
+                     },
+                     {
+                         "id":  "c403",
+                         "name_key":  "C004_C403_NAME",
+                         "description_key":  "C004_C403_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "tuition_centre",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "kamala_devi"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c4_notebook"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "found_kd_notebook",
+                         "world_position":  [
+                                                19.5,
+                                                0.4,
+                                                15.2
+                                            ]
+                     },
+                     {
+                         "id":  "c404",
+                         "name_key":  "C004_C404_NAME",
+                         "description_key":  "C004_C404_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "school",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "kamala_devi"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c4_notebook"
+                                                    ],
+                         "required_flag":  "found_kd_notebook",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                45,
+                                                0.4,
+                                                -77.5
+                                            ],
+                         "hidden_until_flag":  true
+                     },
+                     {
+                         "id":  "c405",
+                         "name_key":  "C004_C405_NAME",
+                         "description_key":  "C004_C405_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "school",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "kamala_devi"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c4_kd_out"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "learned_school_gate"
+                     },
+                     {
+                         "id":  "c406",
+                         "name_key":  "C004_C406_NAME",
+                         "description_key":  "C004_C406_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "tuition_centre",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "optional",
+                         "linked_suspects":  [
+                                                 "kamala_devi"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c4_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                17.2,
+                                                0.35,
+                                                14.8
+                                            ]
+                     }
+                 ],
+    "cctv_cameras":  [
+                         {
+                             "id":  "cam_stationery",
+                             "name_key":  "C004_CAM_CAM_STATIONERY_NAME",
+                             "location_id":  "tuition_centre",
+                             "owner_npc_id":  "student_kavin",
+                             "time_range":  "19:45 - 21:00",
+                             "observation_key":  "C004_CAM_CAM_STATIONERY_OBS",
+                             "summary_key":  "C004_CAM_CAM_STATIONERY_OBS",
+                             "note_key":  "C004_CAM_CAM_STATIONERY_OBS",
+                             "quality":  "useful",
+                             "unlock_flag":  "",
+                             "entries":  [
+                                             {
+                                                 "id":  "sc1",
+                                                 "time":  "19:55-20:08",
+                                                 "still_icon_type":  "person",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C004_CAM_CAM_STATIONERY_SC1_OBS"
+                                             },
+                                             {
+                                                 "id":  "sc2",
+                                                 "time":  "20:12-20:15",
+                                                 "still_icon_type":  "bike",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C004_CAM_CAM_STATIONERY_SC2_OBS"
+                                             },
+                                             {
+                                                 "id":  "sc3",
+                                                 "time":  "20:18-20:34",
+                                                 "still_icon_type":  "person",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C004_CAM_CAM_STATIONERY_SC3_OBS",
+                                                 "bookmark_clue_id":  "c402"
+                                             }
+                                         ]
+                         }
+                     ],
+    "motives":  [
+                    {
+                        "id":  "motive_exam_paper_leak",
+                        "suspect_id":  "kamala_devi",
+                        "label_key":  "C004_MOT_MOTIVE_EXAM_PAPER_LEAK"
+                    },
+                    {
+                        "id":  "motive_daughter_fail",
+                        "suspect_id":  "suresh_kumar",
+                        "label_key":  "C004_MOT_MOTIVE_DAUGHTER_FAIL"
+                    },
+                    {
+                        "id":  "motive_tuition_rivalry",
+                        "suspect_id":  "lakshmanan",
+                        "label_key":  "C004_MOT_MOTIVE_TUITION_RIVALRY"
+                    }
+                ],
+    "accusation_methods":  [
+                               {
+                                   "id":  "method_brass_bell_push",
+                                   "label_key":  "C004_MET_METHOD_BRASS_BELL_PUSH"
+                               },
+                               {
+                                   "id":  "method_accidental_slip",
+                                   "label_key":  "C004_MET_METHOD_ACCIDENTAL_SLIP"
+                               },
+                               {
+                                   "id":  "method_poison_tiffin",
+                                   "label_key":  "C004_MET_METHOD_POISON_TIFFIN"
+                               }
+                           ],
+    "timeline":  [
+                     {
+                         "id":  "tl_c4_kd_out",
+                         "time":  "19:52",
+                         "description_key":  "C004_TL_TL_C4_KD_OUT",
+                         "actor_id":  "kamala_devi",
+                         "supporting_evidence":  [
+                                                     "c405"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c4_vignesh",
+                         "time":  "20:15",
+                         "description_key":  "C004_TL_TL_C4_VIGNESH",
+                         "actor_id":  "vignesh",
+                         "supporting_evidence":  [
+                                                     "c402"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c4_kd_arrive",
+                         "time":  "20:18",
+                         "description_key":  "C004_TL_TL_C4_KD_ARRIVE",
+                         "actor_id":  "kamala_devi",
+                         "supporting_evidence":  [
+                                                     "c402"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c4_murder",
+                         "time":  "20:28",
+                         "description_key":  "C004_TL_TL_C4_MURDER",
+                         "actor_id":  "kamala_devi",
+                         "supporting_evidence":  [
+                                                     "c401"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c4_notebook",
+                         "time":  "20:48",
+                         "description_key":  "C004_TL_TL_C4_NOTEBOOK",
+                         "actor_id":  "kamala_devi",
+                         "supporting_evidence":  [
+                                                     "c403",
+                                                     "c404"
+                                                 ]
+                     }
+                 ],
+    "contradictions":  [
+                           {
+                               "id":  "con_kd_office",
+                               "title_key":  "C004_CON_CON_KD_OFFICE_T",
+                               "description_key":  "C004_CON_CON_KD_OFFICE_D",
+                               "claim_a_key":  "C004_CON_CON_KD_OFFICE_A",
+                               "evidence_b_key":  "C004_CON_CON_KD_OFFICE_B",
+                               "required_clues":  [
+                                                      "c405",
+                                                      "c402"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_kd_office_all_evening"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           },
+                           {
+                               "id":  "con_green_blue",
+                               "title_key":  "C004_CON_CON_GREEN_BLUE_T",
+                               "description_key":  "C004_CON_CON_GREEN_BLUE_D",
+                               "claim_a_key":  "C004_CON_CON_GREEN_BLUE_A",
+                               "evidence_b_key":  "C004_CON_CON_GREEN_BLUE_B",
+                               "required_clues":  [
+                                                      "c401",
+                                                      "c402"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_kavin_green_light"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           }
+                       ],
+    "evidence_connections":  [
+                                 {
+                                     "id":  "cn_three_visitors",
+                                     "clue_ids":  [
+                                                      "c402",
+                                                      "c401"
+                                                  ],
+                                     "note_key":  "C004_CONN_CN_THREE_VISITORS"
+                                 },
+                                 {
+                                     "id":  "cn_handwriting",
+                                     "clue_ids":  [
+                                                      "c403",
+                                                      "c404"
+                                                  ],
+                                     "note_key":  "C004_CONN_CN_HANDWRITING"
+                                 }
+                             ],
+    "location_unlocks":  [
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "tuition_centre",
+                                 "initial_unlocked":  true
+                             },
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "school",
+                                 "initial_unlocked":  true
+                             }
+                         ],
+    "accusation_requirements":  {
+                                    "required_fields":  [
+                                                            "suspect",
+                                                            "motive",
+                                                            "evidence",
+                                                            "method"
+                                                        ],
+                                    "minimum_evidence_count":  3
+                                },
+    "ending":  {
+                   "news_report_key":  "C004_NEWS_BODY",
+                   "ending_text_key":  "C004_ENDING_TXT",
+                   "news_headline_key":  "C004_NEWS_HEAD",
+                   "arrest_sequence_id":  "case_004_arrest"
+               }
+}

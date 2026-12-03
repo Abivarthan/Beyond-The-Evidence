@@ -1,0 +1,29 @@
+{
+    "npc_id":  "mani",
+    "name_key":  "C003_SUS_MANI",
+    "role_key":  "C003_ROLE_MANI",
+    "greeting_key":  "C003_DLG_MANI_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_debt",
+                          "category":  "finances",
+                          "question_key":  "C003_Q_MANI_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C003_A_MANI_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_mani_parcel"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

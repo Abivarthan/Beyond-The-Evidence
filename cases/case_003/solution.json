@@ -1,0 +1,34 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_003",
+    "killer_id":  "venkatesan",
+    "true_motive_id":  "motive_temple_jewellery_swap",
+    "true_method_id":  "method_wheel_spanner",
+    "proof_evidence_ids":  [
+                               "c306",
+                               "c305",
+                               "c303",
+                               "c304",
+                               "c308",
+                               "c301"
+                           ],
+    "required_proof_groups":  [
+                                  [
+                                      "c306",
+                                      "c305"
+                                  ],
+                                  [
+                                      "c303",
+                                      "c304",
+                                      "c308",
+                                      "c301"
+                                  ]
+                              ],
+    "minimum_evidence_count":  3,
+    "true_timeline":  [
+                          "22:00 - Venkatesan rode Anbu\u0027s auto (UPI 10:03).",
+                          "22:10 - Kuppusamy yelled and left before Divya rode at 10:14.",
+                          "22:15 - Anbu called Ramalingam about the gold vel stud.",
+                          "22:18-22:32 - Venkatesan left bench and killed Anbu."
+                      ]
+}

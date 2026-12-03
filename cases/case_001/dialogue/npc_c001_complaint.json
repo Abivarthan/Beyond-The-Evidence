@@ -1,0 +1,24 @@
+{
+  "npc_id": "muthu_complaint",
+  "name_key": "C001_WIT_MUTHU",
+  "role_key": "C001_ROLE_MUTHU",
+  "greeting_key": "C001_COMPLAINT_TEXT",
+  "questions": [
+    {
+      "id": "q_complaint_details",
+      "category": "last_seen",
+      "question_key": "C001_Q_COMP_WHAT",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_COMP_DETAILS",
+          "answer_type": "truthful",
+          "set_flag": "c001_complaint_heard"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {}
+}

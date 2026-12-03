@@ -1,0 +1,74 @@
+{
+  "npc_id": "meena",
+  "name_key": "NPC_MEENA_NAME",
+  "role_key": "ROLE_MEDICAL",
+  "greeting_key": "DLG_MEENA_GREET",
+  "questions": [
+    {
+      "id": "q_last_seen",
+      "category": "last_seen",
+      "question_key": "Q_LAST_SEEN",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_MEENA_LAST_SEEN",
+          "answer_type": "truthful"
+        }
+      ]
+    },
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_MEENA_WHERE",
+          "answer_type": "truthful"
+        }
+      ]
+    },
+    {
+      "id": "q_relationships",
+      "category": "relationships",
+      "question_key": "Q_RELATIONSHIPS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_MEENA_RELATIONS",
+          "answer_type": "truthful"
+        }
+      ]
+    },
+    {
+      "id": "q_suspicious",
+      "category": "suspicious",
+      "question_key": "Q_SUSPICIOUS",
+      "required_flag": "",
+      "repeatable": false,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_MEENA_SUSPICIOUS",
+          "answer_type": "reveals_more_later"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "ev_muddy_boot": {
+      "answer_key": "DLG_MEENA_EV_BOOT",
+      "answer_type": "truthful"
+    },
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

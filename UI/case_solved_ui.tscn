@@ -1,0 +1,126 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://UI/case_solved_ui.gd" id="1_solved_script"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dim"]
+bg_color = Color(0.02, 0.05, 0.04, 0.82)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.08, 0.14, 0.14, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.42, 0.88, 0.62, 0.95)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_body"]
+bg_color = Color(0.11, 0.18, 0.18, 0.95)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="CaseSolvedUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_solved_script")
+
+[node name="DimBackground" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dim")
+
+[node name="SafeMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 16.0
+offset_right = -24.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="SafeMargin"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="InnerMargin" type="MarginContainer" parent="SafeMargin/Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 16
+
+[node name="RootVBox" type="VBoxContainer" parent="SafeMargin/Panel/InnerMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderRow" type="HBoxContainer" parent="SafeMargin/Panel/InnerMargin/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="SafeMargin/Panel/InnerMargin/RootVBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.58, 0.98, 0.72, 1)
+theme_override_font_sizes/font_size = 22
+text = "Case Solved!"
+autowrap_mode = 3
+
+[node name="StarsLabel" type="Label" parent="SafeMargin/Panel/InnerMargin/RootVBox/HeaderRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.88, 0.4, 1)
+theme_override_font_sizes/font_size = 18
+text = "Rating: 3/3"
+
+[node name="CloseButton" type="Button" parent="SafeMargin/Panel/InnerMargin/RootVBox/HeaderRow"]
+custom_minimum_size = Vector2(110, 44)
+layout_mode = 2
+text = "Close"
+
+[node name="BodyScroll" type="PanelContainer" parent="SafeMargin/Panel/InnerMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_body")
+
+[node name="SummaryText" type="RichTextLabel" parent="SafeMargin/Panel/InnerMargin/RootVBox/BodyScroll"]
+layout_mode = 2
+bbcode_enabled = true
+text = "Summary..."
+
+[node name="Phase8HookSlot" type="Label" parent="SafeMargin/Panel/InnerMargin/RootVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.66, 0.76, 0.84, 1)
+theme_override_font_sizes/font_size = 13
+text = "[Phase 8 Hook]"
+autowrap_mode = 3
+
+[node name="ActionRow" type="HBoxContainer" parent="SafeMargin/Panel/InnerMargin/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+
+[node name="ReplayButton" type="Button" parent="SafeMargin/Panel/InnerMargin/RootVBox/ActionRow"]
+custom_minimum_size = Vector2(170, 48)
+layout_mode = 2
+text = "Replay Case"
+
+[node name="NextCaseButton" type="Button" parent="SafeMargin/Panel/InnerMargin/RootVBox/ActionRow"]
+custom_minimum_size = Vector2(200, 48)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.58, 0.98, 0.72, 1)
+text = "Next Case"

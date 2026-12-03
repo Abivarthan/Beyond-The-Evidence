@@ -1,0 +1,37 @@
+{
+    "npc_id":  "ravichandran",
+    "name_key":  "C006_SUS_RAVICHANDRAN",
+    "role_key":  "C006_ROLE_RAVICHANDRAN",
+    "greeting_key":  "C006_DLG_RAVICHANDRAN_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_alibi",
+                          "category":  "whereabouts",
+                          "question_key":  "C006_Q_RAVICHANDRAN_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C006_A_RAVICHANDRAN_1_1",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_ravi_cash_1030"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c602":  {
+                                            "answer_key":  "C006_EVR_RAVICHANDRAN_C602",
+                                            "answer_type":  "evasive"
+                                        },
+                               "c603":  {
+                                            "answer_key":  "C006_EVR_RAVICHANDRAN_C603",
+                                            "answer_type":  "evasive"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

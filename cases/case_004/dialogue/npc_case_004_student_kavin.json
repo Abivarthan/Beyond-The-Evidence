@@ -1,0 +1,30 @@
+{
+    "npc_id":  "student_kavin",
+    "name_key":  "C004_WIT_STUDENT_KAVIN",
+    "role_key":  "C004_ROLE_STUDENT_KAVIN",
+    "greeting_key":  "C004_DLG_STUDENT_KAVIN_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_sr",
+                          "category":  "last_seen",
+                          "question_key":  "C004_Q_STUDENT_KAVIN_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C004_A_STUDENT_KAVIN_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_kavin_green_light",
+                                                "set_flag":  "unlocked_stat_cam"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

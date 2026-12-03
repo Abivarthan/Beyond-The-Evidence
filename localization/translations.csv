@@ -1,0 +1,513 @@
+keys,en,ta
+UI_CAM,CAM,கேமரா
+UI_RUN,RUN,ஓடு
+UI_INSPECT,USE / ENTER,பயன்படுத்து
+UI_EXIT,EXIT,வெளியேறு
+UI_RESET,RESET,மீட்டமை
+UI_BRAKE,BRAKE / REV,பிரேக்
+UI_GAS,GAS,வேகம்
+UI_LEFT,< LEFT,< இடது
+UI_RIGHT,RIGHT >,வலது >
+UI_LOCK_BTN,LOCK (L),பூட்டு (L)
+UI_CAR_BTN,CAR (U),கார் (U)
+UI_FLAG_BTN,FLAG (F),தடயம் (F)
+UI_LANG_BTN,LANG,தமிழ்/EN
+UI_SENS_FMT,Sens: %.1fx,வேகம்: %.1fx
+UI_FPS_FMT,FPS: %d,FPS: %d
+UI_SPEED_FMT,Speed: %d km/h,வேகம்: %d கி.மீ/ம
+UI_CAMERA_FMT,Camera: %s,கேமரா: %s
+CAM_THIRD_PERSON,Third-Person,மூன்றாம் நபர்
+CAM_FIRST_PERSON,First-Person,முதல் நபர்
+CAM_FIRST_PERSON_LOCKED,First-Person (Crime Scene - Locked),முதல் நபர் (குற்ற இடம் - பூட்டு)
+CAM_DRIVING_FMT,Driving (%s),வாகனம் (%s)
+UI_SETTINGS,Settings,அமைப்புகள்
+UI_LANGUAGE,Language,மொழி
+UI_LANG_EN,English,English (ஆங்கிலம்)
+UI_LANG_TA,Tamil (தமிழ்),தமிழ் (Tamil)
+UI_CLOSE,Close,மூடு
+UI_END_CONV,End Conversation,உரையாடலை முடி
+UI_PRESENT_EVIDENCE,Present Evidence,ஆதாரத்தைக் காட்டு
+UI_BACK_QUESTIONS,Back to Questions,கேள்விகளுக்குத் திரும்பு
+UI_CHOOSE_QUESTION,Choose a question to ask:,கேட்க ஒரு கேள்வியைத் தேர்ந்தெடுக்கவும்:
+UI_CHOOSE_EVIDENCE,Select an item to show (Placeholder):,காட்ட ஒரு பொருளைத் தேர்ந்தெடுக்கவும் (மாதிரி):
+UI_NO_QUESTIONS,No more questions right now.,தற்போது வேறு கேள்விகள் இல்லை.
+UI_RING_BELL,Ring Doorbell,அழைப்பு மணியை அழுத்து
+UI_PROMPT_BELL,Press E / Tap to ring doorbell,மணியை அழுத்த E / தட்டவும்
+UI_PROMPT_INSPECT,Press E / Tap to inspect,ஆய்வு செய்ய E / தட்டவும்
+UI_PROMPT_CLUE_FMT,Press E / Tap to examine: %s,ஆராய E / தட்டவும்: %s
+UI_CLUE_FOUND_FMT,Clue noted: %s,தடயம் குறிக்கப்பட்டது: %s
+UI_DEV_BTN,DEV (F9),சோதனை (F9)
+LOGIC_LINK_NEED_TWO,Select at least two clues to check a link.,இணைப்பைச் சரிபார்க்க குறைந்தது இரண்டு தடயங்களைத் தேர்ந்தெடுக்கவும்.
+LOGIC_LINK_PARTIAL,"Partial link: related clues found, but missing or extra items remain.","பகுதி இணைப்பு: தொடர்புடைய தடயங்கள் உள்ளன, ஆனால் முழுமையற்றது."
+LOGIC_LINK_INVALID,These clues do not form a valid investigative link.,இந்தத் தடயங்கள் சரியான இணைப்பை உருவாக்கவில்லை.
+UI_PROMPT_TALK,Press E / Tap to talk to %s,%s உடன் பேச E / தட்டவும்
+UI_BELL_WAIT,You rang the doorbell... waiting.,மணியை அடித்தீர்கள்... காத்திருக்கவும்.
+UI_BELL_ALREADY,Someone is already coming to the door.,யாரோ கதவுக்கு வந்து கொண்டிருக்கிறார்கள்.
+UI_NOT_HOME,Nobody seems to be home right now.,இப்போது வீட்டில் யாரும் இல்லை போல் தெரிகிறது.
+UI_LEFT_DOOR,You stepped away before they arrived.,அவர்கள் வருவதற்குள் நீங்கள் விலகிச் சென்றுவிட்டீர்கள்.
+UI_LOCKED_HINT,%s is locked!,%s பூட்டப்பட்டுள்ளது!
+VEH_MOTORCYCLE_NAME,Inspector Motorcycle,ஆய்வாளர் பைக்
+VEH_CAR_NAME,Police Patrol Car,காவல் ரோந்து கார்
+VEH_STATUS_LOCKED,%s [LOCKED],%s [பூட்டப்பட்டது]
+LOC_PARKING,PARKING,வாகன நிறுத்தம்
+UI_BARRIER_LOCKED_FMT,"LOCKED: %s
+(Press L / LOCK button to test)","பூட்டப்பட்டது: %s
+(சோதிக்க L / பூட்டு பொத்தானை அழுத்தவும்)"
+UI_PROMPT_VEHICLE_ENTER,Press E / Tap to drive %s,%s ஓட்ட E / தட்டவும்
+UI_PROMPT_VEHICLE_LOCKED,%s is LOCKED (Press U / CAR button),%s பூட்டப்பட்டுள்ளது (U / கார் பொத்தானை அழுத்தவும்)
+UI_VEHICLE_LOCKED_FEEDBACK,%s is locked! Press U or tap CAR (U) to unlock.,%s பூட்டப்பட்டுள்ளது! திறக்க U அல்லது கார் (U) அழுத்தவும்.
+UI_VEHICLE_RESET,Vehicle reset to nearest parking spot!,வாகனம் அருகிலுள்ள நிறுத்தத்திற்கு மீட்டமைக்கப்பட்டது!
+UI_DBG_LOCK_FMT,Debug: Mortuary & Warehouse %s,சோதனை: பிணவறை & கிடங்கு %s
+UI_DBG_CAR_FMT,Debug: Police Patrol Car %s,சோதனை: காவல் ரோந்து கார் %s
+UI_DBG_FLAG_FMT,Debug Flag (found_evidence_test): %s,சோதனை தடயம் (found_evidence_test): %s
+UI_STATUS_UNLOCKED,UNLOCKED,திறக்கப்பட்டது
+UI_STATUS_LOCKED,LOCKED,பூட்டப்பட்டது
+UI_STATUS_ON,ON,இயக்கத்தில்
+UI_STATUS_OFF,OFF,நிறுத்தத்தில்
+SPOT_DOORBELL,Doorbell,அழைப்பு மணி
+SPOT_COUNTER,Counter,கவுண்டர்
+SPOT_DESK,Desk,வழக்கு மேசை
+SPOT_WARDROBE,Wardrobe,உடை அலமாரி
+SPOT_NOTE_CASE_DESK,Case Desk,வழக்கு மேசை
+SPOT_NOTE_WARDROBE,Change Clothes,உடை மாற்றம்
+ANS_TYPE_TRUTHFUL,Truthful,உண்மை
+ANS_TYPE_LYING,Suspicious / Contradictory,முரண்பாடு
+ANS_TYPE_INCOMPLETE,Incomplete,முழுமையற்றது
+ANS_TYPE_EVASIVE,Evasive,தவிர்க்கும் பதில்
+ANS_TYPE_REVEALS_LATER,Reveals More Later,பின்னர் மேலும் சொல்வார்
+EV_MUDDY_BOOT,Muddy Boot Print (Sample),சேறு படிந்த காலணித் தடம் (மாதிரி)
+EV_TORN_RECEIPT,Torn Tea Shop Receipt (Sample),கிழிந்த தேநீர் கடை ரசீது (மாதிரி)
+EV_BROKEN_WATCH,Stopped Wristwatch (Sample),நின்றுபோன கைக்கடிகாரம் (மாதிரி)
+LOC_POLICE_STATION,Velanur Police Station,வேலனூர் காவல் நிலையம்
+LOC_TEA_SHOP,Arul Tea Shop,அருள் தேநீர் கடை
+LOC_GROCERY_STORE,Kaveri Grocery Store,காவேரி மளிகைக் கடை
+LOC_MEDICAL_SHOP,Velanur Medical Shop,வேலனூர் மருந்தகம்
+LOC_BAKERY,Velanur Bakery,வேலனூர் பேக்கரி
+LOC_MARKET,Velanur Market,வேலனூர் சந்தை
+LOC_HOSPITAL,Velanur Hospital,வேலனூர் மருத்துவமனை
+LOC_MORTUARY,Hospital Mortuary,மருத்துவமனை பிணவறை
+LOC_BUS_STAND,Velanur Bus Stand,வேலனூர் பேருந்து நிலையம்
+LOC_RAILWAY_STATION,Velanur Railway Station,வேலனூர் ரயில் நிலையம்
+LOC_SCHOOL,Velanur High School,வேலனூர் உயர்நிலைப் பள்ளி
+LOC_TEMPLE,Velanur Temple,வேலனூர் கோவில்
+LOC_PARK,Town Park,நகரப் பூங்கா
+LOC_BANK,Commercial - Bank,வணிகம் - வங்கி
+LOC_HARDWARE,Commercial - Hardware,வணிகம் - ஹார்டுவேர்
+LOC_TEXTILES,Commercial - Textiles,வணிகம் - ஜவுளிக்கடை
+NPC_MURUGAN_NAME,Murugan,முருகன்
+NPC_SARAVANAN_NAME,Saravanan,சரவணன்
+NPC_MEENA_NAME,Meena,மீனா
+NPC_KAVITHA_NAME,Kavitha,கவிதா
+NPC_REVATHI_NAME,Revathi,ரேவதி
+NPC_KARTHIK_NAME,Karthik,கார்த்திக்
+ROLE_TEA_SHOP,Tea Shop Owner,தேநீர் கடை உரிமையாளர்
+ROLE_GROCERY,Grocery Store Owner,மளிகைக் கடை உரிமையாளர்
+ROLE_MEDICAL,Medical Shop Owner,மருந்தக உரிமையாளர்
+ROLE_RESIDENT,Velanur Resident,வேலனூர் குடியிருப்பாளர்
+Q_LAST_SEEN,When did you last see them?,அவர்களைக் கடைசியாக எப்போது பார்த்தீர்கள்?
+Q_WHEREABOUTS,Where were you yesterday evening?,நேற்று மாலை நீங்கள் எங்கே இருந்தீர்கள்?
+Q_DISPUTES,Were there any disputes or enemies?,ஏதேனும் தகராறு அல்லது பகைமை இருந்ததா?
+Q_SUSPICIOUS,Did you notice anything unusual?,வழக்கத்திற்கு மாறாக ஏதேனும் கவனித்தீர்களா?
+Q_FINANCES,Do you know about any money issues?,பணம் தொடர்பான பிரச்சினைகள் எதுவும் தெரியுமா?
+Q_RELATIONSHIPS,How well did you know them?,அவர்களை உங்களுக்கு எவ்வளவு நன்றாகத் தெரியும்?
+Q_UNLOCKED_FLAG,[Test Flag] Ask about the torn receipt?,[சோதனை] கிழிந்த ரசீது பற்றி கேட்கவா?
+DLG_MURUGAN_GREET,"Vanakkam Inspector! Want tea, or are you asking around town?","வணக்கம் இன்ஸ்பெக்டர்! தேநீர் வேண்டுமா, இல்லை ஊரில் விசாரிக்கிறீர்களா?"
+DLG_MURUGAN_LAST_SEEN_DEF,"I saw them walk past the tea stall around 6 PM. Nothing more.","மாலை 6 மணி அளவில் கடை வழியாகப் போனதைப் பார்த்தேன். அவ்வளவுதான்."
+DLG_MURUGAN_LAST_SEEN_FLAG,"Actually, they stopped here at 6:30 PM looking rushed and dropped a receipt.","உண்மையில், மாலை 6:30 மணிக்கு அவசரமாக இங்கே நின்று ஒரு ரசீதைக் கீழே போட்டார்கள்."
+DLG_MURUGAN_WHERE,"Right here boiling tea till 9 PM. Ask anyone on Main Road.","இரவு 9 மணி வரை இங்கேயே தேநீர் போட்டுக் கொண்டிருந்தேன். மெயின் ரோட்டில் யாரையும் கேளுங்கள்."
+DLG_MURUGAN_SUSPICIOUS,"A stranger in a dark shirt lingered near the corner around dusk.","மாலையில் இருட்டத் தொடங்கும் போது கருப்பு சட்டை போட்ட ஒரு புது நபர் ஓரத்தில் நின்றிருந்தார்."
+DLG_MURUGAN_UNLOCKED,"That receipt is from my stall! Someone bought two teas in a hurry.","அந்த ரசீது என் கடையினுடையதுதான்! யாரோ அவசரமாக இரண்டு தேநீர் வாங்கினார்கள்."
+DLG_MURUGAN_EV_RECEIPT,"Yes, that looks like my shop paper—let me check my bill book later.","ஆமாம், இது என் கடைக் காகிதம் போலத் தெரிகிறது—பின்னர் என் பில் புத்தகத்தைப் பார்க்கிறேன்."
+DLG_MURUGAN_EV_BOOT,"Muddy boots? Most people walk past the canal path in the evening.","சேறு படிந்த காலணியா? மாலையில் பலர் கால்வாய் பாதை வழியாக நடப்பார்கள்."
+DLG_SARAVANAN_GREET,"Welcome to Kaveri Grocery, Inspector. How can I help?","காவேரி மளிகைக் கடைக்கு வருக, இன்ஸ்பெக்டர். நான் என்ன உதவ வேண்டும்?"
+DLG_SARAVANAN_LAST_SEEN,"They came by in the afternoon for rice and left quickly.","மதியம் அரிசி வாங்க வந்தார்கள், உடனே கிளம்பிவிட்டார்கள்."
+DLG_SARAVANAN_FINANCES,"I heard they owed money to a supplier, though I do not know the full story.","ஒரு சப்ளையருக்குப் பணம் கொடுக்க வேண்டியிருந்தது எனக் கேள்விப்பட்டேன், ஆனால் முழு விவரம் தெரியாது."
+DLG_SARAVANAN_DISPUTES,"No fights inside my shop! Everything was peaceful, I swear.","என் கடையில் எந்தச் சண்டையும் இல்லை! எல்லாம் அமைதியாகத்தான் இருந்தது."
+DLG_SARAVANAN_UNLOCKED,"Now that you mention that receipt—they argued briefly outside my shutter.","நீங்கள் அந்த ரசீதைக் கேட்டதால் சொல்கிறேன்—என் கடைக்கு வெளியே சிறிய வாக்குவாதம் நடந்தது."
+DLG_SARAVANAN_EV_WATCH,"A broken watch? Could have fallen off during a scuffle near the market.","நின்றுபோன கைக்கடிகாரமா? சந்தை அருகே தள்ளுமுள்ளுவில் விழுந்திருக்கலாம்."
+DLG_MEENA_GREET,"Good day Inspector. At Velanur Medical Shop we note everyone who visits.","வணக்கம் இன்ஸ்பெக்டர். வேலனூர் மருந்தகத்தில் வருபவர்களை நாங்கள் கவனிப்போம்."
+DLG_MEENA_LAST_SEEN,"They bought bandages two days ago, not yesterday.","நேற்று அல்ல, இரண்டு நாட்களுக்கு முன் கட்டுத்துணி வாங்கினார்கள்."
+DLG_MEENA_WHERE,"I closed the medical shop at 8:30 PM and walked straight home.","இரவு 8:30 மணிக்கு மருந்தகத்தை மூடிவிட்டு நேராக வீட்டிற்கு நடந்தேன்."
+DLG_MEENA_RELATIONS,"Mostly just a polite customer from the residential street.","குடியிருப்புத் தெருவைச் சேர்ந்த ஒரு மரியாதையான வாடிக்கையாளர் மட்டுமே."
+DLG_MEENA_SUSPICIOUS,"I cannot say everything right now—come back once you check the warehouse.","இப்போது என்னால் எல்லாவற்றையும் சொல்ல முடியாது—கிடங்கைப் பார்த்துவிட்டு வாருங்கள்."
+DLG_MEENA_EV_BOOT,"That clay soil looks like it came from the outskirts farmhouse road.","அந்தக் களிமண் புறநகர் பண்ணை வீட்டுச் சாலையில் இருந்து வந்தது போல் தெரிகிறது."
+DLG_KAVITHA_GREET,"Oh, Inspector! Sorry to keep you waiting at the gate.","அட, இன்ஸ்பெக்டர்! வாசலில் காக்க வைத்ததற்கு மன்னிக்கவும்."
+DLG_KAVITHA_LAST_SEEN,"I saw them near the temple road around 5:30 PM.","மாலை 5:30 மணி அளவில் கோவில் சாலை அருகே அவர்களைப் பார்த்தேன்."
+DLG_KAVITHA_DISPUTES,"There was loud shouting near House 2 last week over a boundary wall.","கடந்த வாரம் வீடு 2 அருகே சுற்றுச்சுவர் பற்றி சத்தமாக வாக்குவாதம் நடந்தது."
+DLG_KAVITHA_RELATIONS,"We were neighbors for five years and greeted each other every morning.","நாங்கள் ஐந்து ஆண்டுகளாக அண்டை வீட்டார், தினமும் காலையில் பேசுவோம்."
+DLG_KAVITHA_UNLOCKED,"If you already found that clue, I should tell you someone visited House 2 late at night.","நீங்கள் அந்தத் தடயத்தைக் கண்டுபிடித்துவிட்டதால் சொல்கிறேன்—இரவில் வீடு 2க்கு யாரோ வந்தார்கள்."
+DLG_KAVITHA_EV_WATCH,"That watch looks familiar, though I dare not guess whose it is.","அந்தக் கடிகாரம் பழக்கமானது போல் உள்ளது, ஆனால் யாருடையது என ஊகிக்க முடியவில்லை."
+DLG_REVATHI_GREET,"Yes, Inspector? Please make it quick, I was cooking.","சொல்லுங்கள் இன்ஸ்பெக்டர்? சீக்கிரம் கேளுங்கள், சமைத்துக் கொண்டிருந்தேன்."
+DLG_REVATHI_WHERE,"I was indoors all evening. Why are you asking me?","மாலை முழுவதும் வீட்டிற்குள்ளேயே இருந்தேன். என்னிடம் ஏன் கேட்கிறீர்கள்?"
+DLG_REVATHI_DISPUTES,"People talk too much on this street. There was no real dispute.","இந்தத் தெருவில் ஆட்கள் அதிகம் பேசுகிறார்கள். பெரிய தகராறு எதுவும் இல்லை."
+DLG_REVATHI_FINANCES,"That is private business and has nothing to do with you yet.","அது தனிப்பட்ட விஷயம், இப்போது உங்களுக்குத் தேவையில்லாதது."
+DLG_GENERIC_EV_UNKNOWN,"Hmm... I do not recognize this item, Inspector.","ம்ம்... இந்தப் பொருளை எனக்குத் தெரியவில்லை, இன்ஸ்பெக்டர்."
+
+UI_NOTEBOOK_BTN,NOTEBOOK (N),குறிப்பேடு (N)
+UI_VIEW_CCTV,View CCTV,CCTV காட்சிகள்
+UI_NO_EVIDENCE_COLLECTED,"No evidence collected yet — inspect the crime scene or CCTV first.","இதுவரை தடயங்கள் சேகரிக்கப்படவில்லை — முதலில் சம்பவ இடத்தை ஆய்வு செய்யுங்கள்."
+UI_PROMPT_CLUE_FMT,Inspect %s,ஆய்வு செய்: %s
+UI_PROMPT_SEARCH_FMT,Search %s,தேடு: %s
+UI_CLUE_FOUND_FMT,Evidence collected: %s,தடயம் சேகரிக்கப்பட்டது: %s
+UI_CLUE_ALREADY_FOUND,Already recorded in Notebook.,ஏற்கனவே குறிப்பேட்டில் பதிவு செய்யப்பட்டது.
+UI_BADGE_SEARCH,SEARCH,தேடல்
+CONTRADICTION_ALERT_FMT,Contradiction Alert: %s — Review in Notebook!,முரண்பாடு எச்சரிக்கை: %s — குறிப்பேட்டில் சரிபார்க்கவும்!
+NB_NO_ACTIVE_CASE,No active case loaded.,செயலில் உள்ள வழக்கு இல்லை.
+NB_TITLE,Detective Notebook,துப்பறியும் குறிப்பேடு
+NB_TEXT_NORMAL,Text: Normal,எழுத்து: சாதாரணம்
+NB_TEXT_LARGE,Text: Large,எழுத்து: பெரிது
+NB_OPEN_CCTV_BTN,CCTV,CCTV
+NB_TAB_OVERVIEW,Overview,சுருக்கம்
+NB_TAB_SUSPECTS,Suspects,சந்தேக நபர்கள்
+NB_TAB_EVIDENCE,Evidence,தடயங்கள்
+NB_TAB_STATEMENTS,Statements,வாக்குமூலங்கள்
+NB_TAB_TIMELINE,Timeline,காலவரிசை
+NB_TAB_CONNECTIONS,Connections,இணைப்புகள்
+NB_VICTIM_LABEL,Victim,பாதிக்கப்பட்டவர்
+NB_LOCATION_LABEL,Location,இடம்
+NB_EST_TOD_LABEL,Est. Time,மதிப்பீட்டு நேரம்
+NB_PROGRESS_LABEL,Investigation Progress,விசாரணை முன்னேற்றம்
+NB_UNKNOWN,Unknown,தெரியவில்லை
+NB_CONTRADICTIONS_TITLE,Contradiction Alerts,முரண்பாடு எச்சரிக்கைகள்
+NB_NO_CONTRADICTIONS,No contradictions detected yet.,இதுவரை முரண்பாடுகள் எதுவும் கண்டறியப்படவில்லை.
+NB_NEEDS_VERIFICATION,Needs verification,சரிபார்ப்பு தேவை
+NB_CLAIM_LABEL,Claim,கூற்று
+NB_EVIDENCE_LABEL,Evidence,ஆதாரம்
+NB_HINT_SLOT_TITLE,Field Notes / Hint Slot,குறிப்புகள் / உதவி இடம்
+NB_HINT_SLOT_EMPTY,Optional investigation hints will appear here once unlocked.,விருப்ப விசாரணை உதவிகள் திறக்கப்பட்டவுடன் இங்கே தோன்றும்.
+NB_NO_SUSPECTS_MET,No suspects or witnesses questioned yet.,இதுவரை சந்தேக நபர்கள் அல்லது சாட்சிகளிடம் விசாரிக்கவில்லை.
+NB_ROLE_SUSPECT,Suspect,சந்தேக நபர்
+NB_ROLE_WITNESS,Witness,சாட்சி
+NB_RELATION_LABEL,Relationship,உறவு
+NB_ALIBI_LABEL,Claimed Alibi,கூறிய சாக்குபோக்கு
+NB_STATEMENTS_LABEL,Statements,வாக்குமூலங்கள்
+NB_NONE_YET,None recorded yet,இதுவரை பதிவு இல்லை
+NB_NO_EVIDENCE,"No evidence collected yet — inspect objects or bookmark CCTV frames.","இதுவரை தடயங்கள் இல்லை — பொருட்களை ஆய்வு செய்யுங்கள் அல்லது CCTV காட்சிகளைச் சேமியுங்கள்."
+NB_BTN_INSPECT,Inspect,ஆய்வு
+NB_NO_STATEMENTS,No statements recorded yet.,இதுவரை வாக்குமூலங்கள் பதிவு செய்யப்படவில்லை.
+NB_FILTER_ALL,All,அனைத்தும்
+NB_TIMELINE_EST_TOD,Estimated time of death (forensic estimate),மரணத்தின் மதிப்பீட்டு நேரம்
+NB_TIMELINE_NEEDS_TIME,Time unconfirmed — needs verification,நேரம் உறுதிப்படுத்தப்படவில்லை
+NB_TIMELINE_CONSISTENT,Consistent with surrounding times,மற்ற நேரங்களுடன் பொருந்துகிறது
+NB_TIMELINE_CONFLICT_TIME,"Timing conflict with %s — recheck order","%s உடன் நேர முரண்பாடு — வரிசையைச் சரிபார்க்கவும்"
+NB_TIMELINE_TIME_HINT,HH:MM,மணி:நிமி
+NB_TIMELINE_FACT_HINT,Add timeline fact...,காலவரிசை குறிப்பு சேர்...
+NB_TIMELINE_ADD_BTN,Add,சேர்
+NB_NO_TIMELINE,No timeline facts discovered yet.,இதுவரை காலவரிசை தகவல்கள் இல்லை.
+NB_BTN_UP,Up,மேல்
+NB_BTN_DOWN,Down,கீழ்
+NB_CONN_PICK_PROMPT,Select 2 or more items to link and explain:,இணைக்க 2 அல்லது அதற்கு மேற்பட்டவற்றைத் தேர்ந்தெடுக்கவும்:
+NB_CONN_NOTE_HINT,Explain why these connect...,இவை ஏன் இணைகின்றன எனக் குறிப்பிடவும்...
+NB_CONN_SAVE_BTN,Save Link,இணைப்பைச் சேமி
+NB_CONN_UPDATE_BTN,Update Link,இணைப்பைப் புதுப்பி
+NB_CONN_CANCEL_EDIT,Cancel,ரத்து
+NB_CONN_SAVED_TITLE,Saved Connections,சேமித்த இணைப்புகள்
+NB_CONN_NONE_SAVED,No saved connections yet.,இதுவரை இணைப்புகள் எதுவும் சேமிக்கப்படவில்லை.
+NB_CONN_NOTE_LABEL,Note,குறிப்பு
+NB_CONN_STATUS_VALID,Supported link,ஆதாரபூர்வமான இணைப்பு
+NB_CONN_STATUS_PARTIAL,Partially related,பகுதி இணைப்பு
+NB_CONN_STATUS_INVALID,Unsupported so far,இதுவரை ஆதாரம் இல்லை
+NB_BTN_EDIT,Edit,திருத்து
+NB_BTN_REMOVE,Remove,நீக்கு
+NB_BADGE_CLUE,Clue,தடயம்
+NB_BADGE_STMT,Statement,வாக்குமூலம்
+NB_CONN_PRESET_CUSTOM,Custom Note,சொந்த குறிப்பு
+NB_CONN_PRESET_PLACE_TIME,Place and time overlap,இடம் மற்றும் நேரப் பொருத்தம்
+NB_CONN_PRESET_MOTIVE,Possible motive connection,சாத்தியமான நோக்க இணைப்பு
+NB_CONN_PRESET_METHOD,Weapon or method link,ஆயுதம் அல்லது முறை இணைப்பு
+NB_CONN_PRESET_ALIBI,Conflicts with claimed alibi,கூறிய சாக்குபோக்குடன் முரண்பாடு
+LOGIC_LINK_NEED_TWO,Select at least 2 items to link.,குறைந்தது 2 பொருட்களைத் தேர்ந்தெடுக்கவும்.
+LOGIC_LINK_PARTIAL,One or more linked clues match a real thread—check another related clue.,சில தடயங்கள் பொருந்துகின்றன—மற்றொரு தொடர்புடைய தடயத்தைச் சரிபார்க்கவும்.
+LOGIC_LINK_INVALID,"No clear link proven yet between these exact items—keep investigating.",இந்தத் தடயங்களுக்கு இடையே தெளிவான இணைப்பு இன்னும் உறுதியாகவில்லை.
+INSP_TYPE_PREFIX,Type:,வகை:
+INSP_FOUND_AT_PREFIX,Found at:,கிடைத்த இடம்:
+INSP_LOC_UNKNOWN,Velanur,வேலனூர்
+INSP_STATUS_UNCOLLECTED,Close-up Inspection — Tap Collect to record in Notebook,நெருக்கமான ஆய்வு — குறிப்பேட்டில் சேர்க்க சேமி என்பதை அழுத்தவும்
+INSP_STATUS_SEARCHED,Container Searched — Tap Collect to record in Notebook,பெட்டி தேடப்பட்டது — சேர்க்க சேமி என்பதை அழுத்தவும்
+INSP_STATUS_RECORDED,Recorded in Detective Notebook,துப்பறியும் குறிப்பேட்டில் பதிவு செய்யப்பட்டது
+INSP_BTN_COLLECT,Collect,சேமி
+EV_CAT_BLOOD,Blood Stain,இரத்தக் கறை
+EV_CAT_FINGERPRINT,Fingerprint,கைரேகை
+EV_CAT_FOOTPRINT,Footprint / Track,காலணித் தடம்
+EV_CAT_WEAPON,Heavy Object / Weapon,கனமான பொருள் / ஆயுதம்
+EV_CAT_PHONE,Phone / Electronic,தொலைபேசி / மின்னணு
+EV_CAT_DOCUMENT,Document / Record,ஆவணம் / பதிவேடு
+EV_CAT_BROKEN_OBJECT,Broken Object,உடைந்த பொருள்
+EV_CAT_PERSONAL,Personal Belonging,தனிப்பட்ட பொருள்
+EV_CAT_MEDICAL,Medical Item,மருத்துவப் பொருள்
+EV_CAT_FINANCIAL,Financial Receipt / Ledger,நிதி ரசீது / கணக்கு
+EV_CAT_VEHICLE,Vehicle Detail,வாகனத் தடயம்
+EV_CAT_CCTV,CCTV Footage,CCTV காட்சி
+CCTV_VIEWER_TITLE,Town & Shop CCTV Review,நகர மற்றும் கடை CCTV ஆய்வு
+CCTV_PREV_TIME,< Earlier,< முந்தைய
+CCTV_NEXT_TIME,Later >,அடுத்த >
+CCTV_NONE_UNLOCKED,No CCTV cameras unlocked yet. Question witnesses or inspect clues first.,இதுவரை CCTV கேமராக்கள் திறக்கப்படவில்லை. முதலில் சாட்சிகளை விசாரிக்கவும்.
+CCTV_TIME_LABEL,Timestamp:,நேரம்:
+CCTV_CLOCK_NOTICE,Clock Check,கடிகாரக் குறிப்பு
+CCTV_BOOKMARK_BTN,Bookmark as Evidence,தடயமாகச் சேமி
+CCTV_BOOKMARKED_BTN,Bookmarked in Notebook,குறிப்பேட்டில் சேமிக்கப்பட்டது
+CCTV_NO_BOOKMARK,No footage to bookmark,சேமிக்கக் காட்சி இல்லை
+CCTV_BOOKMARK_SAVED_MSG,CCTV frame bookmarked to Notebook!,CCTV காட்சி குறிப்பேட்டில் சேமிக்கப்பட்டது!
+CCTV_BOOKMARK_DEFAULT,Bookmarked CCTV Frame,சேமிக்கப்பட்ட CCTV காட்சி
+CCTV_MISSING_DESC,Camera feed unavailable for this time window.,இந்த நேரத்தில் கேமரா பதிவு கிடைக்கவில்லை.
+CCTV_QUAL_USEFUL,Footage Status: Clear recording,காட்சி நிலை: தெளிவான பதிவு
+CCTV_QUAL_INCOMPLETE,Footage Status: Incomplete — recording gap detected,காட்சி நிலை: முழுமையற்றது — பதிவில் இடைவெளி உள்ளது
+CCTV_QUAL_MISSING,Footage Status: Missing — camera unavailable,காட்சி நிலை: இல்லை — கேமரா பதிவு கிடைக்கவில்லை
+CCTV_QUAL_WRONG_TIME,Footage Status: Check camera clock synchronization,காட்சி நிலை: கேமரா கடிகார நேரத்தைச் சரிபார்க்கவும்
+CCTV_QUAL_MISLEADING,Footage Status: Low clarity — verify against other clues,காட்சி நிலை: மங்கலானது — பிற தடயங்களுடன் சரிபார்க்கவும்
+
+NB_OPEN_ACCUSE_BTN,Accuse,குற்றம் சாட்டு
+PROMPT_DESK_ACCUSE,Use Case Desk — Make Accusation,வழக்கு மேசை — குற்றம் சாட்டு
+PROMPT_DESK_MENU,Use Case Desk — Case & Save Menu,வழக்கு மேசை — வழக்கு & சேமிப்பு
+HUD_COINS_WORD,Coins,நாணயங்கள்
+HUD_REP_WORD,Rep,நற்பெயர்
+HUD_ECONOMY_FMT,Coins: %d | Rep: %d | %s,நாணயம்: %d | பெயர்: %d | %s
+DIFF_EASY,Easy,எளிமை
+DIFF_NORMAL,Normal,சாதாரணம்
+DIFF_DETECTIVE,Detective,துப்பறிவாளர்
+DIFF_EASY_DESC,"5 accusations, up to 3 optional hints, lower penalties (0.5x), gentle proof nudge.","5 வாய்ப்புகள், 3 உதவிகள், குறைந்த அபராதம் (0.5x)."
+DIFF_NORMAL_DESC,"3 accusations, 1 optional hint, standard scoring & penalties (1.0x).","3 வாய்ப்புகள், 1 உதவி, நிலையான மதிப்பெண் & அபராதம்."
+DIFF_DETECTIVE_DESC,"2 accusations, 0 automatic hints, extra proof required, high stakes (1.5x penalty / 1.25x score).","2 வாய்ப்புகள், உதவி இல்லை, கூடுதல் ஆதாரம் அவசியம்."
+HINT_BTN_ASK_FMT,Ask Hint (%d/%d),உதவி கேள் (%d/%d)
+HINT_NONE_DETECTIVE,No Hints Mode,உதவி இல்லை
+HINT_USED_ALL_BTN,No Hints Left,உதவி முடிந்தது
+HINT_DISABLED_DIFFICULTY,Hints are disabled in Detective mode.,துப்பறிவாளர் நிலையில் தானியங்கி உதவிகள் இல்லை.
+HINT_NONE_LEFT,All hints for this case have been used.,இந்த வழக்கின் அனைத்து உதவிகளும் பயன்படுத்தப்பட்டன.
+HINT_ALL_SHOWN,No further hints available.,மேலும் உதவிகள் இல்லை.
+ACC_TITLE,Make Official Accusation,அதிகாரப்பூர்வ குற்றச்சாட்டு
+ACC_ATTEMPTS_UNLIMITED,Unlimited Attempts,வரம்பற்ற வாய்ப்புகள்
+ACC_ATTEMPTS_FMT,Left: %d/%d,மீதம்: %d/%d
+ACC_STEP_SUSPECT,1. Select Suspect (met or linked by clues),1. சந்தேக நபரைத் தேர்ந்தெடுக்கவும்
+ACC_STEP_MOTIVE,2. Select Motive,2. நோக்கத்தைத் தேர்ந்தெடுக்கவும்
+ACC_STEP_METHOD,3. Select Method / Weapon,3. வழிமுறை / ஆயுதம்
+ACC_STEP_EVIDENCE,4. Select Supporting Evidence,4. ஆதாரங்களைத் தேர்ந்தெடுக்கவும்
+ACC_BTN_SUBMIT,Review & Accuse,சரிபார்த்து குற்றம் சாட்டு
+ACC_CONFIRM_TITLE,Confirm Accusation,குற்றச்சாட்டை உறுதி செய்
+ACC_BTN_CONFIRM_CHARGE,Charge Suspect,குற்றம் சாட்டு
+ACC_CONFIRM_WARN_FMT,"Warning: Wrong accusation deducts up to %d coins, %d reputation, and 1 attempt.","எச்சரிக்கை: தவறான குற்றச்சாட்டு %d நாணயங்கள், %d நற்பெயர் மற்றும் 1 வாய்ப்பைக் குறைக்கும்."
+ACC_NO_SUSPECTS_YET,Talk to suspects or find clues first,முதலில் சந்தேக நபர்களிடம் விசாரிக்கவும்
+ACC_ERR_NO_SUSPECT,Meet suspects in town before filing a charge.,முதலில் ஊரில் உள்ள சந்தேக நபர்களைச் சந்திக்கவும்.
+ACC_ERR_NO_EVIDENCE,Select at least 1 supporting piece of evidence.,குறைந்தது 1 ஆதாரத்தைத் தேர்ந்தெடுக்கவும்.
+ACC_LABEL_MOTIVE,Motive,நோக்கம்
+ACC_LABEL_METHOD,Method,முறை
+ACC_RESULT_B_EASY,"You seem close, Inspector—strengthen your supporting proof before charging them.","நெருங்கிவிட்டீர்கள் இன்ஸ்பெக்டர்—உங்கள் ஆதாரத்தை இன்னும் வலுப்படுத்துங்கள்."
+ACC_RESULT_NEUTRAL_FAIL,"Your case is not strong enough to hold in court. Re-examine suspects, motive, method, and evidence.","நீதிமன்றத்தில் நிற்க உங்கள் வழக்கு வலுப்போதாது. சந்தேக நபர், நோக்கம் மற்றும் ஆதாரத்தை மறுபரிசீலனை செய்யுங்கள்."
+ACC_PENALTY_APPLIED_FMT,"Penalty: -%d Coins | -%d Reputation","அபராதம்: -%d நாணயம் | -%d நற்பெயர்"
+FAIL_TITLE,Case Suspended,வழக்கு நிறுத்தி வைக்கப்பட்டது
+FAIL_OUT_OF_ACCUSATIONS,You ran out of accusation attempts for this case.,இந்த வழக்கிற்கான குற்றச்சாட்டு வாய்ப்புகள் முடிந்துவிட்டன.
+FAIL_PENALTY_FMT,"Failure Deduction: -%d Coins | -%d Reputation (Balance: %d | Rep: %d)","தோல்வி குறைப்பு: -%d நாணயம் | -%d நற்பெயர் (மீதம்: %d | பெயர்: %d)"
+FAIL_MODE_RESUME_INFO,"You may watch an ad (stub) or spend coins to resume right where you left off, or restart from zero for free.","விளம்பரம் (சோதனை) அல்லது நாணயங்கள் மூலம் தொடரலாம், அல்லது இலவசமாக முதலில் இருந்து தொடங்கலாம்."
+FAIL_MODE_RESTART_INFO,Detective mode requires restarting from zero on failure. Watch an ad (stub) or restart for free.,துப்பறிவாளர் நிலையில் தோல்வியுற்றால் முதலில் இருந்து தொடங்க வேண்டும்.
+FAIL_BTN_AD_RESUME,Watch Ad (Stub) & Resume Investigation,விளம்பரம் பார்த்து தொடர்ந்து விசாரி (சோதனை)
+FAIL_BTN_AD_RESTART,Watch Ad (Stub) & Restart Case,விளம்பரம் பார்த்து வழக்கை மறுதொடக்கம் செய்
+FAIL_BTN_COIN_RESUME_FMT,Pay %d Coins to Resume,%d நாணயம் கொடுத்துத் தொடரவும்
+FAIL_BTN_FREE_RESTART,Restart Case from Zero (Free),வழக்கை முதலில் இருந்து தொடங்கு (இலவசம்)
+FAIL_AD_WATCHING,Simulating rewarded ad playback...,விளம்பரச் சோதனை இயங்குகிறது...
+FAIL_AD_FAILED,Ad unavailable right now. Please use free restart.,விளம்பரம் கிடைக்கவில்லை. இலவச மறுதொடக்கத்தைப் பயன்படுத்தவும்.
+SOLVED_TITLE,Case Solved!,வழக்கு தீர்ந்தது!
+SOLVED_STARS_PREFIX,Rating:,மதிப்பீடு:
+SOLVED_SEC_TRUTH,Verified Investigation Truth,உறுதிசெய்யப்பட்ட உண்மை
+SOLVED_SEC_SCORE,Performance Score,செயல்திறன் மதிப்பெண்
+SOLVED_SEC_COINS,Coin Earnings & Ledger,நாணய வருமானம்
+SOLVED_SEC_REP,Reputation & Progress,நற்பெயர் & முன்னேற்றம்
+SOLVED_REPLAY_NO_COINS,Case already cleared before — replay awards 0 duplicate coins.,முன்பே முடித்த வழக்கு — மீண்டும் விளையாடினால் கூடுதல் நாணயம் இல்லை.
+SOLVED_BASE_COINS,Case Base Reward,அடிப்படை பரிசு
+SOLVED_TOTAL_COINS,Total Earned,மொத்த வருமானம்
+SOLVED_NEXT_UNLOCKED_FMT,Level %d unlocked in Case Registry!,நிலை %d வழக்குப் பட்டியலில் திறக்கப்பட்டது!
+SOLVED_CAMPAIGN_ALL_50,All 50 campaign levels unlocked!,அனைத்து 50 நிலைகளும் திறக்கப்பட்டுள்ளன!
+SOLVED_BTN_NEXT_CASE,Start Next Case,அடுத்த வழக்கு
+SOLVED_BTN_REPLAY,Replay Case,மீண்டும் விளையாடு
+SOLVED_PHASE8_HOOK,[Phase 8 Extension Slot: Arrest Cinematic & Velanur News Broadcast plug in here],[கட்டம் 8 இடம்: கைது காட்சி & வேலனூர் செய்தி ஒளிபரப்பு இங்கே இணையும்]
+SCORE_LINE_SUSPECT,Correct Suspect Identified,சரியான குற்றவாளி
+SCORE_LINE_MOTIVE_METHOD,Correct Motive & Method,சரியான நோக்கம் & முறை
+SCORE_LINE_EVIDENCE,Supporting Proof Evidence,வலுவான ஆதாரங்கள்
+SCORE_LINE_INVESTIGATION,Required Investigation Completeness,விசாரணை முழுமை
+SCORE_LINE_TIMELINE,Consistent Timeline Order,சரியான காலவரிசை
+SCORE_LINE_NO_WRONG,Zero Wrong Accusations Bonus,தவறில்லாத தீர்வு போனஸ்
+SCORE_LINE_PENALTIES,Mistake / Investigation Penalties,தவறு அபராதங்கள்
+SCORE_BONUS_PERFECT_INV,Perfect Investigation (100% Required Clues),முழுமையான விசாரணை போனஸ்
+SCORE_BONUS_MOTIVE,Accurate Motive & Method Bonus,துல்லிய நோக்கம் & முறை போனஸ்
+SCORE_BONUS_IMPORTANT_EV,Strong Extra Proof Evidence Bonus,கூடுதல் ஆதார போனஸ்
+SCORE_BONUS_TIMELINE,Organized Timeline Bonus,சீரான காலவரிசை போனஸ்
+SCORE_BONUS_CLEAN,Clean First-Try Solve Bonus,முதல் முயற்சி தீர்வு போனஸ்
+TXN_CASE_SOLVED,Case First-Clear Reward,வழக்குத் தீர்வுப் பரிசு
+TXN_WRONG_ACCUSATION,Wrong Accusation Penalty,தவறான குற்றச்சாட்டு அபராதம்
+TXN_CASE_FAILED,Case Failure Deduction,வழக்குத் தோல்வி அபராதம்
+TXN_RETRY_RESUME,Case Resume Fee,வழக்குத் தொடர் கட்டணம்
+TXN_DEV_GRANT,Developer Test Coins,சோதனை நாணயங்கள்
+MENU_TITLE,THE LAST CLUE — Campaign & Save,கடைசி தடயம் — வழக்கு & சேமிப்பு
+MENU_OPEN_CAMPAIGN,Campaign & Save Menu,வழக்கு & சேமிப்புப் பட்டியல்
+MENU_BTN_CONTINUE,Continue Saved Game,சேமித்த ஆட்டத்தைத் தொடரவும்
+MENU_BTN_SAVE_NOW,Save Game Now,இப்போது சேமி
+MENU_BTN_NEW_GAME,Start New Game,புதிய ஆட்டம் தொடங்கு
+MENU_BTN_DELETE_SAVE,Delete Saved Data,சேமிப்பை அழி
+MENU_DIFF_TITLE,Difficulty Mode,கடினத்தன்மை நிலை
+MENU_DIFF_LOCKED_MIDCASE,Locked mid-case — finish or restart to change,வழக்கு இடையில் மாற்ற முடியாது
+MENU_STATUS_FMT,Coins: %d  |  Reputation: %d  |  Solved: %d/50  |  Mode: %s,நாணயம்: %d  |  நற்பெயர்: %d  |  தீர்ந்தவை: %d/50  |  நிலை: %s
+MENU_DEV_TITLE,Developer Coin & Crash Tests (Debug Only),டெவலப்பர் நாணய & சேமிப்பு சோதனை
+MENU_CONFIRM_NEW_OVERWRITE,"Start a new campaign? This resets current campaign progress after confirmation.",புதிய ஆட்டம் தொடங்கவா? தற்போதைய முன்னேற்றம் மாறும்.
+MENU_CONFIRM_DELETE_SAVE,"Permanently delete your saved progress and coins from this device?",இந்தச் சாதனத்தில் உள்ள சேமிப்பு & நாணயங்களை நிரந்தரமாக அழிக்கவா?
+MENU_BTN_CONFIRM,Confirm,உறுதி
+MENU_NEW_STARTED,New campaign started on Case 1!,புதிய ஆட்டம் வழக்கு 1ல் தொடங்கியது!
+MENU_SAVE_DELETED,Saved campaign data deleted.,சேமிக்கப்பட்ட தரவு அழிக்கப்பட்டது.
+SAVE_LOADED_OK,Saved investigation resumed!,சேமித்த விசாரணை தொடரப்பட்டது!
+SAVE_MANUAL_OK,Progress saved safely to device.,முன்னேற்றம் சாதனத்தில் பாதுகாப்பாக சேமிக்கப்பட்டது.
+SAVE_RECOVERED_BACKUP,Main save was unreadable — recovered safely from backup!,முதன்மைச் சேமிப்பு பழுதானதால் காப்புப் பிரதியில் இருந்து மீட்கப்பட்டது!
+SAVE_CORRUPTED_ERROR,Save files could not be verified. No progress was silently erased.,சேமிப்புக் கோப்பைச் சரிபார்க்க முடியவில்லை. தரவு தானாக அழிக்கப்படவில்லை.
+SAVE_NONE_FOUND,No save file found yet.,சேமிப்புக் கோப்பு எதுவும் இல்லை.
+
+C001_Q_COMP_WHAT,What happened at Sri Murugan Stores this morning?,இன்று காலை ஸ்ரீ முருகன் ஸ்டோர்ஸில் என்ன நடந்தது?
+C001_A_COMP_DETAILS,"At 6:15 AM I found Kandasamy anna inside the storeroom on Main Bazaar Road! Please register the case at the Case Desk right behind me.","காலை 6:15க்கு மெயின் பஜார் ஸ்ரீ முருகன் ஸ்டோர்ஸ் கிடங்கில் கந்தசாமி அண்ணா இறந்து கிடந்தார்! உடனே பின்னால் உள்ள வழக்கு மேசையில் பதிவு செய்யுங்கள்."
+PROMPT_DESK_TALK_COMPLAINANT,Speak to Complainant Muthu at the Front Desk first,முதலில் முன் மேசையில் உள்ள முத்துவிடம் பேசுங்கள்
+PROMPT_DESK_REGISTER,Case Desk — Register Case 1 File,வழக்கு மேசை — வழக்கு 1 கோப்பைப் பதிவு செய்
+OBJ_TALK_MUTHU_DESK,Complainant Muthu arrived at the front desk. Walk over and talk to him!,முத்து முன் மேசைக்கு வந்துள்ளார். அவரிடம் பேசுங்கள்!
+OBJ_GO_CASE_DESK,Complaint taken! Walk to the Case Desk right beside you to register Case 1.,புகார் பெறப்பட்டது! வழக்கு 1ஐப் பதிவு செய்ய வழக்கு மேசைக்குச் செல்லுங்கள்.
+OBJ_GO_CRIME_SCENE,Case 1 Registered! Head to Sri Murugan Stores on Main Bazaar Road.,வழக்கு 1 பதிவு செய்யப்பட்டது! மெயின் பஜார் ஸ்ரீ முருகன் ஸ்டோர்ஸுக்குச் செல்லுங்கள்.
+OBJ_MARKER_STORE,CRIME SCENE: Sri Murugan Stores,சம்பவ இடம்: ஸ்ரீ முருகன் ஸ்டோர்ஸ்
+REG_FILE_TITLE,Official First Case File — Case 1,அதிகாரப்பூர்வ வழக்கு கோப்பு — வழக்கு 1
+REG_CASE_LABEL,Case,வழக்கு
+REG_AGE_WORD,Age,வயது
+REG_OCC_LABEL,Occupation,தொழில்
+REG_C001_CRIME_LOC,Sri Murugan Stores (Main Bazaar Road),ஸ்ரீ முருகன் ஸ்டோர்ஸ் (மெயின் பஜார் சாலை)
+REG_WEDNESDAY,Wednesday,புதன்கிழமை
+REG_COMPLAINANT_LABEL,Complainant,புகார்தாரர்
+REG_BTN_REGISTER,Register Case & Unlock Crime Scene,வழக்கைப் பதிவு செய்து சம்பவ இடத்தைத் திற
+TUT_BTN_OK,Got It,புரிந்தது
+TUT_BTN_SKIP_ALL,Skip All Tips,குறிப்புகளைத் தவிர்க்கவும்
+TUT_NOTEBOOK,"Notebook Tip: Review Overview contradictions, Suspects, Witness Statements, Timeline Up/Down order, and Evidence Links here anytime (N).",குறிப்பேடு உதவி: முரண்பாடுகள், சந்தேக நபர்கள், காலவரிசை மற்றும் இணைப்புகளை இங்கே பார்க்கலாம் (N).
+TUT_INSPECTION,"Inspection Tip: Read close-up details carefully before tapping Collect. Only required evidence is needed to solve a case!",ஆய்வு உதவி: சேமி அழுத்தும் முன் விவரங்களைப் படிக்கவும். விருப்பத் தடயங்கள் கட்டாயம் இல்லை!
+TUT_CCTV,"CCTV Tip: Use < Earlier / Later > to scrub timestamps, check camera quality notes, and tap Bookmark as Evidence to save clips.",CCTV உதவி: நேரத்தை நகர்த்தி காட்சிகளைப் பார்த்து 'தடயமாகச் சேமி' அழுத்தவும்.
+TUT_ACCUSATION,"Accusation Tip: Pick Suspect, Motive, Method, and 3+ Proof items (one presence + one motive proof). Wrong charges cost coins & attempts.",குற்றச்சாட்டு உதவி: சந்தேக நபர், நோக்கம், முறை மற்றும் வலுவான 3+ ஆதாரங்களைத் தேர்ந்தெடுக்கவும்.
+CIN_BTN_SKIP,SKIP >,தவிர் >
+CIN_FIRST_WATCH,Playing...,காட்சி ஓடுகிறது...
+CIN_NARRATOR,Case Narration,வழக்கு விவரம்
+CIN_DETECTIVE,Inspector,காவல் ஆய்வாளர்
+CIN_001_OPEN_1,"Muthu rushed in at dawn—Sri Murugan Stores on Main Bazaar Road awaits immediate investigation.","விடியற்காலையில் முத்து புகார் கொண்டு வந்தார்—ஸ்ரீ முருகன் ஸ்டோர்ஸில் விசாரணை தொடங்குகிறது."
+CIN_001_OPEN_2,"The storeroom shutters are ajar. Switch to First-Person inside the shop to inspect every clue carefully.","கிடங்கு கதவு திறந்துள்ளது. உள்ளே முதல்-நபர் பார்வையில் ஒவ்வொரு தடயத்தையும் ஆராயுங்கள்."
+CIN_001_DISC_1,"Spilled rice sacks, torn ledger pages, and Kandasamy Pillai motionless beside the storeroom doorway...","சிதறிய அரிசி மூட்டைகள், கிழிந்த பக்கங்கள்... கிடங்கில் கந்தசாமி பிள்ளை..."
+CIN_001_DISC_2,"Nothing in this room adds up to a simple burglary. Check every corner, phone photo, and town camera.","இது சாதாரண திருட்டு அல்ல. ஒவ்வொரு மூலையையும் நகர கேமராக்களையும் ஆராயுங்கள்."
+CIN_001_CONFRONT_1,"Kumar's 9:41 PM Petrol Bunk receipt and fresh blue stencil ink on the storeroom handle place you right at the scene, Rajendran.","குமாரின் 9:41 பெட்ரோல் பங்க் ரசீதும் கிடங்கு கைப்பிடியில் இருந்த நீல மையும் உங்களைச் சிக்க வைத்துவிட்டன, ராஜேந்திரன்."
+CIN_001_CONFRONT_2,"Stop! Kandasamy was going to ruin my rice trade over 46 kg sacks... I grabbed the iron weight and couldn't stop myself!","நிறுத்துங்கள்! 46 கிலோ மூட்டைகளைப் பற்றி புகார் செய்திருந்தால் என் வியாபாரம் அழிந்திருக்கும்... ஆத்திரத்தில் 5 கிலோ கல்லால் அடித்துவிட்டேன்!"
+CIN_001_ARREST_1,"Rajendran is taken into custody and escorted back to Velanur Police Station.","ராஜேந்திரன் கைது செய்யப்பட்டு வேலனூர் காவல் நிலையத்திற்கு அழைத்துச் செல்லப்படுகிறார்."
+CIN_001_CONCL_1,"Main Bazaar Road breathes easier tonight. Case 1: The Missing Pages is officially closed.","மெயின் பஜார் சாலை இன்று நிம்மதி பெருமூச்சு விடுகிறது. வழக்கு 1 வெற்றிகரமாக முடிந்தது."
+NEWS_TICKER_BANNER,VELANUR BREAKING NEWS,வேலனூர் முக்கிய செய்தி
+NEWS_ARRESTED_TAG,IN CUSTODY,கைது செய்யப்பட்டவர்
+NEWS_CHANNEL_FOOTER,Velanur Town Local Broadcast Desk,வேலனூர் உள்ளூர் செய்திப் பிரிவு
+C001_NEWS_TV_SHORT,Rice trader arrested in Kandasamy case,கந்தசாமி வழக்கில் அரிசி வியாபாரி கைது
+PROMPT_WATCH_NEWS,Watch Breaking News Report,முக்கிய செய்தி அறிக்கையைப் பார்
+PROMPT_TV_STANDBY,Velanur Local TV (Standby),வேலனூர் உள்ளூர் தொலைக்காட்சி
+TV_SCREEN_STANDBY,"VELANUR LOCAL TV\nStandby Loop",வேலனூர் தொலைக்காட்சி\nகாத்திருப்பு ஒளிபரப்பு
+TV_STANDBY_MSG,TV is currently running a calm Velanur local standby broadcast.,தொலைக்காட்சியில் தற்போது வழக்கமான உள்ளூர் நிகழ்ச்சி ஒளிபரப்பாகிறது.
+PROMPT_WARDROBE,Wardrobe Locker — Inspect Outfits,உடை அலமாரி — உடைகளைப் பார்
+WARDROBE_TITLE,Inspector Wardrobe,காவல் ஆய்வாளர் உடை அலமாரி
+WARDROBE_COSMETIC_NOTE,"Cosmetic uniforms only — outfits never change difficulty, clues, or suspect behavior.","வெறும் தோற்ற மாற்றம் மட்டுமே—உடைகள் ஆட்டத்தின் விதிகளையோ தடயங்களையோ மாற்றாது."
+WARDROBE_DEV_GRANT,Dev: Unlock All Test Outfits,டெவலப்பர்: சோதனை உடைகளைத் திற
+WARDROBE_EQUIPPED_STATUS,Equipped,அணிந்துள்ளது
+WARDROBE_OWNED_STATUS,Owned,உள்ளது
+WARDROBE_LOCKED_STATUS,Future Shop Item,எதிர்காலக் கடைப் பொருள்
+WARDROBE_BTN_EQUIP,Equip,அணி
+WARDROBE_BTN_EQUIPPED,Equipped,அணிந்துள்ளது
+WARDROBE_BTN_LOCKED,Locked,பூட்டப்பட்டது
+WARDROBE_EQUIPPED_MSG,Equipped uniform: %s,உடை மாற்றப்பட்டது: %s
+OUTFIT_DEFAULT_NAME,Standard TN Inspector Khaki,வழக்கமான காவல் காக்கி உடை
+OUTFIT_DEFAULT_DESC,Official Tamil Nadu Head Officer service uniform (always free).,அதிகாரப்பூர்வ தமிழக காவல் ஆய்வாளர் உடை (எப்போதும் இலவசம்).
+OUTFIT_KHAKI_FIELD_NAME,Velanur Field Khaki Variation,வேலனூர் களப்பணி காக்கி உடை
+OUTFIT_KHAKI_FIELD_DESC,Olive-khaki town patrol variation for field duty.,நகர ரோந்து மற்றும் கள விசாரணைக்கான மாற்று காக்கி உடை.
+OUTFIT_DETECTIVE_NAME,Night Coat Detective Style,இரவு விசாரணை சிறப்பு உடை
+OUTFIT_DETECTIVE_DESC,Crisp navy investigative coat test outfit.,சிறப்பு இரவு விசாரணைக்கான நீல கோட் உடை.
+LOC_BOUTIQUE,Velanur Boutique & Tailors,வேலனூர் புட்டிக் & தையலகம்
+LOC_C001_STORE,Sri Murugan Stores,ஸ்ரீ முருகன் ஸ்டோர்ஸ்
+LOC_C001_TEA_SHOP,Arul Tea Shop,அருள் டீ கடை
+LOC_C001_MEDICAL,Meena Medicals,மீனா மெடிக்கல்ஸ்
+LOC_C001_PETROL,Velanur Petrol Bunk,வேலனூர் பெட்ரோல் பங்க்
+LOC_HOUSE1,Kavitha House,கவிதா இல்லம்
+LOC_HOUSE2,Revathi House,ரேவதி இல்லம்
+PROMPT_BOUTIQUE,Enter Velanur Boutique (Outfit Shop),வேலனூர் புட்டிக் (உடைக் கடை) திற
+PROMPT_TIME_SKIP,Wait Bench — Advance Clock (+2 Hours),காத்திருப்பு இருக்கை — நேரத்தை நகர்த்து (+2 மணி)
+SPOT_NOTE_TIMESKIP,Station Bench (+2h),நிலைய இருக்கை (+2 மணி)
+TIME_SKIPPED_FMT,Clock advanced cleanly to %s.,நேரம் %sக்கு மாற்றப்பட்டது.
+HUD_CLOCK_FMT,Day %d | %s,நாள் %d | %s
+SETTINGS_MUSIC,Music Volume,இசை ஒலி அளவு
+SETTINGS_SFX,SFX Volume,ஒலி விளைவுகள்
+SETTINGS_VOICE,Voice Volume,குரல் ஒலி அளவு
+SETTINGS_QUALITY,Graphics Preset (Mobile Battery),கிராபிக்ஸ் தரம் (பேட்டரி சேமிப்பு)
+SETTINGS_QUALITY_LOW,Low (Battery Saver),குறைவு (பேட்டரி சேமிப்பு)
+SETTINGS_QUALITY_MED,Medium (Balanced),நடுத்தரம் (சமநிலை)
+CREDITS_BTN,Asset Credits & Open Licenses,சொத்து நன்றிகள் மற்றும் உரிமங்கள்
+CREDITS_BODY,"THE LAST CLUE — Built with Godot 4.7.2.\nAll external assets must be CC0 or CC-BY 4.0 (Kenney, Quaternius, Poly Pizza, OpenGameArt, Freesound — see ASSET_CREDITS.md). Zero unlicensed or GPL assets.","THE LAST CLUE — Godot 4.7.2 மூலம் உருவாக்கப்பட்டது.\nஅனைத்து வெளிப்புற சொத்துகளும் CC0 அல்லது CC-BY 4.0 உரிமம் கொண்டவை (ASSET_CREDITS.md பார்க்கவும்)."
+UI_CANCEL,Cancel,ரத்து செய்
+TXN_BUY_OUTFIT,Bought Boutique Outfit,புட்டிக் உடை வாங்கியது
+TXN_DEV_GRANT,Developer Test Coin Grant,டெவலப்பர் சோதனை நாணயங்கள்
+RT_RESTING_HOME,Resting indoors at home.,வீட்டிற்குள் ஓய்வில் உள்ளார்.
+RT_SHOP_COUNTER,Tending shop counter.,கடையில் வியாபாரத்தில் உள்ளார்.
+SHOP_TAB_SHOP,Boutique Shop (12),உடைக் கடை (12)
+SHOP_TAB_OWNED,My Wardrobe,என் அலமாரி
+SHOP_COINS_LABEL,Coins,நாணயங்கள்
+SHOP_COINS_SHORT,Coins,நாணயம்
+SHOP_BTN_BUY_SHORT,Buy %d,வாங்கு %d
+SHOP_BTN_BUY_PRICE,Buy Outfit (%d Coins),உடை வாங்கு (%d நாணயம்)
+SHOP_NO_MATCHING_OUTFITS,No outfits match this category yet.,இந்தப் பிரிவில் உடைகள் இல்லை.
+SHOP_CONFIRM_TITLE,Confirm Outfit Purchase,உடை கொள்முதல் உறுதிப்படுத்தல்
+SHOP_CONFIRM_BODY,"Purchase %s for %d Coins?\nCurrent Balance: %d -> After Purchase: %d Coins\n(Cosmetic only — no gameplay bonus)",%s உடையை %d நாணயங்களுக்கு வாங்கவா?\nதற்போதைய இருப்பு: %d -> மீதம்: %d நாணயங்கள்\n(தோற்ற மாற்றம் மட்டுமே)
+SHOP_CONFIRM_BTN,Confirm Purchase,உறுதி செய்து வாங்கு
+SHOP_NOT_ENOUGH_COINS,Need %d Coins to buy this outfit (You have %d Coins).,இந்த உடைக்கு %d நாணயங்கள் தேவை (உங்களிடம் %d உள்ளது).
+SHOP_ALREADY_OWNED,Outfit is already owned.,இந்த உடை ஏற்கனவே உங்களிடம் உள்ளது.
+SHOP_PURCHASED_MSG,Purchased & equipped: %s!,வாங்கி அணியப்பட்டது: %s!
+SHOP_CAT_ALL,All,அனைத்தும்
+SHOP_CAT_DEFAULT_POLICE_UNIFORM,Service Uniform,காவல் சீருடை
+SHOP_CAT_UNIFORM_VARIATION,Field Uniforms,களச் சீருடை
+SHOP_CAT_FORMAL_UNIFORM,Ceremonial,விழாச் சீருடை
+SHOP_CAT_CASUAL,Town Casual,சாதாரண உடை
+SHOP_CAT_JACKET,Jackets,மேலங்கி
+SHOP_CAT_INVESTIGATION_CLOTHING,Investigation,துப்பறியும் உடை
+SHOP_CAT_SPECIAL_DETECTIVE,Special Detective,சிறப்பு ஆய்வாளர்
+SHOP_CAT_RARE,Rare Style,அரிய வகை
+SHOP_CAT_LEGENDARY,Legendary,சிறப்பு பெருமை
+SHOP_RARITY_COMMON,Common,சாதாரணம்
+SHOP_RARITY_UNCOMMON,Uncommon,சிறப்பு
+SHOP_RARITY_RARE,Rare,அரிதானது
+SHOP_RARITY_LEGENDARY,Legendary,உச்ச சிறப்பு
+OUTFIT_BAZAAR_LINEN_NAME,Velanur Bazaar Linen Shirt,வேலனூர் பஜார் கைத்தறி சட்டை
+OUTFIT_BAZAAR_LINEN_DESC,Breathable cotton shirt suited for sunny Velanur street inquiries.,வெயில் நேர நகர விசாரணைக்கு ஏற்ற லேசான பருத்தி உடை.
+OUTFIT_TEMPLE_VESHTI_NAME,Temple Visit White Veshti,கோவில் வெண் வேட்டி சட்டை
+OUTFIT_TEMPLE_VESHTI_DESC,Traditional crisp white Tamil veshti and formal cotton shirt.,பாரம்பரிய வெள்ளை வேட்டி மற்றும் சட்டை.
+OUTFIT_HIGHWAY_PATROL_NAME,Highway Blue Patrol Duty,நெடுஞ்சாலை நீல ரோந்து உடை
+OUTFIT_HIGHWAY_PATROL_DESC,High-contrast coastal highway patrol uniform for long rides.,நீண்ட இருசக்கர ரோந்து பயணத்திற்கான நீலச் சீருடை.
+OUTFIT_CEREMONIAL_WHITES_NAME,District Parade Whites,மாவட்ட அணிவகுப்பு வெண் சீருடை
+OUTFIT_CEREMONIAL_WHITES_DESC,Ceremonial inspection whites reserved for formal briefings.,அதிகாரப்பூர்வ அணிவகுப்பு மற்றும் மரியாதை நிகழ்வுக்கான உடை.
+OUTFIT_MONSOON_JACKET_NAME,Monsoon Rainproof Jacket,மழைக்கால மஞ்சள் மேலங்கி
+OUTFIT_MONSOON_JACKET_DESC,Bright ochre weatherproof jacket built for Tamil Nadu coastal rains.,மழை மற்றும் மாலைப் பணிக்கான நீர்ப்புகா மேலங்கி.
+OUTFIT_FORENSIC_VEST_NAME,Velanur Forensic Utility Vest,தடயவியல் பயன்பாட்டு அங்கி
+OUTFIT_FORENSIC_VEST_DESC,Multi-pocket field vest styled for crime-scene documentation.,சம்பவ இட ஆய்வுக்கு ஏற்ற பைகள் கொண்ட உடை.
+OUTFIT_UNDERCOVER_NAME,Main Bazaar Plainclothes,பஜார் மாறுவேட சாதாரண உடை
+OUTFIT_UNDERCOVER_DESC,Low-profile maroon shirt blended for quiet market observation.,சந்தையில் சாதாரணமாகக் கண்காணிக்க ஏற்ற மெரூன் உடை.
+OUTFIT_VINTAGE_MADRAS_NAME,Vintage Madras Inspector,பழைய மெட்ராஸ் ஆய்வாளர் உடை
+OUTFIT_VINTAGE_MADRAS_DESC,Classic heritage Madras detective cut with burgundy ribbon trim.,பாரம்பரிய மெட்ராஸ் துப்பறியும் பாணி உடை.
+OUTFIT_CHIEF_GOLD_NAME,Velanur Chief Gold-Trim Regalia,வேலனூர் தலைமைத் தங்கப் பட்டியல் சீருடை
+OUTFIT_CHIEF_GOLD_DESC,Prestigious navy command uniform accented with gold braid.,தலைமை ஆய்வாளருக்கான தங்கப் பட்டியல் அலங்காரச் சீருடை.
+FAIL_BTN_AD_OFFLINE,Ad Unavailable Offline,இணையம் இல்லாததால் விளம்பரம் இல்லை
+AD_PRIVACY_PREVIEW_MSG,Ad privacy options active on Android with AdMob UMP consent.,விளம்பர தனியுரிமை விருப்பங்கள் Android UMP ஒப்புதலுடன் இயங்கும்.
+SETTINGS_AD_PRIVACY,Ad Privacy Options,விளம்பர தனியுரிமை விருப்பங்கள்
+SETTINGS_REPORT_PROBLEM,Report a Problem,சிக்கலைப் புகாரளி
+SETTINGS_REPORT_OPENED,Opened email draft for bug feedback (no tracking sent automatically).,புகார் மின்னஞ்சல் வரைவு திறக்கப்பட்டது (தானியங்கி தரவு அனுப்பப்படாது).
+MENU_CAMPAIGN_LEVELS_TITLE,"Campaign Levels (1–10 Playable | 11–50 Upcoming)",வழக்கு நிலைகள் (1–10 விளையாடலாம் | 11–50 விரைவில்)
+CASE_COMING_SOON_TITLE,Upcoming Mystery (Level %d),விரைவில் வரும் வழக்கு (நிலை %d)
+CASE_COMING_SOON_BADGE,Coming Soon (Future Update),விரைவில் வரும் (அடுத்த பதிப்பு)
+CASE_BTN_SOON,Coming Soon,விரைவில்
+CASE_STATUS_LOCKED,Locked,பூட்டப்பட்டது
+CASE_STATUS_ACTIVE,Active,நடப்பில்
+CASE_BTN_PLAY,Play Case,விளையாடு
+CASE_BTN_REPLAY,Replay,மீண்டும் ஆடு
+CASE_LOADED_FMT,Case started: %s,வழக்கு தொடங்கியது: %s
+NB_TAB_MATRIX,Case Board,வழக்குப் பலகை
+NB_MATRIX_UNVERIFIED,Unverified (Gather More Clues),உறுதிப்படுத்தப்படவில்லை (மேலும் தடயம் சேகரி)
+LOC_WEDDING_HALL,Sri Vinayaga Kalyana Mandapam,ஸ்ரீ விநாயகர் கல்யாண மண்டபம்
+LOC_TUITION_CENTRE,Sri Vidya Tuition Centre,ஸ்ரீ வித்யா டியூஷன் சென்டர்
+LOC_POST_OFFICE_HOUSE,Post Office Street House,தபால் நிலைய தெரு இல்லம்
+LOC_CINEMA_HALL,Annamalai Theatre,அண்ணாமலை திரையரங்கம்
+LOC_SUB_REGISTRAR,Sub-Registrar & Temple Office,சார்-பதிவாளர் & கோவில் அலுவலகம்
+LOC_RIVER_BRIDGE,Maruthaiyaru Bridge & Brick Kiln,மருதையாறு பாலம் & செங்கல் சூளை
+LOC_KANNAN_NAGAR,Kannan Nagar Apartments,கண்ணன் நகர் அடுக்குமாடி குடியிருப்பு
+ROLE_DOCTOR,Mortuary Doctor,பிரேதப் பரிசோதனை மருத்துவர்
+ROLE_WITNESS,Town Witness,நகர சாட்சி
+ROLE_COMPLAINANT,Complainant,புகார்தாரர்

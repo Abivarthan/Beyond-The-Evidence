@@ -1,0 +1,29 @@
+{
+    "npc_id":  "ilango",
+    "name_key":  "C007_SUS_ILANGO",
+    "role_key":  "C007_ROLE_ILANGO",
+    "greeting_key":  "C007_DLG_ILANGO_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_il",
+                          "category":  "whereabouts",
+                          "question_key":  "C007_Q_ILANGO_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C007_A_ILANGO_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_ilango_after_break"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

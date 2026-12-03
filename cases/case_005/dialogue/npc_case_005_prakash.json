@@ -1,0 +1,37 @@
+{
+    "npc_id":  "prakash",
+    "name_key":  "C005_SUS_PRAKASH",
+    "role_key":  "C005_ROLE_PRAKASH",
+    "greeting_key":  "C005_DLG_PRAKASH_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_pills",
+                          "category":  "evidence",
+                          "question_key":  "C005_Q_PRAKASH_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C005_A_PRAKASH_1_1",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_prakash_pills_post"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c504":  {
+                                            "answer_key":  "C005_EVR_PRAKASH_C504",
+                                            "answer_type":  "evasive"
+                                        },
+                               "c505":  {
+                                            "answer_key":  "C005_EVR_PRAKASH_C505",
+                                            "answer_type":  "evasive"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

@@ -1,0 +1,50 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://town/tv_screen.gd" id="1_tv_script"]
+[ext_resource type="FontFile" path="res://UI/tamil_fallback_font.tres" id="2_font"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tv"]
+size = Vector3(1.5, 1.0, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_frame"]
+size = Vector3(1.5, 1.0, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_screen"]
+size = Vector3(1.36, 0.84, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_area"]
+size = Vector3(2.8, 2.2, 2.8)
+
+[node name="TVScreen" type="StaticBody3D"]
+collision_layer = 1
+collision_mask = 0
+script = ExtResource("1_tv_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_tv")
+
+[node name="Frame" type="MeshInstance3D" parent="."]
+visibility_range_end = 70.0
+mesh = SubResource("BoxMesh_frame")
+
+[node name="ScreenFace" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
+visibility_range_end = 70.0
+mesh = SubResource("BoxMesh_screen")
+
+[node name="ScreenLabel" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.14)
+visibility_range_end = 40.0
+font = ExtResource("2_font")
+text = "VELANUR TV"
+font_size = 22
+outline_size = 5
+autowrap_mode = 3
+width = 300.0
+
+[node name="InteractArea" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractArea"]
+shape = SubResource("BoxShape3D_area")

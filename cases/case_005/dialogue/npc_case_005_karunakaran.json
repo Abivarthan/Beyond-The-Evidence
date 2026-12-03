@@ -1,0 +1,30 @@
+{
+    "npc_id":  "karunakaran",
+    "name_key":  "C005_WIT_KARUNAKARAN",
+    "role_key":  "C005_ROLE_KARUNAKARAN",
+    "greeting_key":  "C005_DLG_KARUNAKARAN_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_po",
+                          "category":  "evidence",
+                          "question_key":  "C005_Q_KARUNAKARAN_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C005_A_KARUNAKARAN_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_post_slips_sale",
+                                                "set_flag":  "unlocked_post_fraud"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

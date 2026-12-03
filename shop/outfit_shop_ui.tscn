@@ -1,0 +1,262 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://shop/outfit_shop_ui.gd" id="1_shop_script"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_preview"]
+sky_top_color = Color(0.24, 0.34, 0.48, 1)
+sky_horizon_color = Color(0.38, 0.46, 0.56, 1)
+ground_bottom_color = Color(0.14, 0.16, 0.2, 1)
+ground_horizon_color = Color(0.28, 0.32, 0.38, 1)
+
+[sub_resource type="Sky" id="Sky_preview"]
+sky_material = SubResource("ProceduralSkyMaterial_preview")
+
+[sub_resource type="Environment" id="Environment_preview"]
+background_mode = 2
+sky = SubResource("Sky_preview")
+ambient_light_source = 2
+ambient_light_color = Color(0.85, 0.85, 0.88, 1)
+ambient_light_energy = 0.75
+
+[sub_resource type="World3D" id="World3D_preview"]
+environment = SubResource("Environment_preview")
+
+[node name="OutfitShopUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_shop_script")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.04, 0.06, 0.1, 0.72)
+
+[node name="CenterBox" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="CenterBox"]
+custom_minimum_size = Vector2(980, 560)
+layout_mode = 2
+
+[node name="Margin" type="MarginContainer" parent="CenterBox/Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="CenterBox/Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HeaderRow" type="HBoxContainer" parent="CenterBox/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="CenterBox/Panel/Margin/VBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
+text = "VELANUR BOUTIQUE"
+
+[node name="CoinLabel" type="Label" parent="CenterBox/Panel/Margin/VBox/HeaderRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.88, 0.42, 1)
+theme_override_font_sizes/font_size = 18
+text = "Coins: 0"
+
+[node name="ShopTabButton" type="Button" parent="CenterBox/Panel/Margin/VBox/HeaderRow"]
+custom_minimum_size = Vector2(120, 42)
+layout_mode = 2
+text = "Shop"
+
+[node name="OwnedTabButton" type="Button" parent="CenterBox/Panel/Margin/VBox/HeaderRow"]
+custom_minimum_size = Vector2(120, 42)
+layout_mode = 2
+text = "Owned"
+
+[node name="CloseButton" type="Button" parent="CenterBox/Panel/Margin/VBox/HeaderRow"]
+custom_minimum_size = Vector2(96, 42)
+layout_mode = 2
+text = "Close"
+
+[node name="NoteLabel" type="Label" parent="CenterBox/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.86, 0.96, 1)
+text = "Outfits are cosmetic only."
+autowrap_mode = 3
+
+[node name="CategoryScroll" type="ScrollContainer" parent="CenterBox/Panel/Margin/VBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+vertical_scroll_mode = 0
+
+[node name="CategoryBox" type="HBoxContainer" parent="CenterBox/Panel/Margin/VBox/CategoryScroll"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ContentRow" type="HBoxContainer" parent="CenterBox/Panel/Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="ListScroll" type="ScrollContainer" parent="CenterBox/Panel/Margin/VBox/ContentRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="OutfitList" type="VBoxContainer" parent="CenterBox/Panel/Margin/VBox/ContentRow/ListScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="PreviewCard" type="PanelContainer" parent="CenterBox/Panel/Margin/VBox/ContentRow"]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+
+[node name="PreviewVBox" type="VBoxContainer" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PreviewViewportWrap" type="SubViewportContainer" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard/PreviewVBox"]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+stretch = true
+
+[node name="PreviewViewport" type="SubViewport" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard/PreviewVBox/PreviewViewportWrap"]
+own_world_3d = true
+world_3d = SubResource("World3D_preview")
+handle_input_locally = false
+msaa_3d = 0
+size = Vector2i(256, 256)
+render_target_update_mode = 0
+
+[node name="PreviewCamera" type="Camera3D" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard/PreviewVBox/PreviewViewportWrap/PreviewViewport"]
+transform = Transform3D(1, 0, 0, 0, 0.984808, 0.173648, 0, -0.173648, 0.984808, 0, 1.38, 2.55)
+fov = 38.0
+
+[node name="PreviewLight" type="DirectionalLight3D" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard/PreviewVBox/PreviewViewportWrap/PreviewViewport"]
+transform = Transform3D(0.866025, -0.25, 0.433013, 0, 0.866025, 0.5, -0.5, -0.433013, 0.75, 0, 3, 2)
+shadow_enabled = false
+
+[node name="PreviewRigRoot" type="Node3D" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard/PreviewVBox/PreviewViewportWrap/PreviewViewport"]
+
+[node name="PreviewNameLabel" type="Label" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard/PreviewVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Inspector Uniform"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PreviewMetaLabel" type="Label" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard/PreviewVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.88, 0.96, 1)
+text = "Uniform  |  Common"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PreviewDescLabel" type="Label" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard/PreviewVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Standard Tamil Nadu Inspector Uniform."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PreviewActionBtn" type="Button" parent="CenterBox/Panel/Margin/VBox/ContentRow/PreviewCard/PreviewVBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "Equip"
+
+[node name="DevBar" type="HBoxContainer" parent="CenterBox/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="DevCoinsBtn" type="Button" parent="CenterBox/Panel/Margin/VBox/DevBar"]
+custom_minimum_size = Vector2(140, 38)
+layout_mode = 2
+text = "+1000 Coins"
+
+[node name="DevGrantBtn" type="Button" parent="CenterBox/Panel/Margin/VBox/DevBar"]
+custom_minimum_size = Vector2(180, 38)
+layout_mode = 2
+text = "Dev Unlock All"
+
+[node name="DevCrashBtn" type="Button" parent="CenterBox/Panel/Margin/VBox/DevBar"]
+custom_minimum_size = Vector2(160, 38)
+layout_mode = 2
+text = "SimCrash: OFF"
+
+[node name="ConfirmOverlay" type="Control" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ConfirmDim" type="ColorRect" parent="ConfirmOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.65)
+
+[node name="Center" type="CenterContainer" parent="ConfirmOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ConfirmPanel" type="PanelContainer" parent="ConfirmOverlay/Center"]
+custom_minimum_size = Vector2(440, 220)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="ConfirmOverlay/Center/ConfirmPanel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ConfirmTitle" type="Label" parent="ConfirmOverlay/Center/ConfirmPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Confirm Purchase"
+horizontal_alignment = 1
+
+[node name="ConfirmBody" type="Label" parent="ConfirmOverlay/Center/ConfirmPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Buy Outfit?"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="BtnRow" type="HBoxContainer" parent="ConfirmOverlay/Center/ConfirmPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="ConfirmBuyBtn" type="Button" parent="ConfirmOverlay/Center/ConfirmPanel/VBox/BtnRow"]
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+text = "Confirm"
+
+[node name="ConfirmCancelBtn" type="Button" parent="ConfirmOverlay/Center/ConfirmPanel/VBox/BtnRow"]
+custom_minimum_size = Vector2(130, 46)
+layout_mode = 2
+text = "Cancel"

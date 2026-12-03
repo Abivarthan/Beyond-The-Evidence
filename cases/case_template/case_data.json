@@ -1,0 +1,174 @@
+{
+  "_comment_schema": "Keep schema_version at 1 unless upgrading CaseLoader.",
+  "schema_version": 1,
+  "case_id": "case_XXX",
+  "level_number": 1,
+  "title_key": "CXXX_TITLE",
+  "difficulty_tier": 1,
+  "_comment_category": "Examples: individual_murder, family_secret, financial_dispute, missing_person",
+  "category": "individual_murder",
+  "initial_description_key": "CXXX_INITIAL_DESC",
+  "_comment_location": "Must match an ID in LocationManager (e.g., market_street, crime_scene_warehouse, crime_scene_farmhouse).",
+  "crime_location_id": "market_street",
+  "crime_scene_area": {
+    "position": [0.0, 0.0, 0.0]
+  },
+  "initial_flags": [],
+  "victim": {
+    "id": "victim_xxx",
+    "name_key": "CXXX_VICTIM_NAME",
+    "age": 40,
+    "occupation_key": "CXXX_VICTIM_OCC",
+    "last_known_location_id": "market_street",
+    "relationships_key": "CXXX_VICTIM_REL",
+    "visible_cause_of_death_key": "CXXX_VICTIM_COD",
+    "estimated_time_of_death": "21:30"
+  },
+  "complaint": {
+    "complainant_npc_id": "murugan",
+    "complaint_text_key": "CXXX_COMPLAINT_TEXT",
+    "arrival_condition": "case_start",
+    "dialogue_file": "dialogue/npc_template.json"
+  },
+  "_comment_suspects": "3 to 5 suspects. Never store killer_id or is_guilty here!",
+  "suspects": [
+    {
+      "id": "suspect_1",
+      "name_key": "CXXX_SUS_1_NAME",
+      "personality_key": "CXXX_SUS_1_PERS",
+      "relationship_key": "CXXX_SUS_1_REL",
+      "claimed_alibi_key": "CXXX_SUS_1_ALIBI",
+      "secrets_key": "CXXX_SUS_1_SECRET",
+      "routine_key": "CXXX_SUS_1_ROUTINE",
+      "home_location_id": "residential_district",
+      "location_id": "LOC_MARKET",
+      "spawn_mode": "spawn",
+      "spawn_position": [0.0, 0.0, 0.0],
+      "spawn_yaw_deg": 0.0,
+      "shirt_color": [0.7, 0.4, 0.3],
+      "dialogue_file": "dialogue/npc_template.json"
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "witness_1",
+      "name_key": "CXXX_WIT_1_NAME",
+      "personality_key": "CXXX_WIT_1_PERS",
+      "relationship_key": "CXXX_WIT_1_REL",
+      "claimed_alibi_key": "CXXX_WIT_1_ALIBI",
+      "secrets_key": "CXXX_WIT_1_SECRET",
+      "routine_key": "CXXX_WIT_1_ROUTINE",
+      "true_observation_key": "CXXX_WIT_1_SAW",
+      "home_location_id": "bus_stand",
+      "location_id": "LOC_BUS_STAND",
+      "spawn_mode": "spawn",
+      "spawn_position": [5.0, 0.0, 5.0],
+      "spawn_yaw_deg": 0.0,
+      "shirt_color": [0.3, 0.6, 0.8],
+      "dialogue_file": "dialogue/npc_template.json"
+    }
+  ],
+  "_comment_evidence_types": "Valid types: blood, fingerprint, footprint, weapon, phone, document, broken_object, personal_belonging, medical, financial, vehicle, cctv, statement",
+  "_comment_discovery_methods": "Valid discovery_method: crime_scene_inspect, container_search, town_inspect, cctv_review, dialogue_reward, npc_statement. Optional hidden clues can set hidden_until_flag: true + required_flag + relevance='optional'.",
+  "evidence": [
+    {
+      "id": "clue_1",
+      "name_key": "CXXX_CLUE_1_NAME",
+      "description_key": "CXXX_CLUE_1_DESC",
+      "type": "document",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [1.0, 0.35, 1.0],
+      "hidden_until_flag": false,
+      "relevance": "required",
+      "linked_suspects": ["suspect_1"],
+      "linked_timeline_events": ["tl_1"],
+      "required_flag": "",
+      "sets_flag": "found_clue_1"
+    }
+  ],
+  "_comment_cctv_quality": "Valid quality values: useful, incomplete, missing, wrong_timestamp, misleading",
+  "cctv_cameras": [
+    {
+      "id": "cctv_1",
+      "name_key": "CXXX_CCTV_1_NAME",
+      "location_id": "bus_stand",
+      "owner_npc_id": "witness_1",
+      "time_range": "21:00 - 22:00",
+      "observation_key": "CXXX_CCTV_1_OBS",
+      "quality": "useful",
+      "unlock_flag": "",
+      "entries": [
+        {
+          "id": "cam1_2130",
+          "time": "21:30",
+          "still_icon_type": "figure",
+          "quality": "useful",
+          "observation_key": "CXXX_CCTV_1_OBS",
+          "bookmark_clue_id": ""
+        }
+      ]
+    }
+  ],
+  "motives": [
+    {
+      "id": "motive_1",
+      "suspect_id": "suspect_1",
+      "label_key": "CXXX_MOTIVE_1"
+    }
+  ],
+  "accusation_methods": [
+    {
+      "id": "method_1",
+      "label_key": "CXXX_METHOD_1"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl_1",
+      "time": "21:30",
+      "description_key": "CXXX_TL_1",
+      "actor_id": "suspect_1",
+      "supporting_evidence": ["clue_1"]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "contra_1",
+      "title_key": "CXXX_CONTRA_1_TITLE",
+      "description_key": "CXXX_CONTRA_1_DESC",
+      "claim_a_key": "CXXX_SUS_1_ALIBI",
+      "evidence_b_key": "CXXX_CLUE_1_DESC",
+      "required_clues": ["clue_1"],
+      "required_statements": ["stmt_1"],
+      "required_flags": []
+    }
+  ],
+  "evidence_connections": [
+    {
+      "id": "conn_1",
+      "clue_ids": ["clue_1"],
+      "note_key": "CXXX_CONN_1"
+    }
+  ],
+  "location_unlocks": [
+    {
+      "location_id": "market_street",
+      "initial_unlocked": true,
+      "unlock_flag": ""
+    }
+  ],
+  "accusation_requirements": {
+    "required_fields": ["suspect", "motive", "evidence", "method"],
+    "minimum_evidence_count": 2
+  },
+  "hints": [
+    "CXXX_HINT_1",
+    "CXXX_HINT_2"
+  ],
+  "ending": {
+    "ending_text_key": "CXXX_ENDING_TEXT",
+    "arrest_sequence_id": "arrest_standard_walk",
+    "news_report_key": "CXXX_NEWS_TEXT"
+  }
+}

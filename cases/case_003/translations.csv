@@ -1,0 +1,125 @@
+keys,en,ta
+C003_A_DIVYA_1_1,"Kuppusamy argued with him briefly before I got in, so Anbu was definitely alive at 10:14 PM!",குப்புசாமி 10:10க்கு பேசிவிட்டுச் சென்றார்; 10:14க்கு அன்பு உயிரோடு இருந்தார்!
+C003_A_GOPALAKRISHNAN_1_1,Oh! We keep our station clocks 12 minutes fast so passengers don't miss trains—the DVR uses that same fast clock!,பயணிகள் ரயிலைத் தவறவிடக் கூடாது என்பதற்காக நிலைய கடிகாரத்தை 12 நிமிடம் முன்கூட்டி வைத்திருப்போம்!
+C003_A_KUPPUSAMY_1_1,"Okay, I yelled at him at 10:10 PM real time—then I walked to the platform tea stall and paid Rs. 15 by UPI at 10:19 PM! Ask Divya, Anbu drove her at 10:14!","உண்மையில் 10:10க்கு மட்டும் வாக்குவாதம் செய்தேன்! 10:19க்கு டீ கடையில் UPI கட்டினேன்—அப்போது என் நேரம் 10:19, கேமராவில் 10:31 எனத் தவறாகக் காட்டுகிறது!"
+C003_A_KUPPUSAMY_1_2,"No Sir, I never went near his auto at the corner.","இல்லை ஐயா, அவர் ஆட்டோ பக்கமே போகவில்லை."
+C003_A_LALITHA_1_1,Check his dashboard diary and phone UPI payments!,அவரது ஆட்டோ டைரியையும் UPI பதிவையும் பாருங்கள்!
+C003_A_MANI_1_1,Behind the parcel office on a break—the parcel camera recorded me the whole time.,பார்சல் அலுவலகத்தின் பின்புறம் இருந்தேன்; அங்கு கேமரா உள்ளது.
+C003_A_RAMALINGAM_1_1,He found a gold stud stamped with our Selliamman vel mark inside his auto and promised to bring it at dawn—then the line went dead at 10:17!,ஆட்டோவில் அம்மன் வேல் முத்திரை பதித்த தங்க மூக்குத்தி கிடைத்தது என்றார்; 10:17க்கு போன் துண்டிக்கப்பட்டது!
+C003_A_THANGAVEL_1_1,The temple pieces are gold-plated brass fakes! Meanwhile Venkatesan left red jeweller's rouge stains matching his polishing cloth!,அவை அனைத்தும் தங்க முலாம் பூசிய பித்தளைப் போலிகள்! சிவப்பு நகைப் பொடி வெங்கடேசன் வேட்டியிலும் உள்ளது!
+C003_A_VENKATESAN_1_1,I took the town bus and stayed asleep on the platform bench from 10:00 PM onward without moving a step!,நகரப் பேருந்தில் வந்து 10 மணி முதல் பெஞ்சை விட்டு எங்கும் நகரவில்லை!
+C003_C301_DESC,Tucked inside Anbu's dashboard shrine—real 22K gold stamped with the Selliamman Temple vel mark.,ஆட்டோ டேஷ்போர்டு சாமியில் இருந்த அசல் கோவில் வேல் முத்திரை தங்க மூக்குத்தி.
+C003_C301_NAME,Vel-Marked Gold Nose Stud,வேல் முத்திரை தங்க மூக்குத்தி
+C003_C302_DESC,Put back in the auto toolbox; grooves hold blood plus red jeweller's polishing rouge.,ஆட்டோ பெட்டியில் வைக்கப்பட்ட ஸ்பேனரில் சிவப்பு நகைப் பொடிக் கறை.
+C003_C302_NAME,Wheel Spanner with Red Jeweller's Rouge,ரத்தமும் சிவப்புப் பொடியும் படிந்த ஸ்பேனர்
+C003_C303_DESC,"Entry: '10:00 Venkatesan Achari, Temple St to Stn, Rs. 160'.","'10:00 வெங்கடேசன் ஆச்சாரி, கோவில் தெரு - நிலையம், 160' எனப் பதிவு."
+C003_C303_NAME,Anbu's Trip Diary (10:00 Venkatesan),அன்புவின் பயண டைரி (10:00 வெங்கடேசன்)
+C003_C304_DESC,Rs. 160 UPI from Venkatesan at 10:03 PM; Divya Rs. 40 UPI at 10:14; call to Ramalingam 10:15-10:17.,"10:03க்கு வெங்கடேசன் UPI, 10:14க்கு திவ்யா UPI, 10:15க்கு ராமலிங்கம் அழைப்பு."
+C003_C304_NAME,"Anbu's Phone (10:03 UPI, 10:14 Divya, 10:15 Call)",அன்புவின் போன் (UPI & 10:15 அழைப்பு)
+C003_C305_DESC,"Kuppusamy's phone UPI timestamp is 10:19 PM real time, yet station camera shows him paying at 10:31 PM—proving +12 min offset!",குப்புசாமி 10:19க்கு UPI கட்டியதை நிலைய கேமரா 10:31 எனக் காட்டுவது +12 நிமிடத் தவறை நிரூபிக்கிறது!
+C003_C305_NAME,Tea Stall 10:19 UPI vs 10:31 Camera Proof,10:19 தேநீர் UPI vs 10:31 கேமரா (+12 நிமிடம்)
+C003_C306_DESC,"Adjusted by -12 minutes, Venkatesan's camera absence falls cleanly at 10:18-10:32 PM—exact window of Anbu's death!",12 நிமிடத்தைக் கழித்தால் வெங்கடேசன் இல்லாத நேரம் 10:18-10:32 ஆகும்!
+C003_C306_NAME,Platform Bench CCTV Gap (10:30-10:44 Cam = 10:18-10:32 Real),பிளாட்பார பெஞ்ச் கேமரா இடைவெளி (10:18-10:32 உண்மை நேரம்)
+C003_C307_DESC,"Kuppusamy's argument at 10:22 station time was actually 10:10 PM, before Divya's 10:14 ride.",கேமரா 10:22 உண்மையில் 10:10 PM; அதன் பின் அன்பு உயிரோடு இருந்தார்.
+C003_C307_NAME,Parking CCTV (Kuppusamy 10:22 Cam = 10:10 Real),பார்க்கிங் கேமரா (குப்புசாமி 10:10 உண்மை நேரம்)
+C003_C308_DESC,Thangavel confirms the Selliamman jewellery set was secretly swapped with gold-plated brass copies.,அம்மன் நகைகள் பித்தளை போலிகளால் மாற்றப்பட்டதை உறுதிப்படுத்தும் அறிக்கை.
+C003_C308_NAME,Appraiser Report (Temple Gold Replaced by Brass),கோவில் நகைகள் பித்தளை போலிகள் என அறிக்கை
+C003_CAM_CAM_STATION_PARKING_NAME,Station Parking Corner CCTV (Fast Clock),பார்க்கிங் மூலை கேமரா
+C003_CAM_CAM_STATION_PARKING_OBS,Also uses station's +12 minute DVR clock.,+12 நிமிட நிலையக் கடிகாரப் பதிவு.
+C003_CAM_CAM_STATION_PARKING_PK1_OBS,Kuppusamy yells near Anbu's auto at 22:22 cam (= 22:10 real).,குப்புசாமி 22:22 கேமரா நேரத்தில் (= 22:10 உண்மை).
+C003_CAM_CAM_STATION_PLATFORM_NAME,Platform 1 Bench & Tea Stall CCTV (Fast Clock),நடைமேடை 1 & தேநீர் கடை கேமரா (வேகக் கடிகாரம்)
+C003_CAM_CAM_STATION_PLATFORM_OBS,Station clocks run 12 minutes ahead of phone/UPI real time!,நிலைய கேமரா உண்மை நேரத்தை விட 12 நிமிடம் முன் ஓடுகிறது!
+C003_CAM_CAM_STATION_PLATFORM_ST1_OBS,Venkatesan sits on bench (= 22:03 real time).,வெங்கடேசன் பெஞ்சில் அமர்கிறார் (= 22:03 உண்மை நேரம்).
+C003_CAM_CAM_STATION_PLATFORM_ST2_OBS,Venkatesan missing from bench 22:30-22:44 cam (= 22:18-22:32 real!). Bookmark!,22:30-22:44 கேமரா இடைவெளி (= 22:18-22:32 உண்மை!).
+C003_CAM_CAM_STATION_PLATFORM_ST3_OBS,Kuppusamy pays tea stall; UPI proves 22:19 real (+12m offset!). Bookmark!,குப்புசாமி டீ காசு: UPI 22:19 vs கேமரா 22:31!
+C003_CIN_ARR,"As the Chennai Mail arrives, Venkatesan is led away while the temple's gold returns safely.","ரயில் வர, கோவில் நகைகளுடன் வெங்கடேசன் கைது செய்யப்பட்டார்."
+C003_CIN_CONCL,Anbu's integrity saved the temple treasures even after his final fare.,அன்புவின் நேர்மை கோவில் நகைகளைக் காப்பாற்றியது.
+C003_CIN_CONF,"Open your canvas bag right here on Platform 1, Venkatesan Achari.",உங்கள் கேன்வாஸ் பையை இங்கே திறந்து காட்டுங்கள் வெங்கடேசன்.
+C003_CIN_DISC,A tiny vel-marked gold nose stud in the dashboard shrine—and a station clock kept deliberately fast...,"டேஷ்போர்டில் தங்கத் தோடும், 12 நிமிடம் முன்கூட்டி ஓடும் நிலையக் கடிகாரமும்!"
+C003_CIN_OPEN,My husband never returned! Why was he slumped inside his auto in the dark lot?,என் கணவர் வீடு திரும்பவில்லை! பார்க்கிங்கில் ஆட்டோவில் இறந்து கிடக்கிறார்!
+C003_COMPLAINT_TXT,Anbu didn't come home Tuesday night—Porter Mani found him dead in his auto at the station!,செவ்வாய் இரவு அன்பு வீடு திரும்பவில்லை; ரயில் நிலைய ஆட்டோவில் இறந்து கிடக்கிறார்!
+C003_CON_CON_VENK_BENCH_A,Claim: Never left bench,கூற்று: பெஞ்சை விட்டு நகரவில்லை
+C003_CON_CON_VENK_BENCH_B,Adjusted gap: 10:18-10:32 PM,திருத்தப்பட்ட இடைவெளி: 10:18-10:32
+C003_CON_CON_VENK_BENCH_D,"Once 12 minutes are subtracted, Venkatesan's missing CCTV window hits 10:18-10:32 PM exactly.",12 நிமிடம் கழித்தபின் 10:18-10:32 மரண நேரத்தில் அவர் பெஞ்சில் இல்லை.
+C003_CON_CON_VENK_BENCH_T,12-Min Fast Clock Exposes Bench Gap,12 நிமிட கடிகார மாற்றம் இடைவெளியைக் காட்டுகிறது
+C003_CON_CON_VENK_BUS_A,Claim: Came by bus,கூற்று: பேருந்தில் வந்தேன்
+C003_CON_CON_VENK_BUS_B,10:03 UPI Rs. 160 to Anbu,10:03 UPI: ரூ. 160
+C003_CON_CON_VENK_BUS_D,"Venkatesan denied riding Anbu's auto, yet trip diary & Rs. 160 UPI match him.",பயண டைரியும் UPI ரசீதும் வெங்கடேசன் ஆட்டோவில் வந்ததைக் காட்டுகின்றன.
+C003_CON_CON_VENK_BUS_T,"Took Anbu's Auto, Not Bus","பேருந்து அல்ல, அன்பு ஆட்டோ பயணம்"
+C003_CONN_CN_GOLD_SWAP,Real vel gold stud links Anbu to the swapped temple brass.,அசல் தோடும் கோவில் பித்தளை நகையும் இணைகின்றன.
+C003_CONN_CN_OFFSET,Tea-stall UPI proves the +12m camera offset exposing bench absence.,+12 நிமிட கேமரா பிழை வெங்கடேசனின் நேர இடைவெளியை வெளிப்படுத்துகிறது.
+C003_DLG_DIVYA_GREET,Anbu uncle dropped me outside the station at 10:14 PM sharp!,10:14க்கு அன்பு அண்ணன் என்னைச் சரியாக இறக்கிவிட்டார்!
+C003_DLG_GOPALAKRISHNAN_GREET,"Here are all platform & parking CCTV feeds, Inspector.",பிளாட்பாரம் மற்றும் பார்க்கிங் கேமரா பதிவுகள் இங்கே உள்ளன.
+C003_DLG_KUPPUSAMY_GREET,"We fought for front-spot passengers, Sir, nothing more!","சவாரிக்காக மட்டும் தான் சண்டை ஐயா, கொலை எல்லாம் இல்லை!"
+C003_DLG_LALITHA_GREET,I called Anbu at 10:26 PM—it rang and rang with no reply!,10:26க்கு போன் செய்தேன்—அவர் எடுக்கவே இல்லை!
+C003_DLG_MANI_GREET,"I was paying back slowly, Sir! I found his body while looking for him!",நான் கடனைத் திருப்பித் தந்து கொண்டிருந்தேன் ஐயா!
+C003_DLG_RAMALINGAM_GREET,"Anbu phoned me at 10:15 PM—before I could check the strongroom, he was gone!",10:15க்கு அன்பு போன் செய்தார்; உடனே கோவில் நகைகளைச் சோதிக்க வேண்டும்!
+C003_DLG_THANGAVEL_GREET,"I tested the Selliamman Temple ornaments—shocking news, Inspector!",கோவில் நகைகளைப் பரிசோதித்தேன்—அதிர்ச்சியான தகவல்!
+C003_DLG_VENKATESAN_GREET,"Om Selliamman... Why would anyone harm poor Anbu? Ask peacefully, Inspector.",அம்மன் துணை... ஏழை அன்புவை யார் கொன்றார்கள்? அமைதியாகக் கேளுங்கள்.
+C003_ENDING_TXT,"Before the 4:55 AM Chennai Mail pulls in, Venkatesan opens his canvas bag—the Amman's real gold gleams inside red cloth.",சென்னை மெயில் வருவதற்கு முன் சிவப்புத் துணியில் சுற்றிய கோவில் தங்க நகைகள் அவரது பையில் பிடிபட்டன.
+C003_EVR_KUPPUSAMY_C307,Wait—my UPI tea receipt says 10:19 PM! Why does the station camera stamp say 10:31 PM?!,நான் 10:19க்கு டீ காசு கட்டினேன்—நிலைய கேமரா ஏன் 10:31 எனக் காட்டுகிறது?!
+C003_EVR_RAMALINGAM_C301,That stud has the Selliamman vel mark! Ask jeweller Thangavel to check the temple ornaments immediately!,இது கோவில் வேல் முத்திரை நகை! உடனே நகைக்கடை தங்கவேலிடம் சோதனை செய்யுங்கள்!
+C003_EVR_VENKATESAN_C304,Oh! I forgot I rode Anbu's auto earlier at 10:00 and paid Rs. 160 UPI...,ஓ! 10 மணிக்கு அன்பு ஆட்டோவில் வந்ததை மறந்துவிட்டேன்...
+C003_EVR_VENKATESAN_C306,The station CCTV clearly shows me sitting through 10:15 to 10:30! Check the time!,10:15 முதல் 10:30 வரை நான் பெஞ்சில் இருப்பதாகக் கேமரா காட்டுகிறதே!
+C003_HINT_1,"Ask Station Master Gopalakrishnan about station clocks, then compare a real-time UPI receipt with CCTV time!","நிலைய அதிகாரி கோபாலகிருஷ்ணனிடம் கடிகாரத்தைப் பற்றிக் கேட்டு, UPI நேரத்தை கேமரா நேரத்துடன் ஒப்பிடுங்கள்."
+C003_HINT_2,"Check Anbu's trip diary, phone UPI log, and the gold stud tucked in the dashboard shrine.","அன்புவின் பயண டைரி, UPI பதிவு மற்றும் டேஷ்போர்டு தங்கத் தோடைப் பாருங்கள்."
+C003_HINT_3,Recalculate Venkatesan's 10:30-10:42 station CCTV bench gap using the 12-minute clock offset.,12 நிமிட நேர மாற்றத்தைக் கழித்து வெங்கடேசனின் பெஞ்ச் கேமரா இடைவெளியைச் சரிபாருங்கள்.
+C003_INIT_DESC,Auto driver Anbu found dead inside his auto in Velanur Railway Station's dark parking lot. Station CCTV clocks seem odd.,வேலனூர் ரயில் நிலையப் பார்க்கிங்கில் ஆட்டோ ஓட்டுநர் அன்பு சடலமாகக் கிடந்தார். நிலைய கேமரா நேரம் சந்தேகத்திற்குரியதாக உள்ளது.
+C003_MET_METHOD_BUS_HIT,Hit by passing bus in lot,பேருந்து மோதிய விபத்து
+C003_MET_METHOD_KNIFE_ATTACK,Knife attack over fare,கத்திக்குத்து
+C003_MET_METHOD_WHEEL_SPANNER,Wheel spanner blow while reclaiming gold stud,தங்க மூக்குத்தியை மீட்க ஸ்பேனரால் தாக்குதல்
+C003_MOT_MOTIVE_AUTO_SPOT_FEUD,Auto Stand Territory Feud,ஆட்டோ நிலைய இடப் போட்டி
+C003_MOT_MOTIVE_PORTER_LOAN,"Unpaid Rs. 20,000 Debt","ரூ. 20,000 கடன் தகராறு"
+C003_MOT_MOTIVE_TEMPLE_JEWELLERY_SWAP,Hide Temple Gold-to-Brass Theft,கோவில் தங்க நகை மோசடியை மறைக்க
+C003_NEWS_BODY,Velanur Police recovered the swapped Selliamman Temple gold ornaments after uncovering a 12-minute clock offset at the railway station.,ரயில் நிலைய கேமரா நேரப் பிழையைக் கண்டறிந்து கோவில் நகைகளைத் திருடிய பொற்கொல்லரைக் காவல்துறை கைது செய்தது.
+C003_NEWS_HEAD,Temple Goldsmith Arrested in Auto Driver's Murder; Jewellery Recovered,ஆட்டோ ஓட்டுநர் கொலை: கோவில் பொற்கொல்லர் கைது; அம்மன் நகைகள் மீட்பு
+C003_Q_DIVYA_1,Did anyone fight with him before you paid?,நீங்கள் பணம் கட்டும் முன் யார் சண்டை போட்டார்கள்?
+C003_Q_GOPALAKRISHNAN_1,Are your station CCTV clocks synced to real time?,நிலைய கேமரா நேரங்கள் சரியான நேரத்தில் உள்ளனவா?
+C003_Q_KUPPUSAMY_1,Did you walk near Anbu's auto that night?,அன்று இரவு அன்பு ஆட்டோ அருகே சென்றீர்களா?
+C003_Q_LALITHA_1,Did anyone hire him right before 10 PM?,10 மணிக்கு முன் யார் சவாரி சென்றார்கள்?
+C003_Q_MANI_1,Where were you between 10:15 and 10:30?,10:15 முதல் 10:30 வரை எங்கே இருந்தீர்கள்?
+C003_Q_RAMALINGAM_1,What did Anbu say at 10:15 PM?,10:15க்கு அன்பு என்ன சொன்னார்?
+C003_Q_THANGAVEL_1,Are the temple jewels real gold?,கோவில் நகைகள் அசல் தங்கமா?
+C003_Q_VENKATESAN_1,How did you reach the station and did you stay on the bench?,நிலையத்திற்கு எப்படி வந்தீர்கள்? பெஞ்சிலேயே இருந்தீர்களா?
+C003_ROLE_DIVYA,College Student (UPI Witness),மாணவி (UPI சாட்சி)
+C003_ROLE_GOPALAKRISHNAN,Station Master,ரயில் நிலைய அதிகாரி
+C003_ROLE_KUPPUSAMY,Rival Auto Driver,போட்டி ஆட்டோ ஓட்டுநர்
+C003_ROLE_LALITHA,Anbu's Wife (Complainant),அன்புவின் மனைவி (புகார்தாரர்)
+C003_ROLE_MANI,Station Porter,ரயில் நிலைய போர்ட்டர்
+C003_ROLE_RAMALINGAM,Temple Secretary,கோவில் செயலாளர்
+C003_ROLE_THANGAVEL,Gold Appraiser,தங்கப் பரிசோதகர்
+C003_ROLE_VENKATESAN,Temple Goldsmith,கோவில் பொற்கொல்லர்
+C003_SUS_KUPPUSAMY,Kuppusamy,குப்புசாமி
+C003_SUS_KUPPUSAMY_ALIBI,First denies approaching Anbu's auto; paid tea-stall UPI at 10:19 PM.,அன்பு ஆட்டோ அருகே செல்லவில்லை என்கிறார்; 10:19க்கு தேநீர் கடையில் UPI செலுத்தினார்.
+C003_SUS_KUPPUSAMY_PERS,Blunt and defensive about stand fights,நேரடியாகப் பேசும் முன்கோபக்காரர்
+C003_SUS_KUPPUSAMY_REL,Long feud over front auto-stand spot,முதல் ஆட்டோ இடத்திற்கான பழைய தகராறு
+C003_SUS_KUPPUSAMY_ROUT,Auto stand queue,ஆட்டோ நிலைய வரிசை
+C003_SUS_MANI,Porter Mani,சுமை தூக்குநர் மணி
+C003_SUS_MANI_ALIBI,Smoke break behind parcel office (confirmed by camera).,பார்சல் அலுவலகத்தின் பின் கேமரா பகுதியில் இருந்தார்.
+C003_SUS_MANI_PERS,"Nervous about his Rs. 20,000 debt",கடன் காரணமாகப் பதற்றமாக இருப்பவர்
+C003_SUS_MANI_REL,"Borrowed Rs. 20,000 from Anbu","அன்புவிடம் ரூ. 20,000 கடன் பெற்றவர்"
+C003_SUS_MANI_ROUT,Parcel counter,பார்சல் பகுதி
+C003_SUS_RAMALINGAM,Ramalingam,ராமலிங்கம்
+C003_SUS_RAMALINGAM_ALIBI,At home near Temple Street.,கோவில் தெரு வீட்டில் இருந்தார்.
+C003_SUS_RAMALINGAM_PERS,Protective of Selliamman Temple treasures,கோவில் நகைகள் மீது மிகுந்த அக்கறை கொண்டவர்
+C003_SUS_RAMALINGAM_REL,Received Anbu's sudden 10:15 PM phone call,அன்புவின் 10:15 இரவு அழைப்பைப் பெற்றவர்
+C003_SUS_RAMALINGAM_ROUT,Temple corridor,கோவில் பிரகாரம்
+C003_SUS_VENKATESAN,Venkatesan Achari,வெங்கடேசன் ஆச்சாரி
+C003_SUS_VENKATESAN_ALIBI,Says he came by bus and never left the platform bench since 10 PM.,பேருந்தில் வந்தேன்; 10 மணி முதல் பிளாட்பார பெஞ்சை விட்டு நகரவில்லை.
+C003_SUS_VENKATESAN_PERS,"Soft-spoken, devout, clutching a heavy canvas bag",பணிவான பக்தர் போல் தோன்றும் நகைத் தொழிலாளி
+C003_SUS_VENKATESAN_REL,Polished Selliamman Temple jewellery,செல்லியம்மன் கோவில் நகைகளைப் பராமரிப்பவர்
+C003_SUS_VENKATESAN_ROUT,Waiting by Platform 1 bench,நடைமேடை 1 பெஞ்ச்
+C003_TITLE,Case 3: The Auto Driver's Last Fare,வழக்கு 3: ஆட்டோ ஓட்டுநரின் கடைசி பயணம்
+C003_TL_TL_C3_FARE,Anbu drives Venkatesan to station (UPI 10:03). Gold stud drops on seat.,10:00க்கு வெங்கடேசன் சவாரி; 10:03 UPI; இருக்கையில் தோடு விழுந்தது.
+C003_TL_TL_C3_KUPPU,Kuppusamy argues (10:22 cam); Divya rides at 10:14.,10:10க்கு குப்புசாமி வாக்குவாதம்; 10:14க்கு திவ்யா பயணம்.
+C003_TL_TL_C3_MURDER,"Venkatesan leaves bench (10:18-10:32 real), strikes Anbu with spanner.",10:18-10:32க்குள் வெங்கடேசன் ஆட்டோவிற்கு வந்து தாக்கினார்.
+C003_TL_TL_C3_OFFSET,Kuppusamy pays tea stall UPI (proves +12m CCTV clock offset).,10:19 UPI நேரம் கேமரா தவறை நிரூபிக்கிறது.
+C003_TL_TL_C3_STUD,Anbu phones Ramalingam about the vel-marked gold stud.,வேல் முத்திரை தோடு குறித்து ராமலிங்கத்திற்கு அழைப்பு.
+C003_VICTIM_COD,Head trauma inside parked auto; toolbox spanner disturbed,ஆட்டோவிற்குள் தலையில் அடி; ஸ்பேனரில் ரத்தக் கறை
+C003_VICTIM_NAME,Anbazhagan (Anbu),அன்பழகன் (அன்பு)
+C003_VICTIM_OCC,Auto-Rickshaw Driver,ஆட்டோ ஓட்டுநர்
+C003_VICTIM_REL,Husband of Lalitha; prayed weekly at Selliamman Temple,லலிதாவின் கணவர்; செல்லியம்மன் கோவில் பக்தர்
+C003_WIT_DIVYA,Divya,திவ்யா
+C003_WIT_GOPALAKRISHNAN,Gopalakrishnan,கோபாலகிருஷ்ணன்
+C003_WIT_LALITHA,Lalitha,லலிதா
+C003_WIT_THANGAVEL,Jeweller Thangavel,நகைக்கடை தங்கவேல்

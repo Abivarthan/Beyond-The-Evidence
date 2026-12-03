@@ -1,0 +1,600 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_003",
+    "level_number":  3,
+    "title_key":  "C003_TITLE",
+    "difficulty_tier":  1,
+    "category":  "individual_murder",
+    "initial_description_key":  "C003_INIT_DESC",
+    "crime_location_id":  "railway_station",
+    "crime_scene_area":  {
+                             "position":  [
+                                              -88,
+                                              0,
+                                              42
+                                          ]
+                         },
+    "initial_flags":  [
+
+                      ],
+    "post_solve_flag":  "case_003_solved",
+    "hints":  [
+                  "C003_HINT_1",
+                  "C003_HINT_2",
+                  "C003_HINT_3"
+              ],
+    "victim":  {
+                   "id":  "victim_anbu",
+                   "name_key":  "C003_VICTIM_NAME",
+                   "age":  41,
+                   "occupation_key":  "C003_VICTIM_OCC",
+                   "last_known_location_id":  "railway_station",
+                   "relationships_key":  "C003_VICTIM_REL",
+                   "visible_cause_of_death_key":  "C003_VICTIM_COD",
+                   "estimated_time_of_death":  "22:15 - 22:25 (Real Time)"
+               },
+    "complaint":  {
+                      "complainant_npc_id":  "lalitha",
+                      "complaint_text_key":  "C003_COMPLAINT_TXT",
+                      "arrival_condition":  "case_start",
+                      "dialogue_file":  "dialogue/npc_case_003_lalitha.json"
+                  },
+    "suspects":  [
+                     {
+                         "id":  "venkatesan",
+                         "name_key":  "C003_SUS_VENKATESAN",
+                         "personality_key":  "C003_SUS_VENKATESAN_PERS",
+                         "relationship_key":  "C003_SUS_VENKATESAN_REL",
+                         "claimed_alibi_key":  "C003_SUS_VENKATESAN_ALIBI",
+                         "routine_key":  "C003_SUS_VENKATESAN_ROUT",
+                         "home_location_id":  "railway_station",
+                         "location_id":  "LOC_RAILWAY_STATION",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -84,
+                                                0,
+                                                48
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.86,
+                                             0.8,
+                                             0.56
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_003_venkatesan.json"
+                     },
+                     {
+                         "id":  "kuppusamy",
+                         "name_key":  "C003_SUS_KUPPUSAMY",
+                         "personality_key":  "C003_SUS_KUPPUSAMY_PERS",
+                         "relationship_key":  "C003_SUS_KUPPUSAMY_REL",
+                         "claimed_alibi_key":  "C003_SUS_KUPPUSAMY_ALIBI",
+                         "routine_key":  "C003_SUS_KUPPUSAMY_ROUT",
+                         "home_location_id":  "railway_station",
+                         "location_id":  "LOC_RAILWAY_STATION",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -94,
+                                                0,
+                                                38
+                                            ],
+                         "spawn_yaw_deg":  90,
+                         "shirt_color":  [
+                                             0.38,
+                                             0.56,
+                                             0.72
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_003_kuppusamy.json"
+                     },
+                     {
+                         "id":  "mani",
+                         "name_key":  "C003_SUS_MANI",
+                         "personality_key":  "C003_SUS_MANI_PERS",
+                         "relationship_key":  "C003_SUS_MANI_REL",
+                         "claimed_alibi_key":  "C003_SUS_MANI_ALIBI",
+                         "routine_key":  "C003_SUS_MANI_ROUT",
+                         "home_location_id":  "railway_station",
+                         "location_id":  "LOC_RAILWAY_STATION",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -80,
+                                                0,
+                                                46
+                                            ],
+                         "spawn_yaw_deg":  -90,
+                         "shirt_color":  [
+                                             0.76,
+                                             0.34,
+                                             0.28
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_003_mani.json"
+                     },
+                     {
+                         "id":  "ramalingam",
+                         "name_key":  "C003_SUS_RAMALINGAM",
+                         "personality_key":  "C003_SUS_RAMALINGAM_PERS",
+                         "relationship_key":  "C003_SUS_RAMALINGAM_REL",
+                         "claimed_alibi_key":  "C003_SUS_RAMALINGAM_ALIBI",
+                         "routine_key":  "C003_SUS_RAMALINGAM_ROUT",
+                         "home_location_id":  "railway_station",
+                         "location_id":  "LOC_TEMPLE",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -2,
+                                                0,
+                                                -76
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.92,
+                                             0.88,
+                                             0.72
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_003_ramalingam.json"
+                     }
+                 ],
+    "witnesses":  [
+                      {
+                          "id":  "lalitha",
+                          "name_key":  "C003_WIT_LALITHA",
+                          "role_key":  "C003_ROLE_LALITHA",
+                          "location_id":  "LOC_POLICE_STATION",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -18.5,
+                                                 0,
+                                                 -14.5
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.72,
+                                              0.42,
+                                              0.56
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_003_lalitha.json"
+                      },
+                      {
+                          "id":  "gopalakrishnan",
+                          "name_key":  "C003_WIT_GOPALAKRISHNAN",
+                          "role_key":  "C003_ROLE_GOPALAKRISHNAN",
+                          "location_id":  "LOC_RAILWAY_STATION",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -91,
+                                                 0,
+                                                 48
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.9,
+                                              0.9,
+                                              0.94
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_003_gopalakrishnan.json"
+                      },
+                      {
+                          "id":  "divya",
+                          "name_key":  "C003_WIT_DIVYA",
+                          "role_key":  "C003_ROLE_DIVYA",
+                          "location_id":  "LOC_BUS_STAND",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -66,
+                                                 0,
+                                                 14
+                                             ],
+                          "spawn_yaw_deg":  180,
+                          "shirt_color":  [
+                                              0.62,
+                                              0.78,
+                                              0.92
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_003_divya.json"
+                      },
+                      {
+                          "id":  "thangavel",
+                          "name_key":  "C003_WIT_THANGAVEL",
+                          "role_key":  "C003_ROLE_THANGAVEL",
+                          "location_id":  "LOC_MARKET",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 26,
+                                                 0,
+                                                 44
+                                             ],
+                          "spawn_yaw_deg":  180,
+                          "shirt_color":  [
+                                              0.85,
+                                              0.68,
+                                              0.25
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_003_thangavel.json"
+                      }
+                  ],
+    "other_npcs":  [
+
+                   ],
+    "evidence":  [
+                     {
+                         "id":  "c301",
+                         "name_key":  "C003_C301_NAME",
+                         "description_key":  "C003_C301_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "railway_station",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "venkatesan"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c3_stud"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -88,
+                                                0.4,
+                                                42
+                                            ]
+                     },
+                     {
+                         "id":  "c302",
+                         "name_key":  "C003_C302_NAME",
+                         "description_key":  "C003_C302_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "railway_station",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "optional",
+                         "linked_suspects":  [
+                                                 "venkatesan"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c3_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -89.2,
+                                                0.3,
+                                                41.2
+                                            ]
+                     },
+                     {
+                         "id":  "c303",
+                         "name_key":  "C003_C303_NAME",
+                         "description_key":  "C003_C303_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "railway_station",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "venkatesan"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c3_fare"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -87.2,
+                                                0.4,
+                                                42.8
+                                            ]
+                     },
+                     {
+                         "id":  "c304",
+                         "name_key":  "C003_C304_NAME",
+                         "description_key":  "C003_C304_DESC",
+                         "type":  "digital",
+                         "discovery_location_id":  "railway_station",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "venkatesan"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c3_fare",
+                                                        "tl_c3_stud"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -86.5,
+                                                0.4,
+                                                41.5
+                                            ]
+                     },
+                     {
+                         "id":  "c305",
+                         "name_key":  "C003_C305_NAME",
+                         "description_key":  "C003_C305_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "railway_station",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "venkatesan",
+                                                 "kuppusamy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c3_offset"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "proved_clock_offset"
+                     },
+                     {
+                         "id":  "c306",
+                         "name_key":  "C003_C306_NAME",
+                         "description_key":  "C003_C306_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "railway_station",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "venkatesan"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c3_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  ""
+                     },
+                     {
+                         "id":  "c307",
+                         "name_key":  "C003_C307_NAME",
+                         "description_key":  "C003_C307_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "railway_station",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "optional",
+                         "linked_suspects":  [
+                                                 "kuppusamy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c3_kuppu"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "found_c307"
+                     },
+                     {
+                         "id":  "c308",
+                         "name_key":  "C003_C308_NAME",
+                         "description_key":  "C003_C308_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "market_street",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "venkatesan"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c3_fare"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "verified_brass_fakes"
+                     }
+                 ],
+    "cctv_cameras":  [
+                         {
+                             "id":  "cam_station_platform",
+                             "name_key":  "C003_CAM_CAM_STATION_PLATFORM_NAME",
+                             "location_id":  "railway_station",
+                             "owner_npc_id":  "gopalakrishnan",
+                             "time_range":  "22:00 - 23:00",
+                             "observation_key":  "C003_CAM_CAM_STATION_PLATFORM_OBS",
+                             "summary_key":  "C003_CAM_CAM_STATION_PLATFORM_OBS",
+                             "note_key":  "C003_CAM_CAM_STATION_PLATFORM_OBS",
+                             "quality":  "wrong_timestamp",
+                             "unlock_flag":  "",
+                             "entries":  [
+                                             {
+                                                 "id":  "st1",
+                                                 "time":  "22:15 (Cam)",
+                                                 "still_icon_type":  "person",
+                                                 "quality":  "wrong_timestamp",
+                                                 "observation_key":  "C003_CAM_CAM_STATION_PLATFORM_ST1_OBS"
+                                             },
+                                             {
+                                                 "id":  "st2",
+                                                 "time":  "22:30-22:44 (Gap)",
+                                                 "still_icon_type":  "alert",
+                                                 "quality":  "incomplete",
+                                                 "observation_key":  "C003_CAM_CAM_STATION_PLATFORM_ST2_OBS",
+                                                 "bookmark_clue_id":  "c306"
+                                             },
+                                             {
+                                                 "id":  "st3",
+                                                 "time":  "22:31 (Cam)",
+                                                 "still_icon_type":  "receipt",
+                                                 "quality":  "wrong_timestamp",
+                                                 "observation_key":  "C003_CAM_CAM_STATION_PLATFORM_ST3_OBS",
+                                                 "bookmark_clue_id":  "c305"
+                                             }
+                                         ]
+                         },
+                         {
+                             "id":  "cam_station_parking",
+                             "name_key":  "C003_CAM_CAM_STATION_PARKING_NAME",
+                             "location_id":  "railway_station",
+                             "owner_npc_id":  "gopalakrishnan",
+                             "time_range":  "22:00 - 23:00",
+                             "observation_key":  "C003_CAM_CAM_STATION_PARKING_OBS",
+                             "summary_key":  "C003_CAM_CAM_STATION_PARKING_OBS",
+                             "note_key":  "C003_CAM_CAM_STATION_PARKING_OBS",
+                             "quality":  "wrong_timestamp",
+                             "unlock_flag":  "",
+                             "entries":  [
+                                             {
+                                                 "id":  "pk1",
+                                                 "time":  "22:22 (Cam)",
+                                                 "still_icon_type":  "person",
+                                                 "quality":  "wrong_timestamp",
+                                                 "observation_key":  "C003_CAM_CAM_STATION_PARKING_PK1_OBS",
+                                                 "bookmark_clue_id":  "c307"
+                                             }
+                                         ]
+                         }
+                     ],
+    "motives":  [
+                    {
+                        "id":  "motive_temple_jewellery_swap",
+                        "suspect_id":  "venkatesan",
+                        "label_key":  "C003_MOT_MOTIVE_TEMPLE_JEWELLERY_SWAP"
+                    },
+                    {
+                        "id":  "motive_auto_spot_feud",
+                        "suspect_id":  "kuppusamy",
+                        "label_key":  "C003_MOT_MOTIVE_AUTO_SPOT_FEUD"
+                    },
+                    {
+                        "id":  "motive_porter_loan",
+                        "suspect_id":  "mani",
+                        "label_key":  "C003_MOT_MOTIVE_PORTER_LOAN"
+                    }
+                ],
+    "accusation_methods":  [
+                               {
+                                   "id":  "method_wheel_spanner",
+                                   "label_key":  "C003_MET_METHOD_WHEEL_SPANNER"
+                               },
+                               {
+                                   "id":  "method_bus_hit",
+                                   "label_key":  "C003_MET_METHOD_BUS_HIT"
+                               },
+                               {
+                                   "id":  "method_knife_attack",
+                                   "label_key":  "C003_MET_METHOD_KNIFE_ATTACK"
+                               }
+                           ],
+    "timeline":  [
+                     {
+                         "id":  "tl_c3_fare",
+                         "time":  "22:00",
+                         "description_key":  "C003_TL_TL_C3_FARE",
+                         "actor_id":  "venkatesan",
+                         "supporting_evidence":  [
+                                                     "c303",
+                                                     "c304"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c3_kuppu",
+                         "time":  "22:10",
+                         "description_key":  "C003_TL_TL_C3_KUPPU",
+                         "actor_id":  "kuppusamy",
+                         "supporting_evidence":  [
+                                                     "c307"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c3_stud",
+                         "time":  "22:15",
+                         "description_key":  "C003_TL_TL_C3_STUD",
+                         "actor_id":  "victim_anbu",
+                         "supporting_evidence":  [
+                                                     "c301",
+                                                     "c304"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c3_murder",
+                         "time":  "22:20",
+                         "description_key":  "C003_TL_TL_C3_MURDER",
+                         "actor_id":  "venkatesan",
+                         "supporting_evidence":  [
+                                                     "c306",
+                                                     "c302"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c3_offset",
+                         "time":  "22:19",
+                         "description_key":  "C003_TL_TL_C3_OFFSET",
+                         "actor_id":  "kuppusamy",
+                         "supporting_evidence":  [
+                                                     "c305"
+                                                 ]
+                     }
+                 ],
+    "contradictions":  [
+                           {
+                               "id":  "con_venk_bus",
+                               "title_key":  "C003_CON_CON_VENK_BUS_T",
+                               "description_key":  "C003_CON_CON_VENK_BUS_D",
+                               "claim_a_key":  "C003_CON_CON_VENK_BUS_A",
+                               "evidence_b_key":  "C003_CON_CON_VENK_BUS_B",
+                               "required_clues":  [
+                                                      "c303",
+                                                      "c304"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_venk_bus_bench"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           },
+                           {
+                               "id":  "con_venk_bench",
+                               "title_key":  "C003_CON_CON_VENK_BENCH_T",
+                               "description_key":  "C003_CON_CON_VENK_BENCH_D",
+                               "claim_a_key":  "C003_CON_CON_VENK_BENCH_A",
+                               "evidence_b_key":  "C003_CON_CON_VENK_BENCH_B",
+                               "required_clues":  [
+                                                      "c305",
+                                                      "c306"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_venk_bus_bench"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           }
+                       ],
+    "evidence_connections":  [
+                                 {
+                                     "id":  "cn_offset",
+                                     "clue_ids":  [
+                                                      "c305",
+                                                      "c306"
+                                                  ],
+                                     "note_key":  "C003_CONN_CN_OFFSET"
+                                 },
+                                 {
+                                     "id":  "cn_gold_swap",
+                                     "clue_ids":  [
+                                                      "c301",
+                                                      "c308"
+                                                  ],
+                                     "note_key":  "C003_CONN_CN_GOLD_SWAP"
+                                 }
+                             ],
+    "location_unlocks":  [
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "railway_station",
+                                 "initial_unlocked":  true
+                             },
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "temple",
+                                 "initial_unlocked":  true
+                             }
+                         ],
+    "accusation_requirements":  {
+                                    "required_fields":  [
+                                                            "suspect",
+                                                            "motive",
+                                                            "evidence",
+                                                            "method"
+                                                        ],
+                                    "minimum_evidence_count":  3
+                                },
+    "ending":  {
+                   "news_report_key":  "C003_NEWS_BODY",
+                   "ending_text_key":  "C003_ENDING_TXT",
+                   "news_headline_key":  "C003_NEWS_HEAD",
+                   "arrest_sequence_id":  "case_003_arrest"
+               }
+}

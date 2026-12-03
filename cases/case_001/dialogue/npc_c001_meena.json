@@ -1,0 +1,58 @@
+{
+  "npc_id": "meena",
+  "name_key": "C001_SUS_MEENA",
+  "role_key": "C001_ROLE_MEENA",
+  "greeting_key": "C001_DLG_MEENA_GREET",
+  "questions": [
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "found_c115",
+          "answer_key": "C001_A_MEENA_6PM_ADMIT",
+          "answer_type": "truthful",
+          "grant_statement": "stmt_meena_not_visited"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_MEENA_NEVER",
+          "answer_type": "lying",
+          "grant_statement": "stmt_meena_not_visited"
+        }
+      ]
+    },
+    {
+      "id": "q_disputes",
+      "category": "disputes",
+      "question_key": "Q_DISPUTES",
+      "required_flag": "",
+      "repeatable": false,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_MEENA_RENT_TALK",
+          "answer_type": "incomplete"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "c115": {
+      "answer_key": "C001_EV_MEENA_BANGLE",
+      "answer_type": "truthful",
+      "grant_statement": "stmt_meena_not_visited"
+    },
+    "c107": {
+      "answer_key": "C001_EV_MEENA_LETTER",
+      "answer_type": "truthful"
+    },
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

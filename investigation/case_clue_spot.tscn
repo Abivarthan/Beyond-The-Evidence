@@ -1,0 +1,46 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://investigation/case_clue_spot.gd" id="1_clue_script"]
+[ext_resource type="FontFile" path="res://UI/tamil_fallback_font.tres" id="2_font"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_clue"]
+size = Vector3(0.7, 0.7, 0.7)
+
+[sub_resource type="BoxMesh" id="BoxMesh_clue"]
+size = Vector3(0.55, 0.55, 0.55)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_clue"]
+albedo_color = Color(1, 0.78, 0.15, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_prox"]
+radius = 2.0
+
+[node name="CaseClueSpot" type="StaticBody3D"]
+collision_layer = 9
+collision_mask = 0
+script = ExtResource("1_clue_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_clue")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+visibility_range_end = 55.0
+mesh = SubResource("BoxMesh_clue")
+surface_material_override/0 = SubResource("StandardMaterial3D_clue")
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+visibility_range_end = 35.0
+billboard = 1
+modulate = Color(1, 0.92, 0.5, 1)
+font = ExtResource("2_font")
+text = "Clue"
+font_size = 26
+outline_size = 6
+
+[node name="ProximityArea" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ProximityArea"]
+shape = SubResource("SphereShape3D_prox")

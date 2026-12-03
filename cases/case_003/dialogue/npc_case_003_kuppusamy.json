@@ -1,0 +1,40 @@
+{
+    "npc_id":  "kuppusamy",
+    "name_key":  "C003_SUS_KUPPUSAMY",
+    "role_key":  "C003_ROLE_KUPPUSAMY",
+    "greeting_key":  "C003_DLG_KUPPUSAMY_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_near",
+                          "category":  "whereabouts",
+                          "question_key":  "C003_Q_KUPPUSAMY_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "found_c307",
+                                                "answer_key":  "C003_A_KUPPUSAMY_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_kuppu_1019_upi"
+                                            },
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C003_A_KUPPUSAMY_1_2",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_kuppu_denied"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c307":  {
+                                            "answer_key":  "C003_EVR_KUPPUSAMY_C307",
+                                            "answer_type":  "truthful",
+                                            "grant_statement":  "stmt_kuppu_1019_upi"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

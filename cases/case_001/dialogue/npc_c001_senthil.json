@@ -1,0 +1,91 @@
+{
+  "npc_id": "senthil",
+  "name_key": "C001_SUS_SENTHIL",
+  "role_key": "C001_ROLE_SENTHIL",
+  "greeting_key": "C001_DLG_SEN_GREET",
+  "questions": [
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "case_001_solved",
+          "answer_key": "C001_A_SEN_POSTSOLVE",
+          "answer_type": "truthful"
+        },
+        {
+          "condition_flag": "confronted_senthil",
+          "answer_key": "C001_A_SEN_ADMIT_PERUMAL",
+          "answer_type": "truthful",
+          "grant_statement": "stmt_senthil_home"
+        },
+        {
+          "condition_flag": "kavitha_945_flag",
+          "answer_key": "C001_A_SEN_ADMIT_PERUMAL",
+          "answer_type": "truthful",
+          "set_flag": "confronted_senthil",
+          "grant_statement": "stmt_senthil_home"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_SEN_ALIBI",
+          "answer_type": "lying",
+          "grant_statement": "stmt_senthil_home"
+        }
+      ]
+    },
+    {
+      "id": "q_finances",
+      "category": "finances",
+      "question_key": "Q_FINANCES",
+      "required_flag": "",
+      "repeatable": false,
+      "responses": [
+        {
+          "condition_flag": "found_c108",
+          "answer_key": "C001_A_SEN_TILL_CONFESS",
+          "answer_type": "truthful"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_SEN_TILL_HIDE",
+          "answer_type": "evasive"
+        }
+      ]
+    },
+    {
+      "id": "q_disputes",
+      "category": "disputes",
+      "question_key": "Q_DISPUTES",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_SEN_DISPUTE",
+          "answer_type": "truthful"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "c111": {
+      "answer_key": "C001_EV_SEN_BAG",
+      "answer_type": "truthful",
+      "set_flag": "confronted_senthil",
+      "grant_statement": "stmt_senthil_home"
+    },
+    "c108": {
+      "answer_key": "C001_A_SEN_TILL_CONFESS",
+      "answer_type": "truthful",
+      "set_flag": "confronted_senthil"
+    },
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

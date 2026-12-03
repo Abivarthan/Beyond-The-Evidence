@@ -1,0 +1,585 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_002",
+    "level_number":  2,
+    "title_key":  "C002_TITLE",
+    "difficulty_tier":  1,
+    "category":  "individual_murder",
+    "initial_description_key":  "C002_INIT_DESC",
+    "crime_location_id":  "wedding_hall",
+    "crime_scene_area":  {
+                             "position":  [
+                                              -40,
+                                              0,
+                                              44
+                                          ]
+                         },
+    "initial_flags":  [
+
+                      ],
+    "post_solve_flag":  "case_002_solved",
+    "hints":  [
+                  "C002_HINT_1",
+                  "C002_HINT_2",
+                  "C002_HINT_3"
+              ],
+    "victim":  {
+                   "id":  "victim_palani",
+                   "name_key":  "C002_VICTIM_NAME",
+                   "age":  52,
+                   "occupation_key":  "C002_VICTIM_OCC",
+                   "last_known_location_id":  "wedding_hall",
+                   "relationships_key":  "C002_VICTIM_REL",
+                   "visible_cause_of_death_key":  "C002_VICTIM_COD",
+                   "estimated_time_of_death":  "19:00 - 21:00 (Initial) -\u003e Verify cooling effect"
+               },
+    "complaint":  {
+                      "complainant_npc_id":  "chinnasamy",
+                      "complaint_text_key":  "C002_COMPLAINT_TXT",
+                      "arrival_condition":  "case_start",
+                      "dialogue_file":  "dialogue/npc_case_002_chinnasamy.json"
+                  },
+    "suspects":  [
+                     {
+                         "id":  "sundaramoorthy",
+                         "name_key":  "C002_SUS_SUNDARAMOORTHY",
+                         "personality_key":  "C002_SUS_SUNDARAMOORTHY_PERS",
+                         "relationship_key":  "C002_SUS_SUNDARAMOORTHY_REL",
+                         "claimed_alibi_key":  "C002_SUS_SUNDARAMOORTHY_ALIBI",
+                         "routine_key":  "C002_SUS_SUNDARAMOORTHY_ROUT",
+                         "home_location_id":  "wedding_hall",
+                         "location_id":  "LOC_WEDDING_HALL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -36,
+                                                0,
+                                                38
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.28,
+                                             0.34,
+                                             0.48
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_002_sundaramoorthy.json"
+                     },
+                     {
+                         "id":  "selvaraj",
+                         "name_key":  "C002_SUS_SELVARAJ",
+                         "personality_key":  "C002_SUS_SELVARAJ_PERS",
+                         "relationship_key":  "C002_SUS_SELVARAJ_REL",
+                         "claimed_alibi_key":  "C002_SUS_SELVARAJ_ALIBI",
+                         "routine_key":  "C002_SUS_SELVARAJ_ROUT",
+                         "home_location_id":  "wedding_hall",
+                         "location_id":  "LOC_WEDDING_HALL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -45,
+                                                0,
+                                                40
+                                            ],
+                         "spawn_yaw_deg":  90,
+                         "shirt_color":  [
+                                             0.75,
+                                             0.72,
+                                             0.56
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_002_selvaraj.json"
+                     },
+                     {
+                         "id":  "anbarasu",
+                         "name_key":  "C002_SUS_ANBARASU",
+                         "personality_key":  "C002_SUS_ANBARASU_PERS",
+                         "relationship_key":  "C002_SUS_ANBARASU_REL",
+                         "claimed_alibi_key":  "C002_SUS_ANBARASU_ALIBI",
+                         "routine_key":  "C002_SUS_ANBARASU_ROUT",
+                         "home_location_id":  "wedding_hall",
+                         "location_id":  "LOC_MARKET",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                18,
+                                                0,
+                                                36
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.35,
+                                             0.65,
+                                             0.58
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_002_anbarasu.json"
+                     },
+                     {
+                         "id":  "valliammal",
+                         "name_key":  "C002_SUS_VALLIAMMAL",
+                         "personality_key":  "C002_SUS_VALLIAMMAL_PERS",
+                         "relationship_key":  "C002_SUS_VALLIAMMAL_REL",
+                         "claimed_alibi_key":  "C002_SUS_VALLIAMMAL_ALIBI",
+                         "routine_key":  "C002_SUS_VALLIAMMAL_ROUT",
+                         "home_location_id":  "wedding_hall",
+                         "location_id":  "LOC_WEDDING_HALL",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -43,
+                                                0,
+                                                48
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.68,
+                                             0.36,
+                                             0.52
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_002_valliammal.json"
+                     }
+                 ],
+    "witnesses":  [
+                      {
+                          "id":  "chinnasamy",
+                          "name_key":  "C002_WIT_CHINNASAMY",
+                          "role_key":  "C002_ROLE_CHINNASAMY",
+                          "location_id":  "LOC_POLICE_STATION",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -18.5,
+                                                 0,
+                                                 -14.5
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.62,
+                                              0.48,
+                                              0.34
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_002_chinnasamy.json"
+                      },
+                      {
+                          "id":  "dr_anitha",
+                          "name_key":  "C002_WIT_DR_ANITHA",
+                          "role_key":  "C002_ROLE_DR_ANITHA",
+                          "location_id":  "LOC_HOSPITAL",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 64,
+                                                 0,
+                                                 -52
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.92,
+                                              0.94,
+                                              0.96
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_002_dr_anitha.json"
+                      },
+                      {
+                          "id":  "ramasamy",
+                          "name_key":  "C002_WIT_RAMASAMY",
+                          "role_key":  "C002_ROLE_RAMASAMY",
+                          "location_id":  "LOC_WEDDING_HALL",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -32,
+                                                 0,
+                                                 52
+                                             ],
+                          "spawn_yaw_deg":  180,
+                          "shirt_color":  [
+                                              0.42,
+                                              0.48,
+                                              0.56
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_002_ramasamy.json"
+                      },
+                      {
+                          "id":  "murali",
+                          "name_key":  "C002_WIT_MURALI",
+                          "role_key":  "C002_ROLE_MURALI",
+                          "location_id":  "LOC_POLICE_STATION",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -12,
+                                                 0,
+                                                 -14
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.82,
+                                              0.28,
+                                              0.24
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_002_murali.json"
+                      }
+                  ],
+    "other_npcs":  [
+
+                   ],
+    "evidence":  [
+                     {
+                         "id":  "c201",
+                         "name_key":  "C002_C201_NAME",
+                         "description_key":  "C002_C201_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "wedding_hall",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "sundaramoorthy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c2_apron"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -40.5,
+                                                0.35,
+                                                43.2
+                                            ]
+                     },
+                     {
+                         "id":  "c202",
+                         "name_key":  "C002_C202_NAME",
+                         "description_key":  "C002_C202_DESC",
+                         "type":  "digital",
+                         "discovery_location_id":  "wedding_hall",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "sundaramoorthy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c2_confront"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -39,
+                                                0.35,
+                                                44.5
+                                            ]
+                     },
+                     {
+                         "id":  "c203",
+                         "name_key":  "C002_C203_NAME",
+                         "description_key":  "C002_C203_DESC",
+                         "type":  "digital",
+                         "discovery_location_id":  "wedding_hall",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "sundaramoorthy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c2_coldroom"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "found_c203",
+                         "world_position":  [
+                                                -42,
+                                                0.35,
+                                                44
+                                            ]
+                     },
+                     {
+                         "id":  "c204",
+                         "name_key":  "C002_C204_NAME",
+                         "description_key":  "C002_C204_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "hospital",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "sundaramoorthy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c2_confront"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "tod_corrected_late"
+                     },
+                     {
+                         "id":  "c205",
+                         "name_key":  "C002_C205_NAME",
+                         "description_key":  "C002_C205_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "wedding_hall",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "valliammal"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c2_valli"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "found_c205",
+                         "world_position":  [
+                                                -43.5,
+                                                0.35,
+                                                46
+                                            ]
+                     },
+                     {
+                         "id":  "c206",
+                         "name_key":  "C002_C206_NAME",
+                         "description_key":  "C002_C206_DESC",
+                         "type":  "cctv",
+                         "discovery_location_id":  "wedding_hall",
+                         "discovery_method":  "cctv_review",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "sundaramoorthy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c2_gate_out"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  ""
+                     },
+                     {
+                         "id":  "c207",
+                         "name_key":  "C002_C207_NAME",
+                         "description_key":  "C002_C207_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "wedding_hall",
+                         "discovery_method":  "container_search",
+                         "relevance":  "optional",
+                         "linked_suspects":  [
+                                                 "sundaramoorthy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c2_confront"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -36.5,
+                                                0.35,
+                                                47
+                                            ]
+                     },
+                     {
+                         "id":  "c209",
+                         "name_key":  "C002_C209_NAME",
+                         "description_key":  "C002_C209_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "police_station",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "sundaramoorthy"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c2_confront"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "learned_fire_cert"
+                     }
+                 ],
+    "cctv_cameras":  [
+                         {
+                             "id":  "cam_mandapam_gate",
+                             "name_key":  "C002_CAM_CAM_MANDAPAM_GATE_NAME",
+                             "location_id":  "wedding_hall",
+                             "owner_npc_id":  "ramasamy",
+                             "time_range":  "19:00 - 00:00",
+                             "observation_key":  "C002_CAM_CAM_MANDAPAM_GATE_OBS",
+                             "summary_key":  "C002_CAM_CAM_MANDAPAM_GATE_OBS",
+                             "note_key":  "C002_CAM_CAM_MANDAPAM_GATE_OBS",
+                             "quality":  "useful",
+                             "unlock_flag":  "",
+                             "entries":  [
+                                             {
+                                                 "id":  "g1",
+                                                 "time":  "20:10",
+                                                 "still_icon_type":  "person",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C002_CAM_CAM_MANDAPAM_GATE_G1_OBS"
+                                             },
+                                             {
+                                                 "id":  "g2",
+                                                 "time":  "21:30",
+                                                 "still_icon_type":  "van",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C002_CAM_CAM_MANDAPAM_GATE_G2_OBS"
+                                             },
+                                             {
+                                                 "id":  "g3",
+                                                 "time":  "22:32",
+                                                 "still_icon_type":  "car",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C002_CAM_CAM_MANDAPAM_GATE_G3_OBS"
+                                             },
+                                             {
+                                                 "id":  "g4",
+                                                 "time":  "23:40",
+                                                 "still_icon_type":  "car",
+                                                 "quality":  "useful",
+                                                 "observation_key":  "C002_CAM_CAM_MANDAPAM_GATE_G4_OBS",
+                                                 "bookmark_clue_id":  "c206"
+                                             }
+                                         ]
+                         }
+                     ],
+    "motives":  [
+                    {
+                        "id":  "motive_forged_fire_cert",
+                        "suspect_id":  "sundaramoorthy",
+                        "label_key":  "C002_MOT_MOTIVE_FORGED_FIRE_CERT"
+                    },
+                    {
+                        "id":  "motive_pay_dispute",
+                        "suspect_id":  "selvaraj",
+                        "label_key":  "C002_MOT_MOTIVE_PAY_DISPUTE"
+                    },
+                    {
+                        "id":  "motive_catering_contract",
+                        "suspect_id":  "anbarasu",
+                        "label_key":  "C002_MOT_MOTIVE_CATERING_CONTRACT"
+                    }
+                ],
+    "accusation_methods":  [
+                               {
+                                   "id":  "method_copper_ladle",
+                                   "label_key":  "C002_MET_METHOD_COPPER_LADLE"
+                               },
+                               {
+                                   "id":  "method_gas_leak",
+                                   "label_key":  "C002_MET_METHOD_GAS_LEAK"
+                               },
+                               {
+                                   "id":  "method_freezer_accident",
+                                   "label_key":  "C002_MET_METHOD_FREEZER_ACCIDENT"
+                               }
+                           ],
+    "timeline":  [
+                     {
+                         "id":  "tl_c2_apron",
+                         "time":  "20:10",
+                         "description_key":  "C002_TL_TL_C2_APRON",
+                         "actor_id":  "selvaraj",
+                         "supporting_evidence":  [
+                                                     "c201"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c2_valli",
+                         "time":  "22:20",
+                         "description_key":  "C002_TL_TL_C2_VALLI",
+                         "actor_id":  "valliammal",
+                         "supporting_evidence":  [
+                                                     "c205"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c2_confront",
+                         "time":  "22:40",
+                         "description_key":  "C002_TL_TL_C2_CONFRONT",
+                         "actor_id":  "sundaramoorthy",
+                         "supporting_evidence":  [
+                                                     "c202",
+                                                     "c204"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c2_coldroom",
+                         "time":  "22:52",
+                         "description_key":  "C002_TL_TL_C2_COLDROOM",
+                         "actor_id":  "sundaramoorthy",
+                         "supporting_evidence":  [
+                                                     "c203"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c2_gate_out",
+                         "time":  "23:40",
+                         "description_key":  "C002_TL_TL_C2_GATE_OUT",
+                         "actor_id":  "sundaramoorthy",
+                         "supporting_evidence":  [
+                                                     "c206"
+                                                 ]
+                     }
+                 ],
+    "contradictions":  [
+                           {
+                               "id":  "con_mgr_exit",
+                               "title_key":  "C002_CON_CON_MGR_EXIT_T",
+                               "description_key":  "C002_CON_CON_MGR_EXIT_D",
+                               "claim_a_key":  "C002_CON_CON_MGR_EXIT_A",
+                               "evidence_b_key":  "C002_CON_CON_MGR_EXIT_B",
+                               "required_clues":  [
+                                                      "c206"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_mgr_left_1045"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           },
+                           {
+                               "id":  "con_tod_cold",
+                               "title_key":  "C002_CON_CON_TOD_COLD_T",
+                               "description_key":  "C002_CON_CON_TOD_COLD_D",
+                               "claim_a_key":  "C002_CON_CON_TOD_COLD_A",
+                               "evidence_b_key":  "C002_CON_CON_TOD_COLD_B",
+                               "required_clues":  [
+                                                      "c203",
+                                                      "c204"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_valli_alive_1020"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           }
+                       ],
+    "evidence_connections":  [
+                                 {
+                                     "id":  "cn_cold_tod",
+                                     "clue_ids":  [
+                                                      "c203",
+                                                      "c204",
+                                                      "c206"
+                                                  ],
+                                     "note_key":  "C002_CONN_CN_COLD_TOD"
+                                 },
+                                 {
+                                     "id":  "cn_cert_motive",
+                                     "clue_ids":  [
+                                                      "c202",
+                                                      "c209"
+                                                  ],
+                                     "note_key":  "C002_CONN_CN_CERT_MOTIVE"
+                                 }
+                             ],
+    "location_unlocks":  [
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "wedding_hall",
+                                 "initial_unlocked":  true
+                             },
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "hospital",
+                                 "initial_unlocked":  true
+                             }
+                         ],
+    "accusation_requirements":  {
+                                    "required_fields":  [
+                                                            "suspect",
+                                                            "motive",
+                                                            "evidence",
+                                                            "method"
+                                                        ],
+                                    "minimum_evidence_count":  3
+                                },
+    "ending":  {
+                   "news_report_key":  "C002_NEWS_BODY",
+                   "ending_text_key":  "C002_ENDING_TXT",
+                   "news_headline_key":  "C002_NEWS_HEAD",
+                   "arrest_sequence_id":  "case_002_arrest"
+               }
+}

@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="FontFile" path="res://UI/tamil_fallback_font.tres" id="1_font"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_pad"]
+size = Vector3(4.5, 0.04, 6.0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pad"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0.25, 0.65, 1, 0.25)
+
+[node name="ParkingSpot" type="Marker3D" groups=["parking_spot"]]
+
+[node name="PadMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 0)
+visibility_range_end = 90.0
+mesh = SubResource("BoxMesh_pad")
+surface_material_override/0 = SubResource("StandardMaterial3D_pad")
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
+visibility_range_end = 55.0
+billboard = 1
+modulate = Color(0.7, 0.9, 1, 1)
+font = ExtResource("1_font")
+text = "PARKING"
+font_size = 30
+outline_size = 6

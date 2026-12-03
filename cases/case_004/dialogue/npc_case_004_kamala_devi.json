@@ -1,0 +1,37 @@
+{
+    "npc_id":  "kamala_devi",
+    "name_key":  "C004_SUS_KAMALA_DEVI",
+    "role_key":  "C004_ROLE_KAMALA_DEVI",
+    "greeting_key":  "C004_DLG_KAMALA_DEVI_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_pta",
+                          "category":  "whereabouts",
+                          "question_key":  "C004_Q_KAMALA_DEVI_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C004_A_KAMALA_DEVI_1_1",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_kd_office_all_evening"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c405":  {
+                                            "answer_key":  "C004_EVR_KAMALA_DEVI_C405",
+                                            "answer_type":  "evasive"
+                                        },
+                               "c404":  {
+                                            "answer_key":  "C004_EVR_KAMALA_DEVI_C404",
+                                            "answer_type":  "evasive"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

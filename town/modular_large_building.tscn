@@ -1,0 +1,36 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://town/modular_building.gd" id="1_bldg_script"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_large"]
+resource_local_to_scene = true
+size = Vector3(16, 7, 12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_large"]
+resource_local_to_scene = true
+size = Vector3(16, 7, 12)
+
+[node name="ModularLargeBuilding" type="StaticBody3D"]
+collision_layer = 1
+collision_mask = 0
+script = ExtResource("1_bldg_script")
+building_label = "Large Building"
+building_size = Vector3(16, 7, 12)
+building_color = Color(0.76, 0.76, 0.82, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+shape = SubResource("BoxShape3D_large")
+
+[node name="BodyMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+visibility_range_end = 220.0
+mesh = SubResource("BoxMesh_large")
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.2, 0)
+visibility_range_end = 90.0
+billboard = 1
+text = "Large Building"
+font_size = 52
+outline_size = 10

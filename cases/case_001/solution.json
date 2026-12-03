@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "case_id": "case_001",
+  "killer_id": "rajendran",
+  "true_motive_id": "motive_short_weight_rice",
+  "true_method_id": "method_iron_weight",
+  "proof_evidence_ids": [
+    "c110",
+    "c113",
+    "c106",
+    "c103",
+    "clue_muthu_supplier",
+    "c104",
+    "c105",
+    "c109",
+    "c101"
+  ],
+  "required_proof_groups": [
+    ["c110", "c113"],
+    ["c106", ["c103", "clue_muthu_supplier"]]
+  ],
+  "minimum_evidence_count": 3,
+  "true_timeline": [
+    "18:00 - Meena visited Sri Murugan Stores regarding rent and left at 6:20 PM.",
+    "20:35 - Senthil left with a bag to repay Perumal at the Bus Stand (9:05 PM receipt).",
+    "20:38 - Rajendran's rice truck entered Velanur past the Petrol Bunk.",
+    "20:42 - Rajendran phoned Kandasamy Pillai for 2 minutes before arriving at the lane at 8:52 PM.",
+    "21:05 - During the 8:58-9:20 PM lane power cut, Rajendran struck Kandasamy with the 5 kg weight and tore the weighing pages from the ledger.",
+    "21:27 - The truck exited the lane and refueled at Kumar's Petrol Bunk at 9:41 PM."
+  ]
+}

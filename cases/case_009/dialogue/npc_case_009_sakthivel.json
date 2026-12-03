@@ -1,0 +1,28 @@
+{
+    "npc_id":  "sakthivel",
+    "name_key":  "C009_SUS_SAKTHIVEL",
+    "role_key":  "C009_ROLE_SAKTHIVEL",
+    "greeting_key":  "C009_DLG_SAKTHIVEL_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_sk",
+                          "category":  "whereabouts",
+                          "question_key":  "C009_Q_SAKTHIVEL_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C009_A_SAKTHIVEL_1_1",
+                                                "answer_type":  "truthful"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

@@ -1,0 +1,43 @@
+{
+  "npc_id": "gopi",
+  "name_key": "C001_SUS_GOPI",
+  "role_key": "C001_ROLE_GOPI",
+  "greeting_key": "C001_DLG_GOPI_GREET",
+  "questions": [
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_GOPI_CINEMA",
+          "answer_type": "truthful",
+          "grant_statement": "stmt_gopi_alibi"
+        }
+      ]
+    },
+    {
+      "id": "q_disputes",
+      "category": "disputes",
+      "question_key": "Q_DISPUTES",
+      "required_flag": "",
+      "repeatable": false,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_GOPI_SCOLDING",
+          "answer_type": "truthful"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "default": {
+      "answer_key": "C001_EV_GOPI_DEF",
+      "answer_type": "truthful"
+    }
+  }
+}

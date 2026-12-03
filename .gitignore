@@ -1,0 +1,19 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+export_credentials.cfg
+
+# Keystores, signing secrets, and encryption keys (NEVER commit to Git!)
+*.keystore
+*.jks
+*.p12
+*.gdkey
+release/secrets/
+**/secrets/
+
+# Compiled Android packages & temporary user saves
+*.apk
+*.aab
+*.idsig
+*.tmp
+*.bak

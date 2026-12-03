@@ -1,0 +1,29 @@
+{
+    "npc_id":  "selvam",
+    "name_key":  "C007_SUS_SELVAM",
+    "role_key":  "C007_ROLE_SELVAM",
+    "greeting_key":  "C007_DLG_SELVAM_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_sv",
+                          "category":  "whereabouts",
+                          "question_key":  "C007_Q_SELVAM_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C007_A_SELVAM_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_selvam_pot_after"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

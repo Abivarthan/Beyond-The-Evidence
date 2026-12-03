@@ -1,0 +1,29 @@
+{
+    "npc_id":  "anand",
+    "name_key":  "C006_SUS_ANAND",
+    "role_key":  "C006_ROLE_ANAND",
+    "greeting_key":  "C006_DLG_ANAND_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_an",
+                          "category":  "whereabouts",
+                          "question_key":  "C006_Q_ANAND_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C006_A_ANAND_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_anand_d8"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

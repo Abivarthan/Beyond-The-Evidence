@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "case_id": "case_000_sample",
+  "level_number": 1,
+  "title_key": "CASE_000_TITLE",
+  "difficulty_tier": 1,
+  "category": "financial_dispute",
+  "initial_description_key": "CASE_000_INITIAL_DESC",
+  "crime_location_id": "market_street",
+  "crime_scene_area": {
+    "position": [22.0, 0.0, 48.0]
+  },
+  "initial_flags": [],
+  "hints": [
+    "C000_HINT_1",
+    "C000_HINT_2",
+    "C000_HINT_3"
+  ],
+  "victim": {
+    "id": "victim_sundaram",
+    "name_key": "C000_VICTIM_NAME",
+    "age": 54,
+    "occupation_key": "C000_VICTIM_OCC",
+    "last_known_location_id": "market_street",
+    "relationships_key": "C000_VICTIM_REL",
+    "visible_cause_of_death_key": "C000_VICTIM_COD",
+    "estimated_time_of_death": "22:15"
+  },
+  "complaint": {
+    "complainant_npc_id": "murugan",
+    "complaint_text_key": "C000_COMPLAINT_TEXT",
+    "arrival_condition": "case_start",
+    "dialogue_file": "dialogue/npc_case000_complainant.json"
+  },
+  "suspects": [
+    {
+      "id": "raghavan",
+      "name_key": "C000_SUS_RAGHAVAN",
+      "personality_key": "C000_SUS_RAGHAVAN_PERS",
+      "relationship_key": "C000_SUS_RAGHAVAN_REL",
+      "claimed_alibi_key": "C000_SUS_RAGHAVAN_ALIBI",
+      "secrets_key": "C000_SUS_RAGHAVAN_SECRET",
+      "routine_key": "C000_SUS_RAGHAVAN_ROUTINE",
+      "home_location_id": "bus_stand",
+      "location_id": "LOC_MARKET",
+      "spawn_mode": "spawn",
+      "spawn_position": [17.0, 0.0, 44.0],
+      "spawn_yaw_deg": 0.0,
+      "shirt_color": [0.78, 0.35, 0.28],
+      "dialogue_file": "dialogue/npc_case000_suspect_raghavan.json"
+    },
+    {
+      "id": "selvi",
+      "name_key": "C000_SUS_SELVI",
+      "personality_key": "C000_SUS_SELVI_PERS",
+      "relationship_key": "C000_SUS_SELVI_REL",
+      "claimed_alibi_key": "C000_SUS_SELVI_ALIBI",
+      "secrets_key": "C000_SUS_SELVI_SECRET",
+      "routine_key": "C000_SUS_SELVI_ROUTINE",
+      "home_location_id": "residential_district",
+      "location_id": "LOC_MEDICAL_SHOP",
+      "spawn_mode": "spawn",
+      "spawn_position": [51.0, 0.0, -9.6],
+      "spawn_yaw_deg": 180.0,
+      "shirt_color": [0.65, 0.32, 0.72],
+      "dialogue_file": "dialogue/npc_case000_suspect_selvi.json"
+    },
+    {
+      "id": "velu",
+      "name_key": "C000_SUS_VELU",
+      "personality_key": "C000_SUS_VELU_PERS",
+      "relationship_key": "C000_SUS_VELU_REL",
+      "claimed_alibi_key": "C000_SUS_VELU_ALIBI",
+      "secrets_key": "C000_SUS_VELU_SECRET",
+      "routine_key": "C000_SUS_VELU_ROUTINE",
+      "home_location_id": "temple",
+      "location_id": "LOC_TEMPLE",
+      "spawn_mode": "spawn",
+      "spawn_position": [0.0, 0.0, 66.0],
+      "spawn_yaw_deg": 180.0,
+      "shirt_color": [0.35, 0.55, 0.42],
+      "dialogue_file": "dialogue/npc_case000_suspect_velu.json"
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "anbu",
+      "name_key": "C000_WIT_ANBU",
+      "personality_key": "C000_WIT_ANBU_PERS",
+      "relationship_key": "C000_WIT_ANBU_REL",
+      "claimed_alibi_key": "C000_WIT_ANBU_ALIBI",
+      "secrets_key": "C000_WIT_ANBU_SECRET",
+      "routine_key": "C000_WIT_ANBU_ROUTINE",
+      "true_observation_key": "C000_WIT_ANBU_SAW",
+      "home_location_id": "bus_stand",
+      "location_id": "LOC_BUS_STAND",
+      "spawn_mode": "spawn",
+      "spawn_position": [-64.0, 0.0, 12.0],
+      "spawn_yaw_deg": 180.0,
+      "shirt_color": [0.25, 0.65, 0.85],
+      "dialogue_file": "dialogue/npc_case000_witness_anbu.json"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "clue_weight",
+      "name_key": "C000_CLUE_WEIGHT_NAME",
+      "description_key": "C000_CLUE_WEIGHT_DESC",
+      "type": "weapon",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [20.5, 0.35, 49.0],
+      "relevance": "required",
+      "linked_suspects": ["raghavan", "velu"],
+      "linked_timeline_events": ["tl_attack"],
+      "required_flag": "",
+      "sets_flag": "found_clue_weight"
+    },
+    {
+      "id": "clue_ledger",
+      "name_key": "C000_CLUE_LEDGER_NAME",
+      "description_key": "C000_CLUE_LEDGER_DESC",
+      "type": "document",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [24.0, 0.35, 47.0],
+      "relevance": "required",
+      "linked_suspects": ["raghavan", "selvi"],
+      "linked_timeline_events": ["tl_argument"],
+      "required_flag": "",
+      "sets_flag": "found_clue_ledger"
+    },
+    {
+      "id": "clue_spectacles",
+      "name_key": "C000_CLUE_SPECS_NAME",
+      "description_key": "C000_CLUE_SPECS_DESC",
+      "type": "personal_belonging",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [19.0, 0.35, 51.0],
+      "relevance": "required",
+      "linked_suspects": ["raghavan"],
+      "linked_timeline_events": ["tl_attack"],
+      "required_flag": "",
+      "sets_flag": "found_clue_spectacles"
+    },
+    {
+      "id": "clue_receipt",
+      "name_key": "C000_CLUE_RECEIPT_NAME",
+      "description_key": "C000_CLUE_RECEIPT_DESC",
+      "type": "financial",
+      "discovery_location_id": "market_street",
+      "discovery_method": "container_search",
+      "world_position": [44.0, 0.35, -10.5],
+      "relevance": "required",
+      "linked_suspects": ["selvi"],
+      "linked_timeline_events": ["tl_selvi_errand"],
+      "required_flag": "",
+      "sets_flag": "found_clue_receipt"
+    },
+    {
+      "id": "clue_cctv_bus",
+      "name_key": "C000_CLUE_CCTV_BUS_NAME",
+      "description_key": "C000_CLUE_CCTV_BUS_DESC",
+      "type": "cctv",
+      "discovery_location_id": "bus_stand",
+      "discovery_method": "cctv_review",
+      "relevance": "required",
+      "linked_suspects": ["raghavan"],
+      "linked_timeline_events": ["tl_bus_boarding"],
+      "required_flag": "found_clue_ledger",
+      "sets_flag": "unlocked_cctv_bus"
+    },
+    {
+      "id": "clue_anbu_stmt",
+      "name_key": "C000_CLUE_ANBU_STMT_NAME",
+      "description_key": "C000_CLUE_ANBU_STMT_DESC",
+      "type": "statement",
+      "discovery_location_id": "bus_stand",
+      "discovery_method": "npc_statement",
+      "relevance": "required",
+      "linked_suspects": ["raghavan"],
+      "linked_timeline_events": ["tl_flee"],
+      "required_flag": "",
+      "sets_flag": "heard_anbu_1020"
+    },
+    {
+      "id": "clue_muddy_tire",
+      "name_key": "C000_CLUE_OPT_TIRE_NAME",
+      "description_key": "C000_CLUE_OPT_TIRE_DESC",
+      "type": "footprint",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [25.5, 0.35, 50.5],
+      "relevance": "optional",
+      "linked_suspects": [],
+      "linked_timeline_events": [],
+      "required_flag": "",
+      "sets_flag": "found_opt_tire"
+    },
+    {
+      "id": "clue_tea_cup",
+      "name_key": "C000_CLUE_OPT_CUP_NAME",
+      "description_key": "C000_CLUE_OPT_CUP_DESC",
+      "type": "broken_object",
+      "discovery_location_id": "market_street",
+      "discovery_method": "crime_scene_inspect",
+      "world_position": [22.5, 0.35, 45.0],
+      "relevance": "optional",
+      "linked_suspects": [],
+      "linked_timeline_events": [],
+      "required_flag": "",
+      "sets_flag": "found_opt_cup"
+    },
+    {
+      "id": "clue_hidden_note",
+      "name_key": "C000_CLUE_HIDDEN_NOTE_NAME",
+      "description_key": "C000_CLUE_HIDDEN_NOTE_DESC",
+      "type": "document",
+      "discovery_location_id": "market_street",
+      "discovery_method": "town_inspect",
+      "world_position": [23.2, 0.35, 48.0],
+      "hidden_until_flag": true,
+      "relevance": "optional",
+      "linked_suspects": ["raghavan"],
+      "linked_timeline_events": ["tl_argument"],
+      "required_flag": "found_clue_ledger",
+      "sets_flag": "found_hidden_note"
+    }
+  ],
+  "cctv_cameras": [
+    {
+      "id": "cctv_bus_stand",
+      "name_key": "C000_CAM_BUS_NAME",
+      "location_id": "bus_stand",
+      "owner_npc_id": "anbu",
+      "time_range": "21:40 - 22:35",
+      "observation_key": "C000_CCTV_BUS_OBS",
+      "quality": "useful",
+      "unlock_flag": "found_clue_ledger",
+      "entries": [
+        {
+          "id": "cam_bus_2145",
+          "time": "21:45",
+          "still_icon_type": "vehicle",
+          "quality": "useful",
+          "observation_key": "C000_CAM_BUS_2145_OBS"
+        },
+        {
+          "id": "cam_bus_2228",
+          "time": "22:28",
+          "still_icon_type": "figure",
+          "quality": "useful",
+          "observation_key": "C000_CCTV_BUS_OBS",
+          "bookmark_clue_id": "clue_cctv_bus",
+          "sets_flag": "unlocked_cctv_bus"
+        }
+      ]
+    },
+    {
+      "id": "cctv_market_gate",
+      "name_key": "C000_CAM_MARKET_NAME",
+      "location_id": "market_street",
+      "owner_npc_id": "velu",
+      "time_range": "21:00 - 23:00",
+      "observation_key": "C000_CCTV_MARKET_OBS",
+      "quality": "wrong_timestamp",
+      "unlock_flag": "",
+      "entries": [
+        {
+          "id": "cam_mkt_2115",
+          "time": "21:15",
+          "still_icon_type": "gap",
+          "quality": "incomplete",
+          "quality_note_key": "C000_CAM_MKT_GAP_NOTE",
+          "observation_key": "C000_CAM_MKT_2115_OBS"
+        },
+        {
+          "id": "cam_mkt_2212",
+          "time": "22:12",
+          "still_icon_type": "blur",
+          "quality": "misleading",
+          "quality_note_key": "C000_CAM_MKT_BLUR_NOTE",
+          "observation_key": "C000_CAM_MKT_2212_OBS"
+        },
+        {
+          "id": "cam_mkt_2305",
+          "time": "23:05",
+          "still_icon_type": "vehicle",
+          "quality": "wrong_timestamp",
+          "quality_note_key": "C000_CAM_MKT_CLOCK_WARN",
+          "observation_key": "C000_CCTV_MARKET_OBS",
+          "clock_note_key": "C000_CAM_MKT_CLOCK_NOTE"
+        }
+      ]
+    },
+    {
+      "id": "cctv_temple_rear",
+      "name_key": "C000_CAM_TEMPLE_NAME",
+      "location_id": "temple",
+      "owner_npc_id": "velu",
+      "time_range": "21:00 - 23:00",
+      "observation_key": "C000_CAM_TEMPLE_MISSING",
+      "summary_key": "C000_CAM_TEMPLE_MISSING",
+      "note_key": "C000_CAM_TEMPLE_MISSING",
+      "quality": "missing",
+      "unlock_flag": "found_clue_weight",
+      "entries": []
+    }
+  ],
+  "motives": [
+    {
+      "id": "motive_debt_silence",
+      "suspect_id": "raghavan",
+      "label_key": "C000_MOTIVE_DEBT"
+    },
+    {
+      "id": "motive_embezzlement_cover",
+      "suspect_id": "selvi",
+      "label_key": "C000_MOTIVE_LEDGER"
+    },
+    {
+      "id": "motive_unpaid_wages",
+      "suspect_id": "velu",
+      "label_key": "C000_MOTIVE_WAGES"
+    }
+  ],
+  "accusation_methods": [
+    {
+      "id": "method_blunt_weight",
+      "label_key": "C000_METHOD_WEIGHT"
+    },
+    {
+      "id": "method_poison",
+      "label_key": "C000_METHOD_POISON"
+    },
+    {
+      "id": "method_push_fall",
+      "label_key": "C000_METHOD_FALL"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl_argument",
+      "time": "19:00",
+      "description_key": "C000_TL_ARG",
+      "actor_id": "raghavan",
+      "supporting_evidence": ["clue_ledger"]
+    },
+    {
+      "id": "tl_selvi_errand",
+      "time": "20:15",
+      "description_key": "C000_TL_SELVI",
+      "actor_id": "selvi",
+      "supporting_evidence": ["clue_receipt"]
+    },
+    {
+      "id": "tl_attack",
+      "time": "22:15",
+      "description_key": "C000_TL_ATTACK",
+      "actor_id": "victim_sundaram",
+      "supporting_evidence": ["clue_weight", "clue_spectacles"]
+    },
+    {
+      "id": "tl_flee",
+      "time": "22:20",
+      "description_key": "C000_TL_FLEE",
+      "actor_id": "anbu",
+      "supporting_evidence": ["clue_anbu_stmt"]
+    },
+    {
+      "id": "tl_bus_boarding",
+      "time": "22:28",
+      "description_key": "C000_TL_BUS",
+      "actor_id": "raghavan",
+      "supporting_evidence": ["clue_cctv_bus"]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "contra_raghavan_bus",
+      "title_key": "C000_CONTRA_BUS_TITLE",
+      "description_key": "C000_CONTRA_BUS_DESC",
+      "claim_a_key": "C000_SUS_RAGHAVAN_ALIBI",
+      "evidence_b_key": "C000_CLUE_CCTV_BUS_DESC",
+      "required_clues": ["clue_cctv_bus"],
+      "required_statements": ["stmt_raghavan_alibi"],
+      "required_flags": []
+    },
+    {
+      "id": "contra_selvi_medical",
+      "title_key": "C000_CONTRA_MED_TITLE",
+      "description_key": "C000_CONTRA_MED_DESC",
+      "claim_a_key": "C000_SUS_SELVI_ALIBI",
+      "evidence_b_key": "C000_CLUE_RECEIPT_DESC",
+      "required_clues": ["clue_receipt"],
+      "required_statements": ["stmt_selvi_alibi"],
+      "required_flags": []
+    }
+  ],
+  "evidence_connections": [
+    {
+      "id": "conn_debt_specs",
+      "clue_ids": ["clue_ledger", "clue_spectacles"],
+      "note_key": "C000_CONN_DEBT_SPECS"
+    },
+    {
+      "id": "conn_weight_flee",
+      "clue_ids": ["clue_weight", "clue_anbu_stmt"],
+      "note_key": "C000_CONN_WEIGHT_FLEE"
+    }
+  ],
+  "location_unlocks": [
+    {
+      "location_id": "market_street",
+      "initial_unlocked": true,
+      "unlock_flag": ""
+    },
+    {
+      "location_id": "bus_stand",
+      "initial_unlocked": true,
+      "unlock_flag": ""
+    },
+    {
+      "location_id": "mortuary",
+      "initial_unlocked": false,
+      "unlock_flag": "found_clue_weight"
+    },
+    {
+      "location_id": "crime_scene_warehouse",
+      "initial_unlocked": false,
+      "unlock_flag": ""
+    }
+  ],
+  "accusation_requirements": {
+    "required_fields": ["suspect", "motive", "evidence", "method"],
+    "minimum_evidence_count": 3
+  },
+  "ending": {
+    "ending_text_key": "C000_ENDING_TEXT",
+    "arrest_sequence_id": "arrest_standard_walk",
+    "news_report_key": "C000_NEWS_TEXT"
+  }
+}

@@ -1,0 +1,135 @@
+{
+    "schema_version":  1,
+    "sequences":  {
+                      "opening_complaint":  {
+                                                "require_first_watch":  false,
+                                                "shots":  [
+                                                              {
+                                                                  "text_key":  "C009_CIN_OPEN",
+                                                                  "speaker_key":  "C009_WIT_FISHERMAN_MURUGAN",
+                                                                  "look_at":  [
+                                                                                  -20,
+                                                                                  1.3,
+                                                                                  -20.5
+                                                                              ],
+                                                                  "cam_from":  [
+                                                                                   -15.5,
+                                                                                   2.8,
+                                                                                   -11.5
+                                                                               ],
+                                                                  "cam_to":  [
+                                                                                 -18.5,
+                                                                                 2.2,
+                                                                                 -16
+                                                                             ],
+                                                                  "voice_path":  "",
+                                                                  "duration":  3.8
+                                                              }
+                                                          ]
+                                            },
+                      "crime_scene_discovery":  {
+                                                    "require_first_watch":  false,
+                                                    "shots":  [
+                                                                  {
+                                                                      "text_key":  "C009_CIN_DISC",
+                                                                      "speaker_key":  "CIN_DETECTIVE",
+                                                                      "look_at":  [
+                                                                                      95,
+                                                                                      0.9,
+                                                                                      12
+                                                                                  ],
+                                                                      "cam_from":  [
+                                                                                       95,
+                                                                                       3.2,
+                                                                                       18
+                                                                                   ],
+                                                                      "cam_to":  [
+                                                                                     95,
+                                                                                     2,
+                                                                                     14.5
+                                                                                 ],
+                                                                      "voice_path":  "",
+                                                                      "duration":  3.6
+                                                                  }
+                                                              ]
+                                                },
+                      "final_confrontation":  {
+                                                  "require_first_watch":  true,
+                                                  "shots":  [
+                                                                {
+                                                                    "text_key":  "C009_CIN_CONF",
+                                                                    "speaker_key":  "C009_SUS_GANAPATHY",
+                                                                    "look_at":  [
+                                                                                    86,
+                                                                                    1.3,
+                                                                                    4
+                                                                                ],
+                                                                    "cam_from":  [
+                                                                                     84,
+                                                                                     2.1,
+                                                                                     8.5
+                                                                                 ],
+                                                                    "cam_to":  [
+                                                                                   85.4,
+                                                                                   1.7,
+                                                                                   6.2
+                                                                               ],
+                                                                    "voice_path":  "",
+                                                                    "duration":  4.2
+                                                                }
+                                                            ]
+                                              },
+                      "arrest_sequence":  {
+                                              "require_first_watch":  true,
+                                              "shots":  [
+                                                            {
+                                                                "text_key":  "C009_CIN_ARR",
+                                                                "speaker_key":  "CIN_NARRATOR",
+                                                                "look_at":  [
+                                                                                -20,
+                                                                                1.5,
+                                                                                -16
+                                                                            ],
+                                                                "cam_from":  [
+                                                                                 -14,
+                                                                                 3,
+                                                                                 -7
+                                                                             ],
+                                                                "cam_to":  [
+                                                                               -18.5,
+                                                                               2.4,
+                                                                               -10.5
+                                                                           ],
+                                                                "voice_path":  "",
+                                                                "duration":  3.8
+                                                            }
+                                                        ]
+                                          },
+                      "case_conclusion":  {
+                                              "require_first_watch":  false,
+                                              "shots":  [
+                                                            {
+                                                                "text_key":  "C009_CIN_CONCL",
+                                                                "speaker_key":  "CIN_DETECTIVE",
+                                                                "look_at":  [
+                                                                                95,
+                                                                                1.2,
+                                                                                12
+                                                                            ],
+                                                                "cam_from":  [
+                                                                                 89,
+                                                                                 5.5,
+                                                                                 20
+                                                                             ],
+                                                                "cam_to":  [
+                                                                               95,
+                                                                               4.5,
+                                                                               16
+                                                                           ],
+                                                                "voice_path":  "",
+                                                                "duration":  3.6
+                                                            }
+                                                        ]
+                                          }
+                  }
+}

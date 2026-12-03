@@ -1,0 +1,91 @@
+{
+  "npc_id": "rajendran",
+  "name_key": "C001_SUS_RAJENDRAN",
+  "role_key": "C001_ROLE_RAJENDRAN",
+  "greeting_key": "C001_DLG_RAJ_GREET",
+  "questions": [
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "found_c113",
+          "answer_key": "C001_A_RAJ_WHERE_STAMMER",
+          "answer_type": "evasive",
+          "grant_statement": "stmt_raj_never_town"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_RAJ_ALIBI",
+          "answer_type": "lying",
+          "grant_statement": "stmt_raj_never_town"
+        }
+      ]
+    },
+    {
+      "id": "q_last_seen",
+      "category": "last_seen",
+      "question_key": "Q_LAST_SEEN",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_RAJ_MONDAY",
+          "answer_type": "lying",
+          "grant_statement": "stmt_raj_monday_call"
+        }
+      ]
+    },
+    {
+      "id": "q_finances",
+      "category": "finances",
+      "question_key": "Q_FINANCES",
+      "required_flag": "",
+      "repeatable": false,
+      "responses": [
+        {
+          "condition_flag": "found_c106",
+          "answer_key": "C001_A_RAJ_SACKS_EXCUSE",
+          "answer_type": "evasive"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_RAJ_HONEST_TRADE",
+          "answer_type": "evasive"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "c113": {
+      "answer_key": "C001_EV_RAJ_FUEL",
+      "answer_type": "evasive",
+      "grant_statement": "stmt_raj_never_town"
+    },
+    "c105": {
+      "answer_key": "C001_EV_RAJ_CALL",
+      "answer_type": "evasive",
+      "grant_statement": "stmt_raj_monday_call"
+    },
+    "c106": {
+      "answer_key": "C001_EV_RAJ_PHOTO",
+      "answer_type": "evasive"
+    },
+    "c109": {
+      "answer_key": "C001_EV_RAJ_INK",
+      "answer_type": "evasive"
+    },
+    "c104": {
+      "answer_key": "C001_EV_RAJ_BOOTS",
+      "answer_type": "evasive"
+    },
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

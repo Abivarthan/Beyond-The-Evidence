@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://investigation/doorbell_spot.gd" id="1_bell_script"]
+[ext_resource type="FontFile" path="res://UI/tamil_fallback_font.tres" id="2_font"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_bell"]
+radius = 2.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_bell"]
+size = Vector3(0.32, 0.32, 0.16)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bell"]
+albedo_color = Color(0.25, 0.85, 1, 1)
+
+[node name="DoorbellSpot" type="Area3D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_bell_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
+shape = SubResource("SphereShape3D_bell")
+
+[node name="BellMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0)
+visibility_range_end = 45.0
+mesh = SubResource("BoxMesh_bell")
+surface_material_override/0 = SubResource("StandardMaterial3D_bell")
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+visibility_range_end = 35.0
+billboard = 1
+font = ExtResource("2_font")
+text = "Ring Doorbell"
+font_size = 26
+outline_size = 6

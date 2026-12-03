@@ -1,0 +1,33 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_006",
+    "killer_id":  "ravichandran",
+    "true_motive_id":  "motive_film_piracy",
+    "true_method_id":  "method_fire_extinguisher",
+    "proof_evidence_ids":  [
+                               "c602",
+                               "c603",
+                               "c601",
+                               "c604",
+                               "c605",
+                               "c606"
+                           ],
+    "required_proof_groups":  [
+                                  [
+                                      "c602",
+                                      "c603"
+                                  ],
+                                  [
+                                      "c604",
+                                      "c605",
+                                      "c606"
+                                  ]
+                              ],
+    "minimum_evidence_count":  3,
+    "true_timeline":  [
+                          "21:40 - Box-office cash closed.",
+                          "22:02-22:09 - Ravichandran plugged piracy USB into server.",
+                          "22:10-22:14 - Blackout screen freeze.",
+                          "22:12 - Struck Subbiah with corridor extinguisher."
+                      ]
+}

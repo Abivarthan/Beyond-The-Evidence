@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "real_minutes_per_full_day": 12.0,
+  "case_start_hour": 7,
+  "case_start_minute": 0,
+  "shops": [
+    {
+      "id": "tea_shop",
+      "name_key": "LOC_C001_TEA_SHOP",
+      "open_hour": 6,
+      "close_hour": 22
+    },
+    {
+      "id": "grocery_store",
+      "name_key": "LOC_C001_STORE",
+      "open_hour": 7,
+      "close_hour": 22
+    },
+    {
+      "id": "medical_shop",
+      "name_key": "LOC_C001_MEDICAL",
+      "open_hour": 8,
+      "close_hour": 21
+    },
+    {
+      "id": "velanur_boutique",
+      "name_key": "LOC_BOUTIQUE",
+      "open_hour": 9,
+      "close_hour": 21
+    }
+  ],
+  "npc_routines": [
+    {
+      "npc_id": "murugan",
+      "shop_id": "tea_shop",
+      "activity_open_key": "RT_SHOP_COUNTER",
+      "activity_closed_key": "RT_RESTING_HOME"
+    },
+    {
+      "npc_id": "saravanan",
+      "shop_id": "grocery_store",
+      "activity_open_key": "RT_SHOP_COUNTER",
+      "activity_closed_key": "RT_RESTING_HOME"
+    },
+    {
+      "npc_id": "meena",
+      "shop_id": "medical_shop",
+      "activity_open_key": "RT_SHOP_COUNTER",
+      "activity_closed_key": "RT_RESTING_HOME"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "npc_id": "kumar",
+  "name_key": "C001_WIT_KUMAR",
+  "role_key": "C001_ROLE_KUMAR",
+  "greeting_key": "C001_DLG_KUMAR_GREET",
+  "questions": [
+    {
+      "id": "q_suspicious",
+      "category": "suspicious",
+      "question_key": "Q_SUSPICIOUS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "case_001_solved",
+          "answer_key": "C001_A_KUMAR_POSTSOLVE",
+          "answer_type": "truthful"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "C001_A_KUMAR_TRUCK",
+          "answer_type": "truthful",
+          "grant_statement": "stmt_kumar_fuel"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

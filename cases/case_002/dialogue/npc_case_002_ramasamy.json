@@ -1,0 +1,29 @@
+{
+    "npc_id":  "ramasamy",
+    "name_key":  "C002_WIT_RAMASAMY",
+    "role_key":  "C002_ROLE_RAMASAMY",
+    "greeting_key":  "C002_DLG_RAMASAMY_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_gate",
+                          "category":  "whereabouts",
+                          "question_key":  "C002_Q_RAMASAMY_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C002_A_RAMASAMY_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_gate_1140"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

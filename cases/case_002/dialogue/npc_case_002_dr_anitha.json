@@ -1,0 +1,36 @@
+{
+    "npc_id":  "dr_anitha",
+    "name_key":  "C002_WIT_DR_ANITHA",
+    "role_key":  "C002_ROLE_DR_ANITHA",
+    "greeting_key":  "C002_DLG_DR_ANITHA_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_tod",
+                          "category":  "evidence",
+                          "question_key":  "C002_Q_DR_ANITHA_1",
+                          "required_flag":  "found_c203",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C002_A_DR_ANITHA_1_1",
+                                                "answer_type":  "truthful",
+                                                "grant_statement":  "stmt_anitha_corrected_tod",
+                                                "set_flag":  "tod_corrected_late"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c203":  {
+                                            "answer_key":  "C002_EVR_DR_ANITHA_C203",
+                                            "answer_type":  "truthful",
+                                            "grant_statement":  "stmt_anitha_corrected_tod",
+                                            "set_flag":  "tod_corrected_late"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

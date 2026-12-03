@@ -1,0 +1,97 @@
+keys,en,ta
+C008_A_BALAJI_1_1,Official audit memo only; I never went near the roof!,அது நிர்வாகக் குறிப்பு மட்டுமே!
+C008_A_DR_ARAVIND_1_1,Never! Ask anyone—I stayed in Casualty downstairs the entire night!,இல்லை! இரவு முழுவதும் கீழே அவசர சிகிச்சைப் பிரிவில் தான் இருந்தேன்!
+C008_A_DR_SHANTHI_1_1,Every doctor does—his is Code #2! Nurses do NOT have roof keypad access.,"ஆம், அரவிந்த் கோட் #2! செவிலியர்களுக்கு மாடிக் கதவு கோட் கிடையாது."
+C008_A_THENMOZHI_1_1,Stop! Please don't ruin him... I saw Aravind trembling down the stairs at 3:30 AM and tried to take the blame so he wouldn't go to prison!,நிறுத்துங்கள்! 3:30க்கு அரவிந்த் நடுங்கிக் கொண்டு படியில் இறங்கியதைப் பார்த்தேன்... அவரைக் காப்பாற்றவே நான் பழி ஏற்றேன்!
+C008_A_THENMOZHI_1_2,The door... the latch was loose! Arrest me!,கதவு... பூட்டுத் தளர்வாக இருந்தது! என்னைக் கைது செய்யுங்கள்!
+C008_A_WARD_BOY_SELVA_1_1,"Never! Both she and ICU CCTV show her at the desk until after 3 AM, and Dr. Chidambaram went upstairs at 3:05 AM!",இல்லை! 3 மணி வரை ICUவில் இருந்தார்; டாக்டர் சிதம்பரம் 3:05க்கு மேலே சென்றார்!
+C008_C801_DESC,"West yard body (not east), chest frontal shove bruise (not back push), green scrubs & grey sweater (not white coat), alive at 3:05 AM!","உடல் மேற்குப் புறத்தில், மார்பில் முன்புறத் தள்ளு காயம், பச்சை உடை & சாம்பல் ஸ்வெட்டர்—வாக்குமூலத்தின் 4 தகவல்களும் தவறு!"
+C008_C801_NAME,Post-Mortem & West Yard Scene (4 Confession Errors),பிரேதப் பரிசோதனை & மேற்குப் புறத் தடயம் (4 பிழைகள்)
+C008_C802_DESC,"Shows Thenmozhi at ICU desk 2:00-3:00 AM, Balaji at canteen 3:00 AM, and Dr. Chidambaram ascending stairs alive at 3:05 AM.",2:00-3:00 வரை தேன்மொழி ICUவில்; 3:05க்கு சிதம்பரம் உயிரோடு மேலே சென்றார்.
+C008_C802_NAME,ICU & Canteen CCTV (Thenmozhi Desk / Chidambaram 3:05 AM),ICU & கேண்டீன் கேமரா (3:05க்கு உயிரோடு சென்றார்)
+C008_C803_DESC,"Electronic lock log: nurses have NO code; Doctors' Code #2 (Dr. Aravind) entered roof 3:12 AM, exited 3:24 AM.",செவிலியர்களுக்கு கோட் இல்லை; டாக்டர் அரவிந்த் கோட் #2 காலை 3:12க்கு நுழைந்து 3:24க்கு வெளியேறியது.
+C008_C803_NAME,Roof Door Keypad Log (Code #2 Aravind 3:12-3:24 AM),மாடிக் கதவு கீபேட் பதிவு (கோட் #2 அரவிந்த் 3:12-3:24)
+C008_C804_DESC,3:26 AM footage shows young doctor hurrying down with torn sweater sleeve + grey wool thread & coat button on roof.,3:26க்குக் கிழிந்த ஸ்வெட்டருடன் இறங்கும் அரவிந்த் & மாடியில் சாம்பல் கம்பளி நூல்.
+C008_C804_NAME,Staircase CCTV 3:26 AM & Grey Wool Thread,படிக்கட்டு கேமரா 3:26 AM & கிழிந்த ஸ்வெட்டர் நூல்
+C008_C805_DESC,Audit trail proves Dr. Aravind's login altered dead patient Ramu's dose at 1:55 AM; Dr. Chidambaram drafted 'Talk at 8 about Ramu's chart'.,1:55 AMக்கு அரவிந்த் லாகின் மூலம் இறந்த நோயாளி ராமு மருந்து அளவு மாற்றப்பட்டதும் சிதம்பரத்தின் வரைவும்.
+C008_C805_NAME,ICU Chart Audit Log (1:55 AM Edit) & Surgeon Draft,ICU கோப்புத் திருத்தப் பதிவு (1:55 AM) & வரைவு
+C008_CAM_CAM_HOSP_ICU_STAIRS_H1_OBS,Nurse Thenmozhi stays at ICU desk; Balaji at canteen 3:00; Surgeon goes up stairs 3:05 (Bookmark).,தேன்மொழி ICUவிலும் பாலாஜி கேண்டீனிலும் உள்ளனர்; 3:05க்கு சிதம்பரம் மேலே செல்கிறார்.
+C008_CAM_CAM_HOSP_ICU_STAIRS_H2_OBS,Young doctor with torn grey sweater sleeve rushes down stairs 3:26 AM (Bookmark).,3:26க்குக் கிழிந்த சாம்பல் ஸ்வெட்டருடன் இளநிலை மருத்துவர் வேகமாக இறங்குகிறார்.
+C008_CAM_CAM_HOSP_ICU_STAIRS_NAME,"Hospital ICU, Canteen & Staircase CCTV",மருத்துவமனை ICU & படிக்கட்டு கேமரா
+C008_CAM_CAM_HOSP_ICU_STAIRS_OBS,"Covers ICU desk, staircase landing, and canteen.","ICU மேசை, படிக்கட்டு மற்றும் கேண்டீன் காட்சிகள்."
+C008_CIN_ARR,Dr. Aravind is escorted out while Nurse Thenmozhi watches through tears.,"டாக்டர் அரவிந்த் கைது செய்யப்பட, தேன்மொழி கண்ணீருடன் பார்க்கிறார்."
+C008_CIN_CONCL,Refusing an easy false confession saved an innocent life in Case 8.,அவசர வாக்குமூலத்தை நம்பாமல் ஆய்ந்ததால் நிரபராதி காப்பாற்றப்பட்டார்.
+C008_CIN_CONF,"Your sleeve matches the wool on the roof parapet, Dr. Aravind—Code #2 logged 3:12 AM.",மாடிப் பட்டியில் கிடைத்த கம்பளி நூல் உங்கள் கிழிந்த ஸ்வெட்டருடன் ஒத்துள்ளது டாக்டர் அரவிந்த்.
+C008_CIN_DISC,"West generator yard, frontal chest bruise, green scrubs, and a keypad code nurses never receive...","மேற்குப் புறம், மார்புக் காயம், பச்சை உடை, மற்றும் செவிலியர்களுக்கு இல்லாத கீபேட் கோட்!"
+C008_CIN_OPEN,Nurse Thenmozhi confessed already—why does every detail in her story contradict the body?,தேன்மொழி ஒப்புக்கொண்டாலும் அவரது ஒவ்வொரு தகவலும் உடலோடு முரண்படுகிறதே!
+C008_COMPLAINT_TXT,Nurse Thenmozhi already confessed she pushed Dr. Chidambaram—should we still check the roof logs?,செவிலியர் தேன்மொழி வாக்குமூலம் கொடுத்துவிட்டார்—இருந்தாலும் மாடிப் பதிவேட்டைச் சோதிக்கலாமா?
+C008_CON_CON_ARAVIND_ROOF_A,Claim: Stayed in Casualty all night,கூற்று: கேஷுவாலிட்டியிலேயே இருந்தேன்
+C008_CON_CON_ARAVIND_ROOF_B,Keypad Code #2 + 3:26 stairs cam,கோட் #2 + 3:26 படிக்கட்டு கேமரா
+C008_CON_CON_ARAVIND_ROOF_D,"Aravind claimed Casualty all night, yet his Code #2 logged 3:12-3:24 AM & stairs camera shows torn sleeve.",அரவிந்த் கோட் #2 (3:12-3:24) & 3:26 படிக்கட்டு கேமரா பொய்யை நிரூபிக்கின்றன.
+C008_CON_CON_ARAVIND_ROOF_T,Aravind Keypad #2 & 3:26 Torn Sweater,கோட் #2 & 3:26 கிழிந்த ஸ்வெட்டர்
+C008_CON_CON_THENMOZHI_4X_A,"Confession: 2:30 east back push, white coat","வாக்குமூலம்: 2:30 கிழக்கு, வெள்ளை கோட்"
+C008_CON_CON_THENMOZHI_4X_B,"West yard, chest bruise, scrubs, alive 3:05","மேற்கு, மார்புக் காயம், பச்சை உடை, 3:05 உயிர்"
+C008_CON_CON_THENMOZHI_4X_D,"Wrong side (west not east), wrong direction (frontal bruise not back), wrong clothes (green scrubs), impossible time (ICU till 3 AM).","மேற்குப் புறம், மார்புக் காயம், பச்சை உடை, ICU கேமரா என அனைத்தும் வாக்குமூலத்தை மறுக்கின்றன."
+C008_CON_CON_THENMOZHI_4X_T,Nurse Confession Fails All Physical Evidence,செவிலியர் வாக்குமூலம் 4 ஆதாரங்களிலும் தவறு
+C008_CONN_CN_ARAVIND_GUILT,1:55 AM dose edit + 3:12 keypad + 3:26 torn sleeve prove Aravind's guilt.,"மருந்துத் திருத்தம், கீபேட் #2 மற்றும் கிழிந்த ஸ்வெட்டர் அரவிந்தை நிரூபிக்கின்றன."
+C008_CONN_CN_DISPROVE_CONF,Post-mortem & ICU camera expose Thenmozhi's false confession.,பிரேதப் பரிசோதனையும் ICU கேமராவும் பொய் வாக்குமூலத்தை நிரூபிக்கின்றன.
+C008_DLG_BALAJI_GREET,Check the hospital canteen camera at 3 AM—I got midnight coffee there!,அதிகாலை 3 மணி கேண்டீன் கேமராவைச் சரிபாருங்கள்—நான் அங்கே காபி குடித்தேன்!
+C008_DLG_DR_ARAVIND_GREET,"Terrible loss for the hospital... I stayed in Casualty all night, let me help however I can.",மருத்துவமனைக்குப் பேரிழப்பு... இரவு முழுவதும் கேஷுவாலிட்டியில் இருந்தேன்.
+C008_DLG_DR_SHANTHI_GREET,Our OT log shows me inside Theatre 1 for an emergency trauma surgery from 2:40 to 4:10 AM with four staff witnesses!,2:40 முதல் 4:10 வரை நான்கு ஊழியர்களுடன் அவசர அறுவை சிகிச்சையில் இருந்தேன்!
+C008_DLG_THENMOZHI_GREET,I pushed Dr. Chidambaram from behind off the east parapet at 2:30 AM while he wore his white coat. Close the file.,2:30க்குக் கிழக்குப் பக்கமாக வெள்ளை கோட்டில் நின்ற அவரைப் பின்னால் தள்ளினேன்.
+C008_DLG_WARD_BOY_SELVA_GREET,Cleaner found Sir at 5:05 AM in the west generator yard! Check ICU & roof cameras too!,காலை 5:05க்கு மேற்கு ஜெனரேட்டர் பகுதியில் உடல் கிடந்தது!
+C008_ENDING_TXT,"Found in the doctors' duty room still wearing the grey sweater with a torn sleeve and fresh forearm scratch, Dr. Aravind surrenders quietly.",கிழிந்த ஸ்வெட்டர் மற்றும் கைக் காயத்துடன் மருத்துவர் அறையில் பிடிபட்ட அரவிந்த் சரணடைந்தார்.
+C008_EVR_DR_ARAVIND_C803,Code #2 at 3:12 AM?! Somebody must have seen my code!,3:12க்கு என் கோட் #2வா?! வேறு யாராவது பார்த்திருப்பார்கள்!
+C008_EVR_DR_ARAVIND_C805,That 1:55 AM ICU dosing edit on Ramu's chart... was just fixing a typo!,1:55க்கு ராமு கோப்பைத் திருத்தியது சாதாரண எழுத்துப் பிழைக்காக மட்டுமே!
+C008_EVR_THENMOZHI_C801,Chest bruise? West yard?! No—I thought nobody would look past my confession...,"மேற்குப் புறம், மார்பில் காயம்... என் வாக்குமூலத்திற்குப் பின் யாரும் சோதிக்க மாட்டார்கள் என நினைத்தேன்..."
+C008_HINT_1,"Test Nurse Thenmozhi's confession against Dr. Anitha's post-mortem: east vs west yard, back vs front shove, white coat vs green scrubs!","தேன்மொழியின் வாக்குமூலத்தை பிரேதப் பரிசோதனையுடன் ஒப்பிடுங்கள்: கிழக்கு vs மேற்கு, பின் vs முன் தள்ளுதல், வெள்ளை கோட் vs பச்சை உடை!"
+C008_HINT_2,Check ICU camera & roof keypad access logs: nurses don't even have the roof code—Doctors' Code #2 entered at 3:12 AM!,"ICU கேமரா மற்றும் மாடிக் கதவு கீபேட் பதிவைப் பாருங்கள்—செவிலியர்களுக்கு கோட் இல்லை, டாக்டர் கோட் #2 3:12க்கு நுழைந்தது!"
+C008_HINT_3,Check the electronic ICU chart audit trail (1:55 AM login edit) and Dr. Aravind's torn grey sweater sleeve!,1:55 AM மின்னணு கோப்புத் திருத்தப் பதிவையும் அரவிந்தின் கிழிந்த ஸ்வெட்டர் கையையும் பாருங்கள்!
+C008_INIT_DESC,"Senior surgeon Dr. Chidambaram fell from the hospital roof. By 8 AM, night nurse Thenmozhi walks in and calmly confesses—something feels wrong.",மருத்துவமனை மாடியிலிருந்து மூத்த மருத்துவர் சிதம்பரம் விழுந்து இறந்தார். காலை 8 மணிக்கு செவிலியர் தேன்மொழி தானே கொன்றதாக வாக்குமூலம் அளிக்கிறார்!
+C008_MET_METHOD_BACK_EAST_PUSH,Push from behind over east parapet,கிழக்கு மாடியில் பின்புறம் தள்ளுதல்
+C008_MET_METHOD_ROOF_SHOVE,Frontal chest shove over west roof parapet,மார்பில் முன்புறமாகத் தள்ளி மேற்கு மாடியிலிருந்து வீழ்த்தல்
+C008_MET_METHOD_SEDATIVE_OVERDOSE,Fatal ICU sedative injection,ICU ஊசி மருந்து
+C008_MOT_MOTIVE_EXPIRED_MEDS,Expired Medicines Dispute,காலாவதி மருந்து சர்ச்சை
+C008_MOT_MOTIVE_HARASSMENT_CONFESSION,Harassment (Claimed False Confession),தொல்லை (தவறான வாக்குமூலம்)
+C008_MOT_MOTIVE_MEDICAL_RECORD_COVERUP,Hide Falsified ICU Dosing Record,திருத்தப்பட்ட ICU மருத்துவப் பதிவை மறைக்க
+C008_NEWS_BODY,"Roof keypad logs, staircase footage, and an ICU dosing audit trail cleared Nurse Thenmozhi and led to Dr. Aravind's arrest.",மாடிக் கீபேட் பதிவு மற்றும் ICU கோப்புத் தணிக்கை மூலம் செவிலியர் தேன்மொழி நிரபராதி என நிரூபிக்கப்பட்டு டாக்டர் அரவிந்த் கைது செய்யப்பட்டார்.
+C008_NEWS_HEAD,Junior Doctor Arrested in Surgeon's Death; Nurse's Confession Proved False,அறுவை சிகிச்சை நிபுணர் மரணம்: இளநிலை மருத்துவர் கைது; செவிலியர் வாக்குமூலம் பொய் என நிரூபணம்
+C008_Q_BALAJI_1,Did anyone fight over expired stock?,மருந்து சர்ச்சை என்னவானது?
+C008_Q_DR_ARAVIND_1,Did you ever go up to the hospital roof around 3:10 AM?,அதிகாலை 3:10க்கு மருத்துவமனை மாடிக்குச் சென்றீர்களா?
+C008_Q_DR_SHANTHI_1,Did Dr. Aravind have his own roof code?,டாக்டர் அரவிந்திற்கு மாடி கீபேட் கோட் இருந்ததா?
+C008_Q_THENMOZHI_1,"How did you unlock the doctors-only roof keypad, and why do ICU cameras show you at 2:00-3:00?",மருத்துவர்கள் மட்டுமே திறக்கும் மாடிக் கதவை எப்படித் திறந்தீர்கள்? 2:00-3:00 வரை நீங்கள் ICU கேமராவில் இருக்கிறீர்களே!
+C008_Q_WARD_BOY_SELVA_1,Was Nurse Thenmozhi out of ICU between 2 and 3 AM?,2 முதல் 3 மணி வரை தேன்மொழி வெளியே சென்றாரா?
+C008_ROLE_BALAJI,Hospital Administrator,மருத்துவமனை நிர்வாகி
+C008_ROLE_DR_ARAVIND,Junior Night Doctor,இரவுப் பணி இளநிலை மருத்துவர்
+C008_ROLE_DR_SHANTHI,Anaesthetist,மயக்க மருந்து நிபுணர்
+C008_ROLE_THENMOZHI,Night-Shift Nurse (False Confessor),இரவு செவிலியர் (தவறான ஒப்புதல்)
+C008_ROLE_WARD_BOY_SELVA,ICU Helper (Complainant),ICU உதவியாளர் (புகார்தாரர்)
+C008_SUS_BALAJI,Mr. Balaji,பாலாஜி
+C008_SUS_BALAJI_ALIBI,Canteen camera places him downstairs at 3:00 AM.,அதிகாலை 3 மணிக்குக் கேண்டீன் கேமராவில் பதிவானவர்.
+C008_SUS_BALAJI_PERS,Blunt bureaucrat,கண்டிப்பான நிர்வாக அதிகாரி
+C008_SUS_BALAJI_REL,Fought over expired medicines,காலாவதி மருந்து தகராறு
+C008_SUS_BALAJI_ROUT,Admin wing,நிர்வாகப் பகுதி
+C008_SUS_DR_ARAVIND,Dr. Aravind,டாக்டர் அரவிந்த்
+C008_SUS_DR_ARAVIND_ALIBI,Claims he stayed inside Casualty ward all night.,இரவு முழுவதும் அவசர சிகிச்சைப் பிரிவில் இருந்தேன்.
+C008_SUS_DR_ARAVIND_PERS,"Exhausted, eager to assist, wearing torn grey sweater",கிழிந்த சாம்பல் ஸ்வெட்டர் அணிந்த பதற்றமான மருத்துவர்
+C008_SUS_DR_ARAVIND_REL,Secretly engaged to Nurse Thenmozhi; made ICU dose mistake,தேன்மொழியின் வருங்கால கணவர்; தவறான மருந்து அளவு திருத்தியவர்
+C008_SUS_DR_ARAVIND_ROUT,Doctors duty room,மருத்துவர் அறை
+C008_SUS_DR_SHANTHI,Dr. Shanthi,டாக்டர் சாந்தி
+C008_SUS_DR_SHANTHI_ALIBI,Operation Theatre emergency surgery 2:40-4:10 AM (OT log verified).,2:40-4:10 வரை அவசர அறுவை சிகிச்சையில் இருந்தார்.
+C008_SUS_DR_SHANTHI_PERS,"Focused, clinical",கடமையுணர்வு கொண்ட மருத்துவர்
+C008_SUS_DR_SHANTHI_REL,Quarrelled over an earlier surgery,அறுவை சிகிச்சை தகராறு
+C008_SUS_DR_SHANTHI_ROUT,OT Corridor,அறுவை சிகிச்சைக் கூடம்
+C008_SUS_THENMOZHI,Nurse Thenmozhi,செவிலியர் தேன்மொழி
+C008_SUS_THENMOZHI_ALIBI,Confessed pushing from behind on EAST roof at 2:30 AM (white coat) — completely false!,2:30க்கு கிழக்கு மாடியில் வெள்ளை கோட்டில் தள்ளியதாகப் பொய் வாக்குமூலம்.
+C008_SUS_THENMOZHI_PERS,"Calm, self-sacrificing, hiding grief","அமைதியான, அன்பிற்காகப் பழி ஏற்கும் செவிலியர்"
+C008_SUS_THENMOZHI_REL,Secretly engaged to Dr. Aravind; saw him shake at 3:30,அரவிந்தைக் காக்கப் பொய் வாக்குமூலம் அளித்தவர்
+C008_SUS_THENMOZHI_ROUT,Police inquiry bench,காவல் நிலைய இருக்கை
+C008_TITLE,Case 8: The Confession,வழக்கு 8: ஒப்புதல் வாக்குமூலம்
+C008_TL_TL_C8_EDIT,Aravind alters dead patient Ramu's dose; Chidambaram discovers edit at 2:30.,"1:55க்கு அரவிந்த் ராமுவின் மருந்து அளவைத் திருத்த, 2:30க்கு சிதம்பரம் கண்டறிகிறார்."
+C008_TL_TL_C8_ICU,Dr. Chidambaram walks upstairs; Thenmozhi proven at ICU desk; Shanthi in OT.,3:05க்கு சிதம்பரம் மேலே செல்கிறார்; தேன்மொழி ICUவில் உள்ளார்.
+C008_TL_TL_C8_SHOVE,"Aravind unlocks roof (Code #2), shoves surgeon from front over west parapet, exits 3:24.",கோட் #2 மூலம் அரவிந்த் மாடிக்கு வந்து முன்புறம் தள்ளி 3:24க்கு வெளியேறுகிறார்.
+C008_VICTIM_COD,Fatal fall in WEST generator yard; frontal chest bruise; green scrubs & grey sweater,மேற்கு ஜெனரேட்டர் பகுதி வீழ்ச்சி; மார்பின் முன்புறம் காயம்
+C008_VICTIM_NAME,Dr. Chidambaram,டாக்டர் சிதம்பரம்
+C008_VICTIM_OCC,Senior Surgeon,மூத்த அறுவை சிகிச்சை நிபுணர்
+C008_VICTIM_REL,Caught ICU Ramu chart edit before morning report,ICU மருத்துவக் கோப்புத் திருத்தத்தைக் கண்டறிந்தவர்
+C008_WIT_WARD_BOY_SELVA,ICU Ward Boy Selva,வார்டு பாய் செல்வா

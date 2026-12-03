@@ -1,0 +1,56 @@
+{
+    "npc_id":  "sundaramoorthy",
+    "name_key":  "C002_SUS_SUNDARAMOORTHY",
+    "role_key":  "C002_ROLE_SUNDARAMOORTHY",
+    "greeting_key":  "C002_DLG_SUNDARAMOORTHY_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_alibi",
+                          "category":  "whereabouts",
+                          "question_key":  "C002_Q_SUNDARAMOORTHY_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C002_A_SUNDARAMOORTHY_1_1",
+                                                "answer_type":  "lying",
+                                                "grant_statement":  "stmt_mgr_left_1045"
+                                            }
+                                        ]
+                      },
+                      {
+                          "id":  "q_cert",
+                          "category":  "finances",
+                          "question_key":  "C002_Q_SUNDARAMOORTHY_2",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "found_c209",
+                                                "answer_key":  "C002_A_SUNDARAMOORTHY_2_1",
+                                                "answer_type":  "evasive"
+                                            },
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C002_A_SUNDARAMOORTHY_2_2",
+                                                "answer_type":  "evasive"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "c206":  {
+                                            "answer_key":  "C002_EVR_SUNDARAMOORTHY_C206",
+                                            "answer_type":  "evasive"
+                                        },
+                               "c202":  {
+                                            "answer_key":  "C002_EVR_SUNDARAMOORTHY_C202",
+                                            "answer_type":  "evasive"
+                                        },
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

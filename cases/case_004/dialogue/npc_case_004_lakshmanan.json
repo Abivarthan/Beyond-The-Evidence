@@ -1,0 +1,28 @@
+{
+    "npc_id":  "lakshmanan",
+    "name_key":  "C004_SUS_LAKSHMANAN",
+    "role_key":  "C004_ROLE_LAKSHMANAN",
+    "greeting_key":  "C004_DLG_LAKSHMANAN_GREET",
+    "questions":  [
+                      {
+                          "id":  "q_lak",
+                          "category":  "whereabouts",
+                          "question_key":  "C004_Q_LAKSHMANAN_1",
+                          "required_flag":  "",
+                          "repeatable":  true,
+                          "responses":  [
+                                            {
+                                                "condition_flag":  "",
+                                                "answer_key":  "C004_A_LAKSHMANAN_1_1",
+                                                "answer_type":  "truthful"
+                                            }
+                                        ]
+                      }
+                  ],
+    "evidence_reactions":  {
+                               "default":  {
+                                               "answer_key":  "DLG_GENERIC_EV_UNKNOWN",
+                                               "answer_type":  "truthful"
+                                           }
+                           }
+}

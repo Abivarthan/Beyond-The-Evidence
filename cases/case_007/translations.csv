@@ -1,0 +1,106 @@
+keys,en,ta
+C007_A_ARUMUGAM_1_1,"No real pause! And the famous pot-balance stunt happened right before any break, so I never moved!",தொடர்ச்சியாக நடந்தது! அந்தக் குட நடனம் கூட இடைவேளைக்கு முன்பே முடிந்துவிட்டது!
+C007_A_ILANGO_1_1,"Yes, 15 minutes for thaali pooja (10:05-10:20)! And the pot-balance stunt came AFTER the break!",ஆமாம்! 10:05-10:20 தாலி பூஜை இடைவேளை; குட நடனம் இடைவேளைக்குப் பிறகே நடந்தது!
+C007_A_PRIYA_REELS_1_1,"Ilango at 10:10, Selvam at 10:08, Tamilarasi at 10:12! Only Arumugam appears at 10:01 and 10:24—COMPLETELY MISSING in between!","இளங்கோ (10:10), செல்வம் (10:08), தமிழரசி (10:12) அனைவரும் உள்ளனர்; ஆறுமுகம் 10:01 மற்றும் 10:24ல் மட்டுமே உள்ளார்—இடைவேளையில் இல்லை!"
+C007_A_RAJU_1_1,Arumugam from Sub-Registrar office told him 'let us talk quietly during tonight's festival'!,சார்-பதிவாளர் உதவியாளர் ஆறுமுகம் திருவிழாவின் போது தனியாகப் பேசலாம் என்றார்!
+C007_A_SELVAM_1_1,Right AFTER our 10:05-10:20 pooja break! Anyone saying 'before the break' wasn't watching!,10:05-10:20 பூஜை இடைவேளைக்குப் பிறகு! முன் நடந்தது எனச் சொல்பவர் அங்கே இல்லை!
+C007_A_TAMILARASI_1_1,A man in a white shirt hurried out of the back lane around 10:15 PM—with red kumkum dust by his shoes!,10:15க்கு வெள்ளைச் சட்டையில் ஒருவர் பின் சந்திலிருந்து வேகமாக வந்தார்!
+C007_BOARD_DESC,Rebuild the 15-minute thaali pooja break using crowd phone photos & reels.,கிராமத்தினர் புகைப்படங்கள் மூலம் 15 நிமிட இடைவேளையை ஆராயுங்கள்.
+C007_BOARD_TITLE,Festival Break Photo Map (10:05 - 10:20 PM),திருவிழா இடைவேளை புகைப்பட வரைபடம் (10:05 - 10:20)
+C007_BR_1_C1_S,10:10,10:10
+C007_BR_1_C1_V,Cleared: Stage steps drum photo,விடுவிப்பு: மேடைப் படி புகைப்படம்
+C007_BR_1_LBL,Ilango,இளங்கோ
+C007_BR_2_C1_S,10:08,10:08
+C007_BR_2_C1_V,Cleared: Green room rehearsal video,விடுவிப்பு: ஒப்பனை அறை வீடியோ
+C007_BR_2_LBL,Selvam,செல்வம்
+C007_BR_3_C1_S,10:12,10:12
+C007_BR_3_C1_V,Cleared: Prasadam stall photo,விடுவிப்பு: பிரசாதக் கடை புகைப்படம்
+C007_BR_3_LBL,Tamilarasi,தமிழரசி
+C007_BR_4_C1_S,10:01 -> 10:24,10:01 -> 10:24
+C007_BR_4_C1_V,ABSENT during 10:05-10:20 break + wrong pot-stunt order,10:05-10:20 இடைவேளையில் இல்லை & தவறான வரிசை
+C007_BR_4_LBL,Arumugam,ஆறுமுகம்
+C007_C701_DESC,Weapon + torn envelope + red kumkum dust scattered at office steps matching witness sighting of white-shirt man at 10:15.,"பித்தளை பேப்பர் வெயிட், கிழிந்த கடித உறை, வாசலில் சிதறிய சிவப்புக் குங்குமம்."
+C007_C701_NAME,Brass Paperweight & Doorstep Kumkum,பித்தளை பேப்பர் வெயிட் & வாசல் குங்குமம்
+C007_C702_DESC,"Killer took desk set, missing Veerasamy's backup set tucked inside his Tamil almanac: 17 transfers to nonexistent names!",மேசை நகல் எடுக்கப்பட்டாலும் தமிழ் பஞ்சாங்கத்தில் 17 போலி நில மாற்ற நகல்கள் இருந்தன!
+C007_C702_NAME,Almanac Backup Copies (17 Fake Land Transfers),பஞ்சாங்க நகல்கள் (17 போலி நிலப் பதிவுகள்)
+C007_C703_DESC,All 17 fake entries match Arumugam's register handwriting alongside unexplained bank cash deposits.,17 போலி பதிவுகளும் ஆறுமுகத்தின் கையெழுத்துடன் வங்கி வரவுகளோடு ஒத்துப்போகின்றன.
+C007_C703_NAME,Sub-Registrar Register Handwriting & Cash Deposits,சார்-பதிவாளர் பதிவேடு கையெழுத்து & வங்கிப் பணம்
+C007_C704_DESC,"Clears Ilango (10:10), Selvam (10:08), Tamilarasi (10:12); shows pot stunt AFTER break and Arumugam missing 10:01-10:24!","இளங்கோ, செல்வம், தமிழரசியை விடுவித்து ஆறுமுகம் 10:01-10:24 காணாமல் போனதை நிரூபிக்கிறது!"
+C007_C704_NAME,Compiled Crowd Phone Gallery (10:05-10:20 Break Map),திருவிழா புகைப்படத் தொகுப்பு (10:05-10:20 இடைவேளை)
+C007_C705_DESC,Fresh red kumkum dust matching the panchayat office doorstep.,பஞ்சாயத்து வாசல் குங்குமத்துடன் ஒத்த செருப்புத் தடம்.
+C007_C705_NAME,Red Kumkum Stain on Arumugam's Sandal,ஆறுமுகத்தின் செருப்பில் சிவப்புக் குங்குமம்
+C007_CIN_ARR,Arumugam is arrested on grievance day while 17 fake panchayat land records are annulled.,ஆறுமுகம் கைது செய்யப்பட்டு 17 போலி நிலப் பதிவுகளும் ரத்து செய்யப்பட்டன.
+C007_CIN_CONCL,Thirty villager phones became thirty silent witnesses to close Case 7.,பொதுமக்களின் போன் புகைப்படங்கள் திருவிழா மர்மத்தை விடுவித்தன.
+C007_CIN_CONF,"Read entry #1 from your Sub-Registrar ledger before the Collector's team, Arumugam.",ஆட்சியர் குழுவின் முன் உங்கள் பதிவேட்டின் முதல் போலிப் பதிவைப் படியுங்கள் ஆறுமுகம்.
+C007_CIN_DISC,"Torn envelope, scattered kumkum, and backup land copies tucked inside the Tamil almanac.","கிழிந்த உறை, குங்குமம், மற்றும் தமிழ் பஞ்சாங்கத்தில் பாதுகாக்கப்பட்ட நகல்கள்!"
+C007_CIN_OPEN,Half the town says they watched the dance—how could Veerasamy die behind the temple?,ஊரே கரகாட்டம் பார்த்துக் கொண்டிருந்தபோது கோவில் பின்புறம் கொலை நடந்தது எப்படி?
+C007_COMPLAINT_TXT,"Sir, 4,000 people were near the temple—every suspect claims they watched the karakattam nonstop!",அனைவரும் கரகாட்டம் பார்த்துக் கொண்டிருந்தோம் என்கிறார்கள்—ஆனால் வீராசாமி கொல்லப்பட்டுக் கிடக்கிறார்!
+C007_CON_CON_ARUM_BREAK_A,"Claim: No break, pot stunt was before","கூற்று: இடைவேளை இல்லை, குட நடனம் முன்பே நடந்தது"
+C007_CON_CON_ARUM_BREAK_B,Photos prove break 10:05-10:20 & stunt after,"புகைப்படங்கள்: 10:05-10:20 இடைவேளை, குட நடனம் பின்"
+C007_CON_CON_ARUM_BREAK_D,"Arumugam claimed pot stunt ran before break and he never left, yet photos prove break existed & stunt ran AFTER.",குட நடனம் இடைவேளைக்குப் பிறகே நடந்தது; 10:01-10:24 வரை ஆறுமுகம் கூட்டத்தில் இல்லை.
+C007_CON_CON_ARUM_BREAK_T,Missed the Break & Stunt Sequence,இடைவேளையும் குட நடனமும் தவறான தகவல்
+C007_CONN_CN_BREAK_GAP,10:05-10:20 crowd gap aligns with 10:15 white-shirt doorstep sighting.,10:05-10:20 இடைவெளி 10:15 வாசல் சாட்சியத்துடன் பொருந்துகிறது.
+C007_CONN_CN_LAND_FRAUD,Almanac backups + register handwriting expose 17 fake transfers.,பஞ்சாங்க நகலும் பதிவேடு கையெழுத்தும் நில மோசடியை நிரூபிக்கின்றன.
+C007_DLG_ARUMUGAM_GREET,Such a peaceful festival ruined! I watched every minute from the third row.,திருவிழா இரவில் இப்படியா? நான் மூன்றாவது வரிசையில் முழு ஆட்டத்தையும் பார்த்தேன்.
+C007_DLG_ILANGO_GREET,"Yes we argued earlier, but at 10:10 during the break I carried the troupe drum—check the village gallery photo!",10:10க்கு நான் மேளம் தூக்கிச் சென்ற புகைப்படம் இருக்கிறது!
+C007_DLG_PRIYA_REELS_GREET,I collected 30 villagers' reels & phone photos from the whole 10:05-10:20 break!,10:05-10:20 இடைவேளை நேரத்து 30 கிராமத்தினர் புகைப்படங்களையும் சேகரித்தேன்!
+C007_DLG_RAJU_GREET,"When I locked up at 11:35 PM, Veerasamy sir lay dead at his desk! Check his Tamil almanac too!",11:35க்குப் பூட்டச் சென்ற போது வீராசாமி சார் இறந்து கிடந்தார்!
+C007_DLG_SELVAM_GREET,At 10:08 I was inside the green room with six dancers prepping for the pot-balance stunt!,10:08க்கு ஆறு கலைஞர்களுடன் ஒப்பனை அறையில் இருந்தேன்—வீடியோ உள்ளது!
+C007_DLG_TAMILARASI_GREET,At 10:12 PM during the tea break I was handing out laddu at the prasadam stall—five families photographed me!,10:12க்குப் பிரசாதம் கொடுத்த புகைப்படம் உள்ளது!
+C007_ENDING_TXT,"On Monday grievance day, Collector staff read the 17 fake entries from the Sub-Registrar's open ledger while Arumugam stands silent.",திங்கட்கிழமை குறைதீர் நாளில் 17 போலிப் பதிவுகளும் வாசிக்கப்பட்ட போது ஆறுமுகம் அதிர்ச்சியில் உறைந்தார்.
+C007_EVR_ARUMUGAM_C702,Seventeen land transfers?! Veerasamy misunderstood normal files!,17 நிலப் பதிவுகளா?! வீராசாமி தவறாகப் புரிந்துகொண்டிருப்பார்!
+C007_EVR_ARUMUGAM_C704,Maybe my third-row spot didn't show in phones between 10:01 and 10:24...,10:01 முதல் 10:24 வரை என் புகைப்படம் வராமல் போயிருக்கலாம்...
+C007_HINT_1,Ask Priya (reeling the festival) and suspects about the 15-minute 10:05-10:20 thaali pooja dance break!,10:05-10:20 தாலி பூஜை இடைவேளை பற்றிப் பிரியா மற்றும் சந்தேக நபர்களிடம் கேளுங்கள்!
+C007_HINT_2,Fill the Notebook Case Board (Break Crowd Photo Map): notice whose alibi makes a mistake about the pot-balance stunt!,வழக்குப் பலகை புகைப்பட வரைபடத்தில் குட நடனம் இடைவேளைக்கு முன் நடந்ததா பின் நடந்ததா எனச் சரிபாருங்கள்.
+C007_HINT_3,Inspect Veerasamy's Tamil almanac at the office and compare handwriting in Arumugam's Sub-Registrar register.,தமிழ் பஞ்சாங்கத்திலுள்ள நகல்களையும் சார்-பதிவாளர் பதிவேட்டுக் கையெழுத்தையும் ஒப்பிடுங்கள்.
+C007_INIT_DESC,"Panchayat clerk Veerasamy found killed in his office behind Mariamman Temple while 4,000 villagers watched the karakattam dance.",மாரியம்மன் கோவில் திருவிழா கரகாட்டத்தின் போது கோவில் பின்புற பஞ்சாயத்து அலுவலகத்தில் எழுத்தர் வீராசாமி கொல்லப்பட்டார்.
+C007_MET_METHOD_BRASS_PAPERWEIGHT,Brass paperweight blow during 15-min break,இடைவேளையின் போது பேப்பர் வெயிட்டால் தாக்குதல்
+C007_MET_METHOD_PRASAD_POISON,Poisoned festival prasadam,விஷப் பிரசாதம்
+C007_MET_METHOD_ROPE_STRANGLE,Flagpole rope strangulation,கயிற்றால் கழுத்து நெரிப்பு
+C007_MOT_MOTIVE_COOK_LICENCE,Rejected Temple Kitchen Licence,உரிமம் நிராகரிப்பு
+C007_MOT_MOTIVE_LAND_RECORD_FRAUD,Cover Up 17 Fake Land-Record Transfers,17 போலி நிலப் பதிவு மோசடியை மறைக்க
+C007_MOT_MOTIVE_TROUPE_PAY,Blocked Dance Performance Payment,நிகழ்ச்சித் தொகை நிறுத்தம்
+C007_NEWS_BODY,"Using crowd festival photos and almanac copies, police arrested registry assistant Arumugam for 17 fraudulent land transfers.",திருவிழா புகைப்படங்கள் மற்றும் பஞ்சாங்க நகல்கள் மூலம் 17 போலி நிலப் பதிவு மோசடியை காவல்துறை வெளிப்படுத்தியது.
+C007_NEWS_HEAD,Registry Assistant Arrested in Clerk's Murder; Land Fraud Exposed,பஞ்சாயத்து எழுத்தர் கொலை: சார்-பதிவாளர் உதவியாளர் கைது; நில மோசடி அம்பலம்
+C007_Q_ARUMUGAM_1,Walk me through the dance sequence—did anything pause around 10:05?,10:05 வாக்கில் நிகழ்ச்சியில் ஏதாவது இடைவேளை இருந்ததா?
+C007_Q_ILANGO_1,Was there a break at 10:05?,10:05க்கு இடைவேளை இருந்ததா?
+C007_Q_PRIYA_REELS_1,Show me who appears in the 10:05-10:20 break photos.,10:05-10:20 இடைவேளைப் படங்களில் யார் யார் இருக்கிறார்கள்?
+C007_Q_RAJU_1,Who came to talk gently with him?,யார் அவரிடம் அமைதியாகப் பேச வந்தார்கள்?
+C007_Q_SELVAM_1,When did the pot-balance stunt happen?,குட நடனம் எப்போது நடந்தது?
+C007_Q_TAMILARASI_1,Did you see anyone in white leaving the lane?,சந்தில் வெள்ளைச் சட்டையில் யாரையாவது பார்த்தீர்களா?
+C007_ROLE_ARUMUGAM,Sub-Registrar Assistant,சார்-பதிவாளர் உதவியாளர்
+C007_ROLE_ILANGO,President's Son,தலைவர் மகன்
+C007_ROLE_PRIYA_REELS,College Vlogger,கல்லூரி மாணவி
+C007_ROLE_RAJU,Panchayat Peon (Complainant),பஞ்சாயத்து ஊழியர் (புகார்தாரர்)
+C007_ROLE_SELVAM,Karakattam Troupe Leader,கரகாட்டக் குழுத் தலைவர்
+C007_ROLE_TAMILARASI,Temple Cook,கோவில் சமையலர்
+C007_SUS_ARUMUGAM,Arumugam,ஆறுமுகம்
+C007_SUS_ARUMUGAM_ALIBI,Claims he watched the whole dance nonstop and saw the pot-balance stunt right before the break.,இடைவேளையின்றி ஆட்டம் பார்த்தேன்—குட நடனம் இடைவேளைக்கு முன்பே நடந்தது என்கிறார்.
+C007_SUS_ARUMUGAM_PERS,"Soft-spoken, friendly, white shirt with red kumkum sandal",மென்மையாகப் பேசும் வெள்ளைச் சட்டை அதிகாரி
+C007_SUS_ARUMUGAM_REL,Forged 17 fake panchayat land transfers,17 போலி நிலப் பதிவுகள் செய்தவர்
+C007_SUS_ARUMUGAM_ROUT,Sub-Registrar counter,பதிவாளர் அலுவலகம்
+C007_SUS_ILANGO,Ilango,இளங்கோ
+C007_SUS_ILANGO_ALIBI,Stage steps at 10:10 PM carrying drum (photo verified).,10:10க்கு மேடைப் படியில் மேளம் தூக்கிய புகைப்படம் உள்ளது.
+C007_SUS_ILANGO_PERS,"Impatient youth who fought over Rs. 5,000","ரூ. 5,000 தகராறு செய்த இளைஞர்"
+C007_SUS_ILANGO_REL,Owed Veerasamy money,வீராசாமிக்குப் பணம் கொடுக்க வேண்டியவர்
+C007_SUS_ILANGO_ROUT,Stage steps,மேடைப் படி
+C007_SUS_SELVAM,Selvam,செல்வம்
+C007_SUS_SELVAM_ALIBI,Green-room video 10:08 with six dancers.,10:08க்கு 6 கலைஞர்களுடன் ஒப்பனை அறை வீடியோ.
+C007_SUS_SELVAM_PERS,Loud organiser stressed over payouts,பணம் கொடுக்காததால் கோபமான கலைஞர்
+C007_SUS_SELVAM_REL,Argued over payment approvals,நிகழ்ச்சித் தொகை தகராறு
+C007_SUS_SELVAM_ROUT,Green room tent,ஒப்பனைக் கூடம்
+C007_SUS_TAMILARASI,Tamilarasi,தமிழரசி
+C007_SUS_TAMILARASI_ALIBI,Prasadam counter photo at 10:12 PM.,10:12க்கு பிரசாத கவுண்டர் புகைப்படம்.
+C007_SUS_TAMILARASI_PERS,Bitter over licence delay,உரிமம் தாமதத்தால் வருத்தப்பட்டவர்
+C007_SUS_TAMILARASI_REL,Prasadam counter volunteer,பிரசாத கவுண்டர்
+C007_SUS_TAMILARASI_ROUT,Prasadam stall,பிரசாதக் கடை
+C007_TITLE,Case 7: Festival Night,வழக்கு 7: திருவிழா இரவு
+C007_TL_TL_C7_BREAK,"15-min thaali pooja break (10:05-10:20); crowd reels record Selvam, Ilango, Tamilarasi.",10:05-10:20 இடைவேளையில் மற்ற மூவரும் புகைப்படங்களில் பதிவானார்கள்.
+C007_TL_TL_C7_FRAUD,Dance starts; Veerasamy hides backup land-fraud copies in Tamil almanac.,"ஆட்டம் தொடங்க, வீராசாமி பஞ்சாங்கத்தில் நகல்களைப் பாதுகாத்தார்."
+C007_TL_TL_C7_MURDER,"Arumugam kills Veerasamy with paperweight during break, returns to crowd by 10:24.",இடைவேளையில் ஆறுமுகம் கொலை செய்துவிட்டு 10:24க்கு கூட்டத்தில் சேர்ந்தார்.
+C007_VICTIM_COD,Blow with heavy brass paperweight; red kumkum scattered on doorstep,பித்தளை பேப்பர் வெயிட்டால் அடி; வாசலில் குங்குமம்
+C007_VICTIM_NAME,Veerasamy,வீராசாமி
+C007_VICTIM_OCC,Panchayat Clerk,பஞ்சாயத்து எழுத்தர்
+C007_VICTIM_REL,Quiet clerk who kept backup photocopies inside Tamil almanac,பஞ்சாங்கத்தில் நகல்கள் வைத்திருந்த நேர்மையான எழுத்தர்
+C007_WIT_PRIYA_REELS,Priya (Festival Reels),பிரியா (வீடியோ பதிவு)
+C007_WIT_RAJU,Peon Raju,அலுவலகப் பணியாளர் ராஜு

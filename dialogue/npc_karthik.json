@@ -1,0 +1,28 @@
+{
+  "npc_id": "karthik",
+  "name_key": "NPC_KARTHIK_NAME",
+  "role_key": "ROLE_RESIDENT",
+  "greeting_key": "DLG_KAVITHA_GREET",
+  "questions": [
+    {
+      "id": "q_last_seen",
+      "category": "last_seen",
+      "question_key": "Q_LAST_SEEN",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_KAVITHA_LAST_SEEN",
+          "answer_type": "truthful"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

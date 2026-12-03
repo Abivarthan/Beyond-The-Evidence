@@ -1,0 +1,263 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://UI/notebook_ui.gd" id="1_nb_script"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dim"]
+bg_color = Color(0.03, 0.04, 0.07, 0.8)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_book"]
+bg_color = Color(0.09, 0.12, 0.17, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85, 0.72, 0.38, 0.92)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+bg_color = Color(0.14, 0.18, 0.25, 0.95)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="NotebookUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nb_script")
+
+[node name="DimBackground" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dim")
+
+[node name="MarginSafe" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 22.0
+offset_top = 14.0
+offset_right = -22.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BookPanel" type="PanelContainer" parent="MarginSafe"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_book")
+
+[node name="OuterMargin" type="MarginContainer" parent="MarginSafe/BookPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 14
+
+[node name="OuterVBox" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderRow" type="HBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.88, 0.45, 1)
+theme_override_font_sizes/font_size = 20
+text = "Detective Notebook"
+autowrap_mode = 3
+
+[node name="TextSizeButton" type="Button" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/HeaderRow"]
+custom_minimum_size = Vector2(126, 44)
+layout_mode = 2
+text = "Text: Normal"
+
+[node name="CCTVButton" type="Button" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/HeaderRow"]
+custom_minimum_size = Vector2(100, 44)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.88, 1, 1)
+text = "CCTV"
+
+[node name="AccuseButton" type="Button" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/HeaderRow"]
+custom_minimum_size = Vector2(130, 44)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.72, 0.45, 1)
+text = "Accuse"
+
+[node name="CloseButton" type="Button" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/HeaderRow"]
+custom_minimum_size = Vector2(110, 44)
+layout_mode = 2
+text = "Close"
+
+[node name="TabScroll" type="ScrollContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+vertical_scroll_mode = 0
+
+[node name="TabRow" type="HBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/TabScroll"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ContentStack" type="PanelContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="OverviewScroll" type="ScrollContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack"]
+layout_mode = 2
+
+[node name="OverviewList" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/OverviewScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="SuspectsScroll" type="ScrollContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack"]
+visible = false
+layout_mode = 2
+
+[node name="SuspectsList" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/SuspectsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="EvidenceScroll" type="ScrollContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack"]
+visible = false
+layout_mode = 2
+
+[node name="EvidenceList" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/EvidenceScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="StatementsScroll" type="ScrollContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack"]
+visible = false
+layout_mode = 2
+
+[node name="StatementsRoot" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/StatementsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="FilterScroll" type="ScrollContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/StatementsScroll/StatementsRoot"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+vertical_scroll_mode = 0
+
+[node name="StmtFilterRow" type="HBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/StatementsScroll/StatementsRoot/FilterScroll"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatementsList" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/StatementsScroll/StatementsRoot"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="TimelineScroll" type="ScrollContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack"]
+visible = false
+layout_mode = 2
+
+[node name="TimelineRoot" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/TimelineScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="TimelineList" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/TimelineScroll/TimelineRoot"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="AddFactRow" type="HBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/TimelineScroll/TimelineRoot"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TimeInput" type="LineEdit" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/TimelineScroll/TimelineRoot/AddFactRow"]
+custom_minimum_size = Vector2(110, 44)
+layout_mode = 2
+placeholder_text = "HH:MM"
+
+[node name="FactInput" type="LineEdit" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/TimelineScroll/TimelineRoot/AddFactRow"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Add note..."
+
+[node name="AddFactButton" type="Button" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/TimelineScroll/TimelineRoot/AddFactRow"]
+custom_minimum_size = Vector2(110, 44)
+layout_mode = 2
+text = "Add"
+
+[node name="ConnectionsScroll" type="ScrollContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack"]
+visible = false
+layout_mode = 2
+
+[node name="ConnRoot" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="PickerTitleLabel" type="Label" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll/ConnRoot"]
+layout_mode = 2
+text = "Select 2 or more items to connect:"
+autowrap_mode = 3
+
+[node name="PickerItemsBox" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll/ConnRoot"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="NoteControlsRow" type="HBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll/ConnRoot"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PresetOption" type="OptionButton" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll/ConnRoot/NoteControlsRow"]
+custom_minimum_size = Vector2(170, 44)
+layout_mode = 2
+
+[node name="NoteInput" type="LineEdit" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll/ConnRoot/NoteControlsRow"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Explain how they connect..."
+
+[node name="SaveConnButton" type="Button" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll/ConnRoot/NoteControlsRow"]
+custom_minimum_size = Vector2(150, 44)
+layout_mode = 2
+text = "Save Link"
+
+[node name="CancelEditButton" type="Button" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll/ConnRoot/NoteControlsRow"]
+visible = false
+custom_minimum_size = Vector2(100, 44)
+layout_mode = 2
+text = "Cancel"
+
+[node name="SavedTitleLabel" type="Label" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll/ConnRoot"]
+layout_mode = 2
+text = "Saved Connections"
+
+[node name="SavedList" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/ConnectionsScroll/ConnRoot"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="MatrixScroll" type="ScrollContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack"]
+visible = false
+layout_mode = 2
+
+[node name="MatrixList" type="VBoxContainer" parent="MarginSafe/BookPanel/OuterMargin/OuterVBox/ContentStack/MatrixScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10

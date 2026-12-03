@@ -1,0 +1,83 @@
+{
+  "npc_id": "murugan",
+  "name_key": "NPC_MURUGAN_NAME",
+  "role_key": "ROLE_TEA_SHOP",
+  "greeting_key": "DLG_MURUGAN_GREET",
+  "questions": [
+    {
+      "id": "q_last_seen",
+      "category": "last_seen",
+      "question_key": "Q_LAST_SEEN",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "found_evidence_test",
+          "answer_key": "DLG_MURUGAN_LAST_SEEN_FLAG",
+          "answer_type": "truthful"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_MURUGAN_LAST_SEEN_DEF",
+          "answer_type": "incomplete"
+        }
+      ]
+    },
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_MURUGAN_WHERE",
+          "answer_type": "truthful"
+        }
+      ]
+    },
+    {
+      "id": "q_suspicious",
+      "category": "suspicious",
+      "question_key": "Q_SUSPICIOUS",
+      "required_flag": "",
+      "repeatable": false,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_MURUGAN_SUSPICIOUS",
+          "answer_type": "truthful"
+        }
+      ]
+    },
+    {
+      "id": "q_unlocked_receipt",
+      "category": "suspicious",
+      "question_key": "Q_UNLOCKED_FLAG",
+      "required_flag": "found_evidence_test",
+      "repeatable": false,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "DLG_MURUGAN_UNLOCKED",
+          "answer_type": "truthful"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "ev_torn_receipt": {
+      "answer_key": "DLG_MURUGAN_EV_RECEIPT",
+      "answer_type": "truthful"
+    },
+    "ev_muddy_boot": {
+      "answer_key": "DLG_MURUGAN_EV_BOOT",
+      "answer_type": "evasive"
+    },
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}

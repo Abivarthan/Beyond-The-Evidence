@@ -1,0 +1,473 @@
+{
+    "schema_version":  1,
+    "case_id":  "case_007",
+    "level_number":  7,
+    "title_key":  "C007_TITLE",
+    "difficulty_tier":  2,
+    "category":  "multi_suspect",
+    "initial_description_key":  "C007_INIT_DESC",
+    "crime_location_id":  "sub_registrar_office",
+    "crime_scene_area":  {
+                             "position":  [
+                                              -2,
+                                              0,
+                                              -72
+                                          ]
+                         },
+    "initial_flags":  [
+
+                      ],
+    "post_solve_flag":  "case_007_solved",
+    "hints":  [
+                  "C007_HINT_1",
+                  "C007_HINT_2",
+                  "C007_HINT_3"
+              ],
+    "victim":  {
+                   "id":  "victim_veerasamy",
+                   "name_key":  "C007_VICTIM_NAME",
+                   "age":  50,
+                   "occupation_key":  "C007_VICTIM_OCC",
+                   "last_known_location_id":  "sub_registrar_office",
+                   "relationships_key":  "C007_VICTIM_REL",
+                   "visible_cause_of_death_key":  "C007_VICTIM_COD",
+                   "estimated_time_of_death":  "22:05 - 22:20 (During 15-min dance break)"
+               },
+    "complaint":  {
+                      "complainant_npc_id":  "raju",
+                      "complaint_text_key":  "C007_COMPLAINT_TXT",
+                      "arrival_condition":  "case_start",
+                      "dialogue_file":  "dialogue/npc_case_007_raju.json"
+                  },
+    "suspects":  [
+                     {
+                         "id":  "arumugam",
+                         "name_key":  "C007_SUS_ARUMUGAM",
+                         "personality_key":  "C007_SUS_ARUMUGAM_PERS",
+                         "relationship_key":  "C007_SUS_ARUMUGAM_REL",
+                         "claimed_alibi_key":  "C007_SUS_ARUMUGAM_ALIBI",
+                         "routine_key":  "C007_SUS_ARUMUGAM_ROUT",
+                         "home_location_id":  "sub_registrar_office",
+                         "location_id":  "LOC_SUB_REGISTRAR",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                4,
+                                                0,
+                                                -78
+                                            ],
+                         "spawn_yaw_deg":  180,
+                         "shirt_color":  [
+                                             0.92,
+                                             0.9,
+                                             0.84
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_007_arumugam.json"
+                     },
+                     {
+                         "id":  "ilango",
+                         "name_key":  "C007_SUS_ILANGO",
+                         "personality_key":  "C007_SUS_ILANGO_PERS",
+                         "relationship_key":  "C007_SUS_ILANGO_REL",
+                         "claimed_alibi_key":  "C007_SUS_ILANGO_ALIBI",
+                         "routine_key":  "C007_SUS_ILANGO_ROUT",
+                         "home_location_id":  "sub_registrar_office",
+                         "location_id":  "LOC_TEMPLE",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -8,
+                                                0,
+                                                -76
+                                            ],
+                         "spawn_yaw_deg":  0,
+                         "shirt_color":  [
+                                             0.42,
+                                             0.56,
+                                             0.72
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_007_ilango.json"
+                     },
+                     {
+                         "id":  "selvam",
+                         "name_key":  "C007_SUS_SELVAM",
+                         "personality_key":  "C007_SUS_SELVAM_PERS",
+                         "relationship_key":  "C007_SUS_SELVAM_REL",
+                         "claimed_alibi_key":  "C007_SUS_SELVAM_ALIBI",
+                         "routine_key":  "C007_SUS_SELVAM_ROUT",
+                         "home_location_id":  "sub_registrar_office",
+                         "location_id":  "LOC_TEMPLE",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                -10,
+                                                0,
+                                                -70
+                                            ],
+                         "spawn_yaw_deg":  90,
+                         "shirt_color":  [
+                                             0.76,
+                                             0.42,
+                                             0.28
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_007_selvam.json"
+                     },
+                     {
+                         "id":  "tamilarasi",
+                         "name_key":  "C007_SUS_TAMILARASI",
+                         "personality_key":  "C007_SUS_TAMILARASI_PERS",
+                         "relationship_key":  "C007_SUS_TAMILARASI_REL",
+                         "claimed_alibi_key":  "C007_SUS_TAMILARASI_ALIBI",
+                         "routine_key":  "C007_SUS_TAMILARASI_ROUT",
+                         "home_location_id":  "sub_registrar_office",
+                         "location_id":  "LOC_TEMPLE",
+                         "spawn_mode":  "spawn",
+                         "spawn_position":  [
+                                                8,
+                                                0,
+                                                -72
+                                            ],
+                         "spawn_yaw_deg":  -90,
+                         "shirt_color":  [
+                                             0.68,
+                                             0.36,
+                                             0.56
+                                         ],
+                         "dialogue_file":  "dialogue/npc_case_007_tamilarasi.json"
+                     }
+                 ],
+    "witnesses":  [
+                      {
+                          "id":  "raju",
+                          "name_key":  "C007_WIT_RAJU",
+                          "role_key":  "C007_ROLE_RAJU",
+                          "location_id":  "LOC_POLICE_STATION",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -18.5,
+                                                 0,
+                                                 -14.5
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.52,
+                                              0.62,
+                                              0.44
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_007_raju.json"
+                      },
+                      {
+                          "id":  "priya_reels",
+                          "name_key":  "C007_WIT_PRIYA_REELS",
+                          "role_key":  "C007_ROLE_PRIYA_REELS",
+                          "location_id":  "LOC_TEMPLE",
+                          "spawn_mode":  "spawn",
+                          "spawn_position":  [
+                                                 -4,
+                                                 0,
+                                                 -68
+                                             ],
+                          "spawn_yaw_deg":  0,
+                          "shirt_color":  [
+                                              0.88,
+                                              0.48,
+                                              0.72
+                                          ],
+                          "dialogue_file":  "dialogue/npc_case_007_priya_reels.json"
+                      }
+                  ],
+    "other_npcs":  [
+
+                   ],
+    "evidence":  [
+                     {
+                         "id":  "c701",
+                         "name_key":  "C007_C701_NAME",
+                         "description_key":  "C007_C701_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "sub_registrar_office",
+                         "discovery_method":  "crime_scene_inspect",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "arumugam"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c7_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -2,
+                                                0.35,
+                                                -72
+                                            ]
+                     },
+                     {
+                         "id":  "c702",
+                         "name_key":  "C007_C702_NAME",
+                         "description_key":  "C007_C702_DESC",
+                         "type":  "document",
+                         "discovery_location_id":  "sub_registrar_office",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "arumugam"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c7_fraud"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                -3.2,
+                                                0.4,
+                                                -73
+                                            ]
+                     },
+                     {
+                         "id":  "c703",
+                         "name_key":  "C007_C703_NAME",
+                         "description_key":  "C007_C703_DESC",
+                         "type":  "financial",
+                         "discovery_location_id":  "sub_registrar_office",
+                         "discovery_method":  "container_search",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "arumugam"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c7_fraud"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                3.5,
+                                                0.4,
+                                                -77.5
+                                            ]
+                     },
+                     {
+                         "id":  "c704",
+                         "name_key":  "C007_C704_NAME",
+                         "description_key":  "C007_C704_DESC",
+                         "type":  "digital",
+                         "discovery_location_id":  "temple",
+                         "discovery_method":  "dialogue_reward",
+                         "relevance":  "required",
+                         "linked_suspects":  [
+                                                 "arumugam",
+                                                 "ilango",
+                                                 "selvam",
+                                                 "tamilarasi"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c7_break"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "verified_photo_gap"
+                     },
+                     {
+                         "id":  "c705",
+                         "name_key":  "C007_C705_NAME",
+                         "description_key":  "C007_C705_DESC",
+                         "type":  "physical",
+                         "discovery_location_id":  "sub_registrar_office",
+                         "discovery_method":  "town_inspect",
+                         "relevance":  "optional",
+                         "linked_suspects":  [
+                                                 "arumugam"
+                                             ],
+                         "linked_timeline_events":  [
+                                                        "tl_c7_murder"
+                                                    ],
+                         "required_flag":  "",
+                         "sets_flag":  "",
+                         "world_position":  [
+                                                4.5,
+                                                0.35,
+                                                -77
+                                            ]
+                     }
+                 ],
+    "cctv_cameras":  [
+
+                     ],
+    "motives":  [
+                    {
+                        "id":  "motive_land_record_fraud",
+                        "suspect_id":  "arumugam",
+                        "label_key":  "C007_MOT_MOTIVE_LAND_RECORD_FRAUD"
+                    },
+                    {
+                        "id":  "motive_troupe_pay",
+                        "suspect_id":  "selvam",
+                        "label_key":  "C007_MOT_MOTIVE_TROUPE_PAY"
+                    },
+                    {
+                        "id":  "motive_cook_licence",
+                        "suspect_id":  "tamilarasi",
+                        "label_key":  "C007_MOT_MOTIVE_COOK_LICENCE"
+                    }
+                ],
+    "accusation_methods":  [
+                               {
+                                   "id":  "method_brass_paperweight",
+                                   "label_key":  "C007_MET_METHOD_BRASS_PAPERWEIGHT"
+                               },
+                               {
+                                   "id":  "method_prasad_poison",
+                                   "label_key":  "C007_MET_METHOD_PRASAD_POISON"
+                               },
+                               {
+                                   "id":  "method_rope_strangle",
+                                   "label_key":  "C007_MET_METHOD_ROPE_STRANGLE"
+                               }
+                           ],
+    "timeline":  [
+                     {
+                         "id":  "tl_c7_fraud",
+                         "time":  "21:00",
+                         "description_key":  "C007_TL_TL_C7_FRAUD",
+                         "actor_id":  "victim_veerasamy",
+                         "supporting_evidence":  [
+                                                     "c702",
+                                                     "c703"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c7_break",
+                         "time":  "22:05",
+                         "description_key":  "C007_TL_TL_C7_BREAK",
+                         "actor_id":  "priya_reels",
+                         "supporting_evidence":  [
+                                                     "c704"
+                                                 ]
+                     },
+                     {
+                         "id":  "tl_c7_murder",
+                         "time":  "22:15",
+                         "description_key":  "C007_TL_TL_C7_MURDER",
+                         "actor_id":  "arumugam",
+                         "supporting_evidence":  [
+                                                     "c701",
+                                                     "c705"
+                                                 ]
+                     }
+                 ],
+    "contradictions":  [
+                           {
+                               "id":  "con_arum_break",
+                               "title_key":  "C007_CON_CON_ARUM_BREAK_T",
+                               "description_key":  "C007_CON_CON_ARUM_BREAK_D",
+                               "claim_a_key":  "C007_CON_CON_ARUM_BREAK_A",
+                               "evidence_b_key":  "C007_CON_CON_ARUM_BREAK_B",
+                               "required_clues":  [
+                                                      "c704"
+                                                  ],
+                               "required_statements":  [
+                                                           "stmt_arum_no_break",
+                                                           "stmt_selvam_pot_after"
+                                                       ],
+                               "required_flags":  {
+
+                                                  }
+                           }
+                       ],
+    "evidence_connections":  [
+                                 {
+                                     "id":  "cn_break_gap",
+                                     "clue_ids":  [
+                                                      "c704",
+                                                      "c701"
+                                                  ],
+                                     "note_key":  "C007_CONN_CN_BREAK_GAP"
+                                 },
+                                 {
+                                     "id":  "cn_land_fraud",
+                                     "clue_ids":  [
+                                                      "c702",
+                                                      "c703"
+                                                  ],
+                                     "note_key":  "C007_CONN_CN_LAND_FRAUD"
+                                 }
+                             ],
+    "location_unlocks":  [
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "sub_registrar_office",
+                                 "initial_unlocked":  true
+                             },
+                             {
+                                 "unlock_flag":  "",
+                                 "location_id":  "temple",
+                                 "initial_unlocked":  true
+                             }
+                         ],
+    "accusation_requirements":  {
+                                    "required_fields":  [
+                                                            "suspect",
+                                                            "motive",
+                                                            "evidence",
+                                                            "method"
+                                                        ],
+                                    "minimum_evidence_count":  3
+                                },
+    "ending":  {
+                   "news_report_key":  "C007_NEWS_BODY",
+                   "ending_text_key":  "C007_ENDING_TXT",
+                   "news_headline_key":  "C007_NEWS_HEAD",
+                   "arrest_sequence_id":  "case_007_arrest"
+               },
+    "case_board":  {
+                       "tab_title_key":  "NB_TAB_MATRIX",
+                       "title_key":  "C007_BOARD_TITLE",
+                       "description_key":  "C007_BOARD_DESC",
+                       "rows":  [
+                                    {
+                                        "label_key":  "C007_BR_1_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C007_BR_1_C1_S",
+                                                          "text_key":  "C007_BR_1_C1_V",
+                                                          "required_clue":  "c704",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "label_key":  "C007_BR_2_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C007_BR_2_C1_S",
+                                                          "text_key":  "C007_BR_2_C1_V",
+                                                          "required_clue":  "c704",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "label_key":  "C007_BR_3_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C007_BR_3_C1_S",
+                                                          "text_key":  "C007_BR_3_C1_V",
+                                                          "required_clue":  "c704",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    },
+                                    {
+                                        "label_key":  "C007_BR_4_LBL",
+                                        "cells":  [
+                                                      {
+                                                          "slot_key":  "C007_BR_4_C1_S",
+                                                          "text_key":  "C007_BR_4_C1_V",
+                                                          "required_clue":  "c704",
+                                                          "required_statement":  "",
+                                                          "required_flag":  ""
+                                                      }
+                                                  ]
+                                    }
+                                ]
+                   }
+}

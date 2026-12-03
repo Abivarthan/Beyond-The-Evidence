@@ -1,0 +1,75 @@
+{
+  "npc_id": "raghavan",
+  "name_key": "C000_SUS_RAGHAVAN",
+  "role_key": "C000_ROLE_MERCHANT",
+  "greeting_key": "C000_DLG_RAG_GREET",
+  "questions": [
+    {
+      "id": "q_whereabouts",
+      "category": "whereabouts",
+      "question_key": "Q_WHEREABOUTS",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "unlocked_cctv_bus",
+          "answer_key": "C000_A_RAG_WHERE_CAUGHT",
+          "answer_type": "evasive",
+          "grant_statement": "stmt_raghavan_alibi"
+        },
+        {
+          "condition_flag": "",
+          "answer_key": "C000_A_RAG_WHERE_ALIBI",
+          "answer_type": "lying",
+          "grant_statement": "stmt_raghavan_alibi"
+        }
+      ]
+    },
+    {
+      "id": "q_finances",
+      "category": "finances",
+      "question_key": "Q_FINANCES",
+      "required_flag": "found_clue_ledger",
+      "repeatable": false,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C000_A_RAG_LEDGER",
+          "answer_type": "evasive"
+        }
+      ]
+    },
+    {
+      "id": "q_last_seen",
+      "category": "last_seen",
+      "question_key": "Q_LAST_SEEN",
+      "required_flag": "",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "C000_A_RAG_LAST",
+          "answer_type": "incomplete"
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "clue_spectacles": {
+      "answer_key": "C000_EV_RAG_SPECS",
+      "answer_type": "evasive",
+      "set_flag": "raghavan_specs_questioned",
+      "grant_statement": "stmt_raghavan_specs"
+    },
+    "clue_cctv_bus": {
+      "answer_key": "C000_EV_RAG_CCTV",
+      "answer_type": "evasive",
+      "set_flag": "raghavan_bus_confronted",
+      "grant_statement": "stmt_raghavan_alibi"
+    },
+    "default": {
+      "answer_key": "DLG_GENERIC_EV_UNKNOWN",
+      "answer_type": "truthful"
+    }
+  }
+}
