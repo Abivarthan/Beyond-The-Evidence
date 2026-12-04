@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6n3d2pthks3w"
 path.s3tc="res://.godot/imported/velanur_palette.png-ba8716cae5970c99d7681b8ec8a32c48.s3tc.ctex"
+path.etc2="res://.godot/imported/velanur_palette.png-ba8716cae5970c99d7681b8ec8a32c48.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/palettes/velanur_palette.png"
-dest_files=["res://.godot/imported/velanur_palette.png-ba8716cae5970c99d7681b8ec8a32c48.s3tc.ctex"]
+dest_files=["res://.godot/imported/velanur_palette.png-ba8716cae5970c99d7681b8ec8a32c48.s3tc.ctex", "res://.godot/imported/velanur_palette.png-ba8716cae5970c99d7681b8ec8a32c48.etc2.ctex"]
 
 [params]
 

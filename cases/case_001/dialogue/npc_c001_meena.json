@@ -15,13 +15,41 @@
           "condition_flag": "found_c115",
           "answer_key": "C001_A_MEENA_6PM_ADMIT",
           "answer_type": "truthful",
-          "grant_statement": "stmt_meena_not_visited"
+          "grant_statement": "stmt_meena_not_visited",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "Muthu's tea shop faces the entrance, and there's a green glass bangle piece by the steps. Did you drop by earlier on Wednesday?",
+              "text_ta": "எதிரே இருக்கும் தேநீர் கடை முத்து உங்களைப் பார்த்ததாகவும், வாசலில் பச்சை வளையல் துண்டு கிடப்பதாகவும் தெரிகிறது. புதன் மாலை வந்தீர்களா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "defensive",
+              "text_en": "Very well—I stopped by at 6:00 PM till 6:20 to discuss raising rent, nothing more! At 9:10 PM I was leading pooja at Velanur Temple—ask Ganesan.",
+              "text_ta": "சரி, மாலை 6:00 முதல் 6:20 வரை வாடகை பேச மட்டும் சென்றேன்! இரவு 9:10க்கு நான் கோவில் பூஜையில் இருந்தேன்—கணேசனிடம் கேளுங்கள்."
+            }
+          ]
         },
         {
           "condition_flag": "",
           "answer_key": "C001_A_MEENA_NEVER",
           "answer_type": "lying",
-          "grant_statement": "stmt_meena_not_visited"
+          "grant_statement": "stmt_meena_not_visited",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Madam Meenakshi, as the shop's landlord, did you visit Sri Murugan Stores at any point on Wednesday?",
+              "text_ta": "மீனாட்சி அம்மா, கடைக் கட்டிட உரிமையாளர் என்ற முறையில் புதன் அன்று கடைக்கு வந்தீர்களா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "guarded",
+              "text_en": "I have not stepped near Sri Murugan Stores all week, Inspector. Whatever happened at night had nothing to do with me.",
+              "text_ta": "இந்த வாரம் முழுவதும் நான் ஸ்ரீ முருகன் ஸ்டோர்ஸ் பக்கமே போகவில்லை இன்ஸ்பெக்டர். நடந்ததற்கும் எனக்கும் எந்தத் தொடர்பும் இல்லை."
+            }
+          ]
         }
       ]
     },
@@ -35,7 +63,21 @@
         {
           "condition_flag": "",
           "answer_key": "C001_A_MEENA_RENT_TALK",
-          "answer_type": "incomplete"
+          "answer_type": "incomplete",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "Several neighbours mentioned tension between you and Kandasamy over a rent hike.",
+              "text_ta": "கடை வாடகை உயர்வு தொடர்பாக உங்களுக்கும் கந்தசாமிக்கும் தகராறு இருந்ததாக அக்கம்பக்கத்தினர் சொல்கிறார்களே?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "stern",
+              "text_en": "Tenants always complain when a property owner plans her future. That is civil business, Inspector, not murder.",
+              "text_ta": "உரிமையாளர் வாடகை கேட்டால் வாடகைதாரர்கள் எப்போதும் புகார் சொல்வார்கள். அது சொத்து விவகாரம் சார், கொலை அல்ல."
+            }
+          ]
         }
       ]
     }
@@ -44,7 +86,21 @@
     "c115": {
       "answer_key": "C001_EV_MEENA_BANGLE",
       "answer_type": "truthful",
-      "grant_statement": "stmt_meena_not_visited"
+      "grant_statement": "stmt_meena_not_visited",
+      "lines": [
+        {
+          "speaker": "player",
+          "mood": "firm",
+          "text_en": "We recovered a broken green glass bangle piece right at Sri Murugan Stores' steps—matching the set on your wrist.",
+          "text_ta": "ஸ்ரீ முருகன் ஸ்டோர்ஸ் வாசலில் உடைந்த பச்சைக் கண்ணாடி வளையல் துண்டு கிடைத்துள்ளது."
+        },
+        {
+          "speaker": "npc",
+          "mood": "frustrated",
+          "text_en": "Yes, that bangle snagged on the grill at 6:00 PM when we argued over rent—not at night! Check Ganesan's Temple CCTV at 9:10 PM!",
+          "text_ta": "ஆமாம், மாலை 6 மணிக்கு வாடகைப் பேச்சின் போது கம்பியில் பட்டு உடைந்தது! இரவு 9:10 கோவில் CCTV-ஐப் பாருங்கள்!"
+        }
+      ]
     },
     "c107": {
       "answer_key": "C001_EV_MEENA_LETTER",

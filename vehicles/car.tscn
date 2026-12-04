@@ -1,58 +1,113 @@
-[gd_scene load_steps=18 format=3]
+[gd_scene load_steps=32 format=3]
 
 [ext_resource type="Script" path="res://vehicles/arcade_vehicle.gd" id="1_veh_script"]
 [ext_resource type="FontFile" path="res://UI/tamil_fallback_font.tres" id="2_font"]
+[ext_resource type="Material" path="res://assets/materials/blob_shadow_mat.tres" id="3_blob_mat"]
+[ext_resource type="Texture2D" path="res://assets/textures/decal_police_side.png" id="4_decal_tex"]
+[ext_resource type="Texture2D" path="res://assets/textures/plate_tn_police.png" id="5_plate_tex"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_body"]
 size = Vector3(1.9, 1.5, 4.1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_body"]
-albedo_color = Color(0.92, 0.93, 0.95, 1)
+albedo_color = Color(0.95, 0.95, 0.96, 1)
+roughness = 0.35
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cabin"]
-albedo_color = Color(0.14, 0.24, 0.44, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_decal"]
+albedo_texture = ExtResource("4_decal_tex")
+roughness = 0.4
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tire"]
-albedo_color = Color(0.12, 0.12, 0.14, 1)
+albedo_color = Color(0.11, 0.11, 0.13, 1)
+roughness = 0.82
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lightbar"]
-albedo_color = Color(0.9, 0.2, 0.2, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_chrome"]
+albedo_color = Color(0.76, 0.78, 0.82, 1)
+metallic = 0.65
+roughness = 0.3
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_red"]
+albedo_color = Color(0.92, 0.15, 0.15, 1)
+emission_enabled = true
+emission = Color(0.95, 0.18, 0.18, 1)
+emission_energy_multiplier = 1.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_blue"]
+albedo_color = Color(0.14, 0.38, 0.96, 1)
+emission_enabled = true
+emission = Color(0.18, 0.48, 1, 1)
+emission_energy_multiplier = 1.2
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glass"]
-albedo_color = Color(0.58, 0.82, 0.95, 1)
+albedo_color = Color(0.28, 0.38, 0.48, 1)
+metallic = 0.2
+roughness = 0.18
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_headlight"]
-albedo_color = Color(1, 0.94, 0.75, 1)
+albedo_color = Color(1, 0.95, 0.78, 1)
 emission_enabled = true
 emission = Color(1, 0.9, 0.6, 1)
-emission_energy_multiplier = 0.8
+emission_energy_multiplier = 0.9
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_plate"]
+albedo_texture = ExtResource("5_plate_tex")
 
 [sub_resource type="BoxMesh" id="BoxMesh_chassis"]
-size = Vector3(1.85, 0.72, 4.0)
+size = Vector3(1.86, 0.74, 3.92)
 
 [sub_resource type="BoxMesh" id="BoxMesh_cabin"]
-size = Vector3(1.6, 0.62, 2.1)
+size = Vector3(1.70, 0.72, 2.38)
 
-[sub_resource type="BoxMesh" id="BoxMesh_lightbar"]
-size = Vector3(1.1, 0.16, 0.26)
+[sub_resource type="BoxMesh" id="BoxMesh_hood_decal"]
+size = Vector3(1.10, 0.03, 0.38)
+
+[sub_resource type="BoxMesh" id="BoxMesh_side_decal"]
+size = Vector3(1.90, 0.36, 1.55)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lightbar_seg"]
+size = Vector3(0.54, 0.15, 0.24)
 
 [sub_resource type="BoxMesh" id="BoxMesh_windshield"]
-size = Vector3(1.48, 0.48, 0.08)
+size = Vector3(1.56, 0.56, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_side_glass"]
+size = Vector3(1.74, 0.44, 1.95)
 
 [sub_resource type="BoxMesh" id="BoxMesh_bumper"]
-size = Vector3(1.92, 0.22, 0.22)
+size = Vector3(1.88, 0.24, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bullbar"]
+size = Vector3(1.15, 0.42, 0.14)
 
 [sub_resource type="BoxMesh" id="BoxMesh_headlight"]
-size = Vector3(0.32, 0.18, 0.08)
+size = Vector3(0.28, 0.20, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_plate"]
+size = Vector3(0.46, 0.13, 0.04)
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_wheel"]
 top_radius = 0.38
 bottom_radius = 0.38
-height = 0.24
+height = 0.25
+radial_segments = 14
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rim"]
+top_radius = 0.21
+bottom_radius = 0.21
+height = 0.26
+radial_segments = 10
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_spare"]
+top_radius = 0.34
+bottom_radius = 0.34
+height = 0.20
 radial_segments = 12
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_enter"]
 radius = 2.9
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_blob"]
+size = Vector2(2.7, 4.7)
 
 [node name="Car" type="CharacterBody3D"]
 collision_layer = 1
@@ -62,7 +117,7 @@ floor_snap_length = 0.25
 safe_margin = 0.02
 script = ExtResource("1_veh_script")
 vehicle_id = "car"
-vehicle_name = "Police Patrol Car"
+vehicle_name = "Police Patrol SUV"
 vehicle_name_key = "VEH_CAR_NAME"
 max_forward_speed = 19.0
 max_reverse_speed = 6.0
@@ -83,22 +138,88 @@ shape = SubResource("BoxShape3D_body")
 [node name="VisualRoot" type="Node3D" parent="."]
 
 [node name="Chassis" type="MeshInstance3D" parent="VisualRoot"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.70, 0)
 visibility_range_end = 200.0
 mesh = SubResource("BoxMesh_chassis")
 surface_material_override/0 = SubResource("StandardMaterial3D_body")
 
 [node name="Cabin" type="MeshInstance3D" parent="VisualRoot"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0.15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.38, 0.38)
 visibility_range_end = 200.0
 mesh = SubResource("BoxMesh_cabin")
-surface_material_override/0 = SubResource("StandardMaterial3D_cabin")
+surface_material_override/0 = SubResource("StandardMaterial3D_body")
 
-[node name="Lightbar" type="MeshInstance3D" parent="VisualRoot"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.68, 0.15)
+[node name="SideStripeDecal" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0.2)
+visibility_range_end = 150.0
+mesh = SubResource("BoxMesh_side_decal")
+surface_material_override/0 = SubResource("StandardMaterial3D_decal")
+
+[node name="HoodDecal" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 0.996, 0.087, 0, -0.087, 0.996, 0, 1.08, -1.35)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_hood_decal")
+surface_material_override/0 = SubResource("StandardMaterial3D_decal")
+
+[node name="LightbarRed" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28, 1.80, -0.15)
 visibility_range_end = 180.0
-mesh = SubResource("BoxMesh_lightbar")
-surface_material_override/0 = SubResource("StandardMaterial3D_lightbar")
+mesh = SubResource("BoxMesh_lightbar_seg")
+surface_material_override/0 = SubResource("StandardMaterial3D_red")
+
+[node name="LightbarBlue" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28, 1.80, -0.15)
+visibility_range_end = 180.0
+mesh = SubResource("BoxMesh_lightbar_seg")
+surface_material_override/0 = SubResource("StandardMaterial3D_blue")
+
+[node name="SideGlass" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.42, 0.40)
+visibility_range_end = 160.0
+mesh = SubResource("BoxMesh_side_glass")
+surface_material_override/0 = SubResource("StandardMaterial3D_glass")
+
+[node name="Windshield" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 0.92, 0.39, 0, -0.39, 0.92, 0, 1.36, -0.78)
+visibility_range_end = 160.0
+mesh = SubResource("BoxMesh_windshield")
+surface_material_override/0 = SubResource("StandardMaterial3D_glass")
+
+[node name="BumperFront" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, -1.98)
+visibility_range_end = 160.0
+mesh = SubResource("BoxMesh_bumper")
+surface_material_override/0 = SubResource("StandardMaterial3D_tire")
+
+[node name="BullbarFront" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68, -2.04)
+visibility_range_end = 150.0
+mesh = SubResource("BoxMesh_bullbar")
+surface_material_override/0 = SubResource("StandardMaterial3D_tire")
+
+[node name="PlateFront" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, -2.11)
+visibility_range_end = 100.0
+mesh = SubResource("BoxMesh_plate")
+surface_material_override/0 = SubResource("StandardMaterial3D_plate")
+
+[node name="HeadlightL" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.68, 0.80, -1.96)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_headlight")
+surface_material_override/0 = SubResource("StandardMaterial3D_headlight")
+
+[node name="HeadlightR" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68, 0.80, -1.96)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_headlight")
+surface_material_override/0 = SubResource("StandardMaterial3D_headlight")
+
+[node name="SpareTire" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.96, 2.02)
+visibility_range_end = 140.0
+mesh = SubResource("CylinderMesh_spare")
+surface_material_override/0 = SubResource("StandardMaterial3D_tire")
 
 [node name="WheelFL" type="MeshInstance3D" parent="VisualRoot"]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -0.92, 0.38, -1.25)
@@ -106,11 +227,19 @@ visibility_range_end = 180.0
 mesh = SubResource("CylinderMesh_wheel")
 surface_material_override/0 = SubResource("StandardMaterial3D_tire")
 
+[node name="RimFL" type="MeshInstance3D" parent="VisualRoot/WheelFL"]
+mesh = SubResource("CylinderMesh_rim")
+surface_material_override/0 = SubResource("StandardMaterial3D_chrome")
+
 [node name="WheelFR" type="MeshInstance3D" parent="VisualRoot"]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0.92, 0.38, -1.25)
 visibility_range_end = 180.0
 mesh = SubResource("CylinderMesh_wheel")
 surface_material_override/0 = SubResource("StandardMaterial3D_tire")
+
+[node name="RimFR" type="MeshInstance3D" parent="VisualRoot/WheelFR"]
+mesh = SubResource("CylinderMesh_rim")
+surface_material_override/0 = SubResource("StandardMaterial3D_chrome")
 
 [node name="WheelRL" type="MeshInstance3D" parent="VisualRoot"]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -0.92, 0.38, 1.25)
@@ -118,35 +247,26 @@ visibility_range_end = 180.0
 mesh = SubResource("CylinderMesh_wheel")
 surface_material_override/0 = SubResource("StandardMaterial3D_tire")
 
+[node name="RimRL" type="MeshInstance3D" parent="VisualRoot/WheelRL"]
+mesh = SubResource("CylinderMesh_rim")
+surface_material_override/0 = SubResource("StandardMaterial3D_chrome")
+
 [node name="WheelRR" type="MeshInstance3D" parent="VisualRoot"]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0.92, 0.38, 1.25)
 visibility_range_end = 180.0
 mesh = SubResource("CylinderMesh_wheel")
 surface_material_override/0 = SubResource("StandardMaterial3D_tire")
 
-[node name="Windshield" type="MeshInstance3D" parent="VisualRoot"]
-transform = Transform3D(1, 0, 0, 0, 0.94, 0.34, 0, -0.34, 0.94, 0, 1.28, -0.92)
-visibility_range_end = 160.0
-mesh = SubResource("BoxMesh_windshield")
-surface_material_override/0 = SubResource("StandardMaterial3D_glass")
+[node name="RimRR" type="MeshInstance3D" parent="VisualRoot/WheelRR"]
+mesh = SubResource("CylinderMesh_rim")
+surface_material_override/0 = SubResource("StandardMaterial3D_chrome")
 
-[node name="BumperFront" type="MeshInstance3D" parent="VisualRoot"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, -2.02)
-visibility_range_end = 160.0
-mesh = SubResource("BoxMesh_bumper")
-surface_material_override/0 = SubResource("StandardMaterial3D_tire")
-
-[node name="HeadlightL" type="MeshInstance3D" parent="VisualRoot"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62, 0.72, -2.02)
-visibility_range_end = 140.0
-mesh = SubResource("BoxMesh_headlight")
-surface_material_override/0 = SubResource("StandardMaterial3D_headlight")
-
-[node name="HeadlightR" type="MeshInstance3D" parent="VisualRoot"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0.72, -2.02)
-visibility_range_end = 140.0
-mesh = SubResource("BoxMesh_headlight")
-surface_material_override/0 = SubResource("StandardMaterial3D_headlight")
+[node name="BlobShadow" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+visibility_range_end = 100.0
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_blob")
+surface_material_override/0 = ExtResource("3_blob_mat")
 
 [node name="EnterZone" type="Area3D" parent="."]
 collision_layer = 0
@@ -157,10 +277,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("SphereShape3D_enter")
 
 [node name="StatusLabel" type="Label3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3, 0)
-visibility_range_end = 55.0
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.35, 0)
+visibility_range_end = 45.0
 billboard = 1
 font = ExtResource("2_font")
-text = "Police Patrol Car"
+text = "Police Patrol SUV"
 font_size = 34
-outline_size = 6
+outline_size = 8
+autowrap_mode = 3
+width = 360.0

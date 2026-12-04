@@ -21,7 +21,21 @@
           "answer_key": "C001_A_KAVITHA_945",
           "answer_type": "truthful",
           "set_flag": "kavitha_945_flag",
-          "grant_statement": "stmt_kavitha_945"
+          "grant_statement": "stmt_kavitha_945",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "gentle",
+              "text_en": "Tell me honestly, Kavitha—what time did Senthil actually get home on Wednesday night?",
+              "text_ta": "உண்மையைச் சொல்லுங்கள் கவிதா—புதன் இரவு செந்தில் சரியாக எத்தனை மணிக்கு வீட்டிற்கு வந்தார்?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "worried",
+              "text_en": "He reached home only at 9:45 PM, sweating and empty-handed—definitely not at 8:35! Please ask him where he carried that cash bag.",
+              "text_ta": "அவர் இரவு 9:45க்குத்தான் வியர்வையோடு வெறும் கையுடன் வீட்டிற்கு வந்தார், 8:35க்கு அல்ல! அந்தப் பணப் பையை எங்கே கொடுத்தார் என அவரிடமே கேளுங்கள்."
+            }
+          ]
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "real_minutes_per_full_day": 12.0,
+  "real_minutes_per_full_day": 36.0,
   "case_start_hour": 7,
   "case_start_minute": 0,
   "shops": [

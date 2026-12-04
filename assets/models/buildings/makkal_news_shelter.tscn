@@ -1,0 +1,88 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/tile_mangalore_roof.png" id="1_tile"]
+[ext_resource type="Texture2D" path="res://assets/textures/sign_makkal_tv_shelter.png" id="2_sign"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_roof"]
+albedo_texture = ExtResource("1_tile")
+uv1_scale = Vector3(4, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wall"]
+albedo_color = Color(0.93, 0.86, 0.69, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_plinth"]
+albedo_color = Color(0.75, 0.24, 0.19, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sign"]
+albedo_texture = ExtResource("2_sign")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_steel"]
+albedo_color = Color(0.68, 0.71, 0.75, 1)
+metallic = 0.5
+roughness = 0.35
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bin"]
+albedo_color = Color(0.16, 0.54, 0.32, 1)
+
+[sub_resource type="PrismMesh" id="PrismMesh_roof"]
+size = Vector3(2.8, 0.75, 4.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_back"]
+size = Vector3(4.2, 2.5, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pillar"]
+size = Vector3(0.32, 2.5, 0.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sign"]
+size = Vector3(3.8, 0.62, 0.10)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bench"]
+size = Vector3(2.1, 0.48, 0.55)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bin"]
+size = Vector3(0.45, 0.72, 0.45)
+
+[node name="MakkalNewsShelter" type="Node3D"]
+
+[node name="BackWall" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, -0.35)
+visibility_range_end = 110.0
+mesh = SubResource("BoxMesh_back")
+surface_material_override/0 = SubResource("StandardMaterial3D_wall")
+
+[node name="PillarL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95, 1.25, 0.95)
+visibility_range_end = 110.0
+mesh = SubResource("BoxMesh_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="PillarR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.95, 1.25, 0.95)
+visibility_range_end = 110.0
+mesh = SubResource("BoxMesh_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="Roof" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 2.86, 0.30)
+visibility_range_end = 120.0
+mesh = SubResource("PrismMesh_roof")
+surface_material_override/0 = SubResource("StandardMaterial3D_roof")
+
+[node name="Signboard" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.52, 1.15)
+visibility_range_end = 90.0
+mesh = SubResource("BoxMesh_sign")
+surface_material_override/0 = SubResource("StandardMaterial3D_sign")
+
+[node name="Bench" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0.25)
+visibility_range_end = 80.0
+mesh = SubResource("BoxMesh_bench")
+surface_material_override/0 = SubResource("StandardMaterial3D_steel")
+
+[node name="Dustbin" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.45, 0.36, 0.55)
+visibility_range_end = 80.0
+mesh = SubResource("BoxMesh_bin")
+surface_material_override/0 = SubResource("StandardMaterial3D_bin")

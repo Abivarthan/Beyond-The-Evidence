@@ -47,6 +47,7 @@ var _wheels: Array[MeshInstance3D] = []
 var _audio_player: AudioStreamPlayer = null
 var _audio_playback: AudioStreamGeneratorPlayback = null
 var _audio_phase: float = 0.0
+var _horn_cooldown: float = 0.0
 
 
 func _ready() -> void:
@@ -70,6 +71,7 @@ func _ready() -> void:
 
 
 func _physics_process(delta: float) -> void:
+	_horn_cooldown = maxf(0.0, _horn_cooldown - delta)
 	# Gravity keeps vehicle grounded over slopes and curbs.
 	if not is_on_floor():
 		velocity.y -= _gravity * delta
@@ -82,6 +84,8 @@ func _physics_process(delta: float) -> void:
 	if is_occupied:
 		throttle_input = Input.get_axis("move_back", "move_forward")
 		steer_input = Input.get_axis("move_right", "move_left")
+		if Input.is_action_just_pressed("vehicle_horn"):
+			trigger_horn()
 
 	_update_speed(throttle_input, delta)
 	_update_steering(steer_input, delta)
@@ -90,6 +94,8 @@ func _physics_process(delta: float) -> void:
 	var forward_dir: Vector3 = -global_transform.basis.z
 	forward_dir.y = 0.0
 	forward_dir = forward_dir.normalized()
+
+	_apply_pedestrian_safety_guard(forward_dir)
 
 	velocity.x = forward_dir.x * _forward_speed
 	velocity.z = forward_dir.z * _forward_speed
@@ -101,8 +107,7 @@ func _physics_process(delta: float) -> void:
 		_forward_speed *= 0.75
 
 	_update_visuals(steer_input, delta)
-	if is_occupied and enable_engine_sound:
-		_fill_engine_audio()
+	_update_engine_audio()
 
 
 func _update_speed(throttle: float, delta: float) -> void:
@@ -158,9 +163,35 @@ func set_occupied(occupied: bool) -> void:
 		_forward_speed = 0.0
 		if _audio_player and _audio_player.playing:
 			_audio_player.stop()
-	elif enable_engine_sound and _audio_player:
-		_audio_player.play()
-		_audio_playback = _audio_player.get_stream_playback() as AudioStreamGeneratorPlayback
+
+
+func trigger_horn() -> void:
+	if _horn_cooldown > 0.0:
+		return
+	_horn_cooldown = 0.75
+	var horn_key: String = "horn_bike" if vehicle_id == "motorcycle" else "horn_car"
+	if AudioManager:
+		if AudioManager.has_method("play_sfx_at"):
+			AudioManager.play_sfx_at(horn_key, global_position)
+		else:
+			AudioManager.play_sfx(horn_key)
+
+
+func _apply_pedestrian_safety_guard(forward_dir: Vector3) -> void:
+	if absf(_forward_speed) < 0.8 or _forward_speed < 0.0:
+		return
+	for npc in get_tree().get_nodes_in_group("npc"):
+		if not (npc is Node3D) or not (npc as Node3D).visible:
+			continue
+		var rel: Vector3 = (npc as Node3D).global_position - global_position
+		rel.y = 0.0
+		var fwd_d: float = rel.dot(forward_dir)
+		var lat_d: float = absf(rel.cross(Vector3.UP).dot(forward_dir))
+		if fwd_d > 0.4 and fwd_d < 3.6 and lat_d < 1.55:
+			_forward_speed = minf(_forward_speed, 2.0 if fwd_d > 2.1 else 0.0)
+			if _horn_cooldown <= 0.0:
+				trigger_horn()
+			return
 
 
 func get_speed_kmh() -> int:
@@ -270,8 +301,25 @@ func _setup_engine_audio() -> void:
 	generator.mix_rate = 22050.0
 	generator.buffer_length = 0.08
 	_audio_player.stream = generator
-	_audio_player.volume_db = engine_volume_db
+	_audio_player.bus = &"SFX"
+	_audio_player.volume_db = -24.0
 	add_child(_audio_player)
+
+
+func _update_engine_audio() -> void:
+	if not enable_engine_sound or _audio_player == null:
+		return
+	var moving: bool = is_occupied and absf(_forward_speed) > 0.45
+	if not moving:
+		if _audio_player.playing:
+			_audio_player.stop()
+		return
+	if not _audio_player.playing:
+		_audio_player.play()
+		_audio_playback = _audio_player.get_stream_playback() as AudioStreamGeneratorPlayback
+	var speed_ratio := clampf(absf(_forward_speed) / maxf(1.0, max_forward_speed), 0.0, 1.0)
+	_audio_player.volume_db = lerpf(-24.0, engine_volume_db - 4.0, speed_ratio)
+	_fill_engine_audio()
 
 
 func _fill_engine_audio() -> void:
@@ -282,11 +330,11 @@ func _fill_engine_audio() -> void:
 		return
 
 	var speed_ratio := clampf(absf(_forward_speed) / maxf(1.0, max_forward_speed), 0.0, 1.0)
-	var base_freq := 46.0 if vehicle_id == "car" else 58.0
-	var freq := lerpf(base_freq, base_freq * 2.2, speed_ratio)
+	var base_freq := 52.0 if vehicle_id == "car" else 68.0
+	var freq := lerpf(base_freq, base_freq * 2.1, speed_ratio)
 	var increment := freq / 22050.0
 
 	for i in frames_available:
-		var sample := sin(_audio_phase * TAU) * 0.55 + sin(_audio_phase * TAU * 2.0) * 0.2
+		var sample := sin(_audio_phase * TAU) * 0.28 + sin(_audio_phase * TAU * 2.0) * 0.10
 		_audio_playback.push_frame(Vector2(sample, sample))
 		_audio_phase = fmod(_audio_phase + increment, 1.0)

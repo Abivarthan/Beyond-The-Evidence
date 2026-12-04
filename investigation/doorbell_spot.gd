@@ -38,6 +38,12 @@ func _on_language_changed(_locale: String) -> void:
 func _refresh_label() -> void:
 	if bell_label:
 		bell_label.text = tr("UI_RING_BELL")
+		bell_label.font_size = 30
+		bell_label.outline_size = 10
+		bell_label.outline_modulate = Color(0.06, 0.08, 0.12, 1.0)
+		bell_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		bell_label.width = 320.0
+		bell_label.visibility_range_end = 8.5
 
 
 func _on_body_entered(body: Node3D) -> void:

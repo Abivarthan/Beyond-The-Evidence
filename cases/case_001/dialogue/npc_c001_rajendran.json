@@ -15,13 +15,53 @@
           "condition_flag": "found_c113",
           "answer_key": "C001_A_RAJ_WHERE_STAMMER",
           "answer_type": "evasive",
-          "grant_statement": "stmt_raj_never_town"
+          "grant_statement": "stmt_raj_never_town",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "firm",
+              "text_en": "Your RR Rice Traders lorry rolled past Kumar's Petrol Bunk into Velanur at 8:38 PM Wednesday. Want to revise your alibi?",
+              "text_ta": "உங்கள் RR ரைஸ் டிரேடர்ஸ் லாரி புதன் இரவு 8:38க்கு குமார் பெட்ரோல் பங்க் வழியாக வேலனூருக்குள் வந்தது. இப்போது என்ன சொல்கிறீர்கள்?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "defensive",
+              "text_en": "Er—wait, Inspector! I only pulled up on the bypass edge to top up diesel... surely that proves nothing about Main Bazaar Road!",
+              "text_ta": "அது... பைபாஸ் ஓரத்தில் டீசல் போட மட்டும் தான் நின்றேன் இன்ஸ்பெக்டர்—பஜார் தெருவுக்கும் எனக்கும் சம்பந்தமில்லை!"
+            }
+          ]
         },
         {
           "condition_flag": "",
           "answer_key": "C001_A_RAJ_ALIBI",
           "answer_type": "lying",
-          "grant_statement": "stmt_raj_never_town"
+          "grant_statement": "stmt_raj_never_town",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Rajendran, you supply grain to Sri Murugan Stores. Were you anywhere near Velanur on Wednesday night?",
+              "text_ta": "ராஜேந்திரன், ஸ்ரீ முருகன் ஸ்டோர்ஸுக்கு நீங்கள்தானே அரிசி அனுப்புகிறீர்கள்? புதன் இரவு வேலனூர் பக்கம் வந்தீர்களா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "arrogant",
+              "text_en": "Wednesday night? I never even entered Velanur! I stayed back at the town-border rice mill checking dispatch books till midnight.",
+              "text_ta": "புதன் இரவு நான் வேலனூருக்கே வரவில்லை இன்ஸ்பெக்டர்! நள்ளிரவு வரை எங்கள் ரைஸ் மில்லிலேயே கணக்குப் பார்த்துக்கொண்டிருந்தேன்."
+            },
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "So neither you nor your white delivery lorry crossed into town that night?",
+              "text_ta": "அப்படியானால் நீங்களும் சரி, உங்கள் வெள்ளை லாரியும் சரி, அன்று இரவு ஊருக்குள்ளேயே வரவில்லையா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "confident",
+              "text_en": "Not a single wheel crossed town limits, Inspector. Feel free to ask anyone.",
+              "text_ta": "லாரி சக்கரம்கூட ஊர் எல்லையைத் தாண்டவில்லை சார். யாரிடம் வேண்டுமானாலும் கேட்டுக் கொள்ளுங்கள்."
+            }
+          ]
         }
       ]
     },
@@ -36,7 +76,21 @@
           "condition_flag": "",
           "answer_key": "C001_A_RAJ_MONDAY",
           "answer_type": "lying",
-          "grant_statement": "stmt_raj_monday_call"
+          "grant_statement": "stmt_raj_monday_call",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "When was the last time you spoke with Kandasamy Pillai?",
+              "text_ta": "கந்தசாமி பிள்ளையிடம் கடைசியாக எப்போது பேசினீர்கள்?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "dismissive",
+              "text_en": "Last time I spoke to Kandasamy was Monday morning by phone for his weekly sack order. Not a word on Wednesday!",
+              "text_ta": "கந்தசாமியிடம் கடைசியாகத் திங்கள் காலையில் தான் போனில் பேசினேன். புதன் அன்று ஒரு வார்த்தைகூடப் பேசவில்லை!"
+            }
+          ]
         }
       ]
     },
@@ -50,12 +104,40 @@
         {
           "condition_flag": "found_c106",
           "answer_key": "C001_A_RAJ_SACKS_EXCUSE",
-          "answer_type": "evasive"
+          "answer_type": "evasive",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "firm",
+              "text_en": "Why did Kandasamy keep a photo of an 'RR' 50 kg rice sack reading only 46.2 kg on his digital scale?",
+              "text_ta": "'RR' 50 கிலோ அரிசி மூட்டை எடை வெறும் 46.2 கிலோ காட்டும் புகைப்படத்தைக் கந்தசாமி ஏன் போனில் சேமித்திருந்தார்?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "tense",
+              "text_en": "Moisture weight loss happens in summer transit! Why would Kandasamy make a scene over one sack—I run an honest mill!",
+              "text_ta": "வெயிலில் ஈரப்பதம் குறையும் சார்! ஒரு மூட்டைக்கு இவ்வளவு பெரிய பிரச்சினையா? நான் நேர்மையான வியாபாரி!"
+            }
+          ]
         },
         {
           "condition_flag": "",
           "answer_key": "C001_A_RAJ_HONEST_TRADE",
-          "answer_type": "evasive"
+          "answer_type": "evasive",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "How were your accounts and bag deliveries with Sri Murugan Stores lately?",
+              "text_ta": "ஸ்ரீ முருகன் ஸ்டோர்ஸுடன் அரிசி விநியோகம் மற்றும் கணக்கு வழக்கு சமீபத்தில் எப்படிப் போனது?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "proud",
+              "text_en": "Every single RR Rice sack leaves my godown at 50 kg crisp. Anyone claiming short weight is badly confused!",
+              "text_ta": "எங்கள் RR ரைஸ் மூட்டைகள் ஒவ்வொன்றும் சரியாக 50 கிலோ நிற்கும் சார். தவறாகச் சொல்பவர்கள் குழம்பிவிட்டார்கள்!"
+            }
+          ]
         }
       ]
     }
@@ -64,20 +146,76 @@
     "c113": {
       "answer_key": "C001_EV_RAJ_FUEL",
       "answer_type": "evasive",
-      "grant_statement": "stmt_raj_never_town"
+      "grant_statement": "stmt_raj_never_town",
+      "lines": [
+        {
+          "speaker": "player",
+          "mood": "firm",
+          "text_en": "Fuel slip #884 from Velanur Petrol Bunk has your signature at 9:41 PM Wednesday—after your truck entered town at 8:38.",
+          "text_ta": "வேலனூர் பெட்ரோல் பங்க் ரசீது #884 புதன் இரவு 9:41க்கு உங்கள் கையெழுத்துடன் உள்ளது; 8:38க்கு லாரி உள்ளே வந்ததும் பதிவாகியுள்ளது!"
+        },
+        {
+          "speaker": "npc",
+          "mood": "cornered",
+          "text_en": "Alright, fine—I bought diesel at 9:41 PM on my way past, Inspector. That still doesn't put me inside his storeroom!",
+          "text_ta": "சரி, 9:41க்கு டீசல் வாங்கியது உண்மைதான். ஆனால் அது நான் அவருடைய கிடங்கிற்குள் சென்றதை நிரூபிக்காது!"
+        }
+      ]
     },
     "c105": {
       "answer_key": "C001_EV_RAJ_CALL",
       "answer_type": "evasive",
-      "grant_statement": "stmt_raj_monday_call"
+      "grant_statement": "stmt_raj_monday_call",
+      "lines": [
+        {
+          "speaker": "player",
+          "mood": "firm",
+          "text_en": "Look at Kandasamy's phone log: an incoming two-minute call from 'Rajendran Rice Traders' at 8:42 PM Wednesday!",
+          "text_ta": "கந்தசாமியின் அழைப்புப் பதிவைப் பாருங்கள்: புதன் இரவு 8:42க்கு 'ராஜேந்திரன் ரைஸ் டிரேடர்ஸ்' எண்ணிலிருந்து 2 நிமிடம் பேசியுள்ளீர்கள்!"
+        },
+        {
+          "speaker": "npc",
+          "mood": "flustered",
+          "text_en": "Oh—that 8:42 PM ring? Just a routine dial about Thursday bag prices, completely slipped my mind!",
+          "text_ta": "ஓ—அந்த 8:42 அழைப்பா? வியாழன் விலை விவரம் பேசினேன் சார், மறந்துவிட்டேன்!"
+        }
+      ]
     },
     "c106": {
       "answer_key": "C001_EV_RAJ_PHOTO",
-      "answer_type": "evasive"
+      "answer_type": "evasive",
+      "lines": [
+        {
+          "speaker": "player",
+          "mood": "firm",
+          "text_en": "46.2 kg on a fresh sealed 50 kg 'RR' sack. Kandasamy warned you he was taking this to the Traders' Association.",
+          "text_ta": "சீல் வைத்த 50 கிலோ 'RR' மூட்டை 46.2 கிலோ தான் உள்ளது. இதை வியாபாரிகள் சங்கத்தில் புகார் செய்வேன் என அவர் சொன்னாரா?"
+        },
+        {
+          "speaker": "npc",
+          "mood": "angry",
+          "text_en": "Where did he get that scale photo?! His digital counter scale must have been faulty—don't pin that on my mill!",
+          "text_ta": "அந்தப் புகைப்படம் அவருக்கு எப்படி கிடைத்தது?! அவர் கடைத் தராசுதான் பழுதாக இருந்திருக்கும்!"
+        }
+      ]
     },
     "c109": {
       "answer_key": "C001_EV_RAJ_INK",
-      "answer_type": "evasive"
+      "answer_type": "evasive",
+      "lines": [
+        {
+          "speaker": "player",
+          "mood": "observant",
+          "text_en": "Fresh blue rice-sack stencil ink smeared on the inside handle of Kandasamy's storeroom door.",
+          "text_ta": "கிடங்கு கதவு உள் கைப்பிடியில் அரிசி மூட்டைகளுக்கு முத்திரையிடும் புதிய நீல மை ஒட்டியுள்ளது."
+        },
+        {
+          "speaker": "npc",
+          "mood": "tense",
+          "text_en": "Lots of grain mills use blue stencil ink, Inspector—check someone else's hands!",
+          "text_ta": "பல அரிசி ஆலைகளில் நீல மை பயன்படுத்துவார்கள் சார்—வேறு யாரிடமாவது கேளுங்கள்!"
+        }
+      ]
     },
     "c104": {
       "answer_key": "C001_EV_RAJ_BOOTS",

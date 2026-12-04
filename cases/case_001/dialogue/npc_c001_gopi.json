@@ -15,7 +15,26 @@
           "condition_flag": "",
           "answer_key": "C001_A_GOPI_CINEMA",
           "answer_type": "truthful",
-          "grant_statement": "stmt_gopi_alibi"
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Slow down, Gopi—nobody is accusing you without proof. Where did you go after finishing your evening shift?",
+              "text_ta": "பதற்றப்படாதே கோபி—ஆதாரம் இல்லாமல் யாரையும் கைது செய்ய மாட்டோம். மாலை வேலை முடிந்ததும் எங்கே சென்றாய்?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "anxious",
+              "text_en": "Right after 7:30 PM I caught the 8:00-10:45 night show at Annamalai Theatre with Karthik and Mani! Look—here is my torn ticket stub #412!",
+              "text_ta": "7:30க்குக் கிளம்பி நண்பர்கள் கார்த்திக் மற்றும் மணியுடன் அண்ணாமலை தியேட்டரில் 8 மணி சினிமாவுக்குப் போனேன் சார்! இதோ டிக்கெட் துண்டு #412!"
+            },
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Good—keep that stub safe. We will verify it with Karthik.",
+              "text_ta": "நல்லது—அந்த டிக்கெட்டைப் பத்திரமாக வைத்திரு. கார்த்திக்கிடமும் உறுதி செய்வோம்."
+            }
+          ]
         }
       ]
     },
@@ -29,7 +48,21 @@
         {
           "condition_flag": "",
           "answer_key": "C001_A_GOPI_SCOLDING",
-          "answer_type": "truthful"
+          "answer_type": "truthful",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "Senthil mentioned Kandasamy scolded you on Tuesday. What happened?",
+              "text_ta": "செவ்வாய்க்கிழமை மாமா உன்னைத் திட்டியதாகச் செந்தில் சொன்னார். என்ன நடந்தது?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "worried",
+              "text_en": "Two sugar sacks tore when I stacked flour on top—he scolded me on WhatsApp, yes! I felt bad, sir, but I would never hurt uncle!",
+              "text_ta": "சர்க்கரை மூட்டை கிழிந்ததற்கு மாமா வாட்ஸ்அப்பில் திட்டினார் சார்—வருத்தமாகத்தான் இருந்தது, ஆனால் நான் எந்தத் தவறும் செய்யவில்லை!"
+            }
+          ]
         }
       ]
     }

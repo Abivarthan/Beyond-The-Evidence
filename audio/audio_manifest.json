@@ -1,15 +1,14 @@
 {
-  "schema_version": 1,
   "music": {
-    "calm_town": "res://audio/music/calm_town.ogg",
-    "investigation": "res://audio/music/investigation.ogg",
-    "tense_scene": "res://audio/music/tense_scene.ogg"
+    "calm_town": "",
+    "investigation": "",
+    "tense_scene": ""
   },
   "ambience": {
-    "town_day": "res://audio/ambience/town_day.ogg",
-    "town_night": "res://audio/ambience/town_night.ogg",
-    "shop_interior": "res://audio/ambience/shop_interior.ogg",
-    "crime_scene": "res://audio/ambience/crime_scene.ogg"
+    "town_day": "",
+    "town_night": "",
+    "shop_interior": "",
+    "crime_scene": ""
   },
   "sfx": {
     "ui_tap": "res://audio/sfx/ui_tap.wav",
@@ -22,7 +21,14 @@
     "purchase_confirm": "res://audio/sfx/purchase_confirm.wav",
     "cinematic_sting": "res://audio/sfx/cinematic_sting.wav",
     "vehicle_horn": "res://audio/sfx/vehicle_horn.wav",
+    "horn_auto": "res://audio/sfx/horn_auto.wav",
+    "horn_car": "res://audio/sfx/horn_car.wav",
+    "horn_bike": "res://audio/sfx/horn_bike.wav",
     "footstep_road": "res://audio/sfx/footstep_road.wav",
-    "footstep_dirt": "res://audio/sfx/footstep_dirt.wav"
+    "footstep_dirt": "res://audio/sfx/footstep_dirt.wav",
+    "dialogue_open": "res://audio/sfx/dialogue_open.wav",
+    "dialogue_tick": "res://audio/sfx/dialogue_tick.wav",
+    "park_kids_play": "res://audio/sfx/park_kids_play.wav",
+    "tea_shop_murmur": "res://audio/sfx/tea_shop_murmur.wav"
   }
 }

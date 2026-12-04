@@ -102,10 +102,21 @@ custom_minimum_size = Vector2(180, 170)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_portrait")
 
-[node name="PortraitLabel" type="Label" parent="CenterBox/NewsPanel/Margin/VBox/BodyRow/PortraitPanel"]
+[node name="PortraitVBox" type="VBoxContainer" parent="CenterBox/NewsPanel/Margin/VBox/BodyRow/PortraitPanel"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="PortraitTexture" type="TextureRect" parent="CenterBox/NewsPanel/Margin/VBox/BodyRow/PortraitPanel/PortraitVBox"]
+custom_minimum_size = Vector2(140, 128)
+layout_mode = 2
+size_flags_vertical = 3
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PortraitLabel" type="Label" parent="CenterBox/NewsPanel/Margin/VBox/BodyRow/PortraitPanel/PortraitVBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.86, 0.48, 1)
-theme_override_font_sizes/font_size = 17
+theme_override_font_sizes/font_size = 15
 text = "[ARRESTED]"
 horizontal_alignment = 1
 vertical_alignment = 1

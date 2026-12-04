@@ -42,7 +42,8 @@ var _cached_cull_dist: float = 48.0
 func _ready() -> void:
 	add_to_group("npc")
 	_base_body_y = visual_body.position.y
-	_rig_data = CharacterRigHelper.attach_humanoid_rig(visual_body, shirt_color, false)
+	var preset: String = CharacterRigHelper.resolve_preset_for_npc(npc_id, npc_role)
+	_rig_data = CharacterRigHelper.attach_humanoid_rig(visual_body, shirt_color, false, preset)
 	_anim_player = _rig_data.get("anim", null) as AnimationPlayer
 	AudioManager.quality_changed.connect(func(q: String): _cached_cull_dist = 32.0 if q == "low" else 50.0)
 	_cached_cull_dist = 32.0 if AudioManager.graphics_quality == "low" else 50.0
@@ -67,14 +68,17 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
-	# Distance-based animation culling to protect mobile CPU & battery.
+	# Distance-based animation & name-tag culling (only show NPC tags when close/talking).
 	_cull_timer -= delta
 	if _cull_timer <= 0.0:
-		_cull_timer = 0.45
+		_cull_timer = 0.25
+		var p: Node3D = get_tree().get_first_node_in_group("player") as Node3D
+		var d2: float = global_position.distance_squared_to(p.global_position) if p != null else 0.0
 		if _anim_player:
-			var p: Node3D = get_tree().get_first_node_in_group("player") as Node3D
-			var in_range: bool = visible and (p == null or global_position.distance_squared_to(p.global_position) <= (_cached_cull_dist * _cached_cull_dist))
-			_anim_player.active = in_range
+			_anim_player.active = visible and (p == null or d2 <= (_cached_cull_dist * _cached_cull_dist))
+		if name_label:
+			var show_tag: bool = visible and (_state == DoorbellState.TALKING or p == null or d2 <= 81.0) # 9.0m
+			name_label.visible = show_tag
 
 	if visible:
 		if (_state == DoorbellState.TALKING or _state == DoorbellState.AT_DOOR) and _pending_player != null:
@@ -82,7 +86,7 @@ func _process(delta: float) -> void:
 
 	if _anim_player and _anim_player.active:
 		var walking: bool = (_state == DoorbellState.WALKING_OUT or _state == DoorbellState.WALKING_IN)
-		var target_anim: String = "walk" if walking else "idle"
+		var target_anim: String = "walk" if walking else ("talk" if _state == DoorbellState.TALKING else "idle")
 		if _current_anim != target_anim and _anim_player.has_animation(target_anim):
 			_current_anim = target_anim
 			_anim_player.play(target_anim, 0.15)
@@ -181,7 +185,7 @@ func _enter_inside_state() -> void:
 
 
 func can_talk_now() -> bool:
-	if npc_role == "Shopkeeper":
+	if npc_role == "Shopkeeper" or npc_role == "Police Constable":
 		return _state != DoorbellState.TALKING
 	return _state == DoorbellState.AT_DOOR or _state == DoorbellState.WALKING_OUT
 
@@ -194,7 +198,8 @@ func interact_from_player(player_node: Node3D) -> void:
 	if not can_talk_now():
 		return
 	var effective_id: String = npc_id if not npc_id.is_empty() else npc_name_key.to_lower()
-	CaseState.meet_suspect(effective_id)
+	if npc_role != "Police Constable":
+		CaseState.meet_suspect(effective_id)
 	var resolved_path: String = DialogueManager.resolve_dialogue_for_npc(effective_id, dialogue_file)
 	if (_dialogue_data.is_empty() or _loaded_dialogue_path != resolved_path) and not resolved_path.is_empty():
 		_dialogue_data = DialogueManager.load_dialogue_file(resolved_path)
@@ -252,6 +257,12 @@ func _on_language_changed(_locale: String) -> void:
 func _refresh_name_label() -> void:
 	if name_label:
 		name_label.text = tr(npc_name_key)
+		name_label.font_size = 38
+		name_label.outline_size = 10
+		name_label.outline_modulate = Color(0.06, 0.08, 0.12, 1.0)
+		name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		name_label.width = 360.0
+		name_label.visibility_range_end = 10.5
 
 
 func _on_interact_zone_entered(body: Node3D) -> void:

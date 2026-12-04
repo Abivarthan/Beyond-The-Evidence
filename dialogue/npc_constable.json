@@ -1,0 +1,58 @@
+{
+  "npc_id": "constable_velu",
+  "name_key": "Constable Velu",
+  "role_key": "Police Constable",
+  "greeting_key": "Vanakkam Sir! Everything at the station front is in order. Do you need a quick town status report?",
+  "questions": [
+    {
+      "id": "velu_station_brief",
+      "text_key": "How is Velanur town today, Velu?",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "Main Road bazaar is busy, Sir. New traffic signals are active at the three junctions—folks around the Tea Shop and Library usually notice everything first.",
+          "lines": [
+            {
+              "speaker": "npc",
+              "mood": "respectful",
+              "text": "Vanakkam Sir! Main Road bazaar is quite lively since morning."
+            },
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text": "Keep an eye on the junction crossings near the Tea Shop. Ping me on the radio if anyone leaves in a hurry."
+            },
+            {
+              "speaker": "npc",
+              "mood": "focused",
+              "text": "Sure Sir. Check the Case Desk inside or check M on your map whenever you want a quick bearings check."
+            }
+          ],
+          "answer_type": "truthful",
+          "record_statement": false
+        }
+      ]
+    },
+    {
+      "id": "velu_traffic_note",
+      "text_key": "Are vehicles obeying the new town signals?",
+      "repeatable": true,
+      "responses": [
+        {
+          "condition_flag": "",
+          "answer_key": "Autos and cars are stopping on red and slowing down at zebra crossings, Sir. Just watch both ways before stepping off the kerb!",
+          "answer_type": "truthful",
+          "record_statement": false
+        }
+      ]
+    }
+  ],
+  "evidence_reactions": {
+    "default": {
+      "answer_key": "That looks like case evidence, Sir—log it in your Notebook and cross-check it with the key witnesses.",
+      "answer_type": "truthful",
+      "record_statement": false
+    }
+  }
+}

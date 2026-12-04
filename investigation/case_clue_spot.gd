@@ -147,6 +147,12 @@ func _refresh_label() -> void:
 	if label_3d:
 		var prefix: String = "[%s] " % tr("UI_BADGE_SEARCH") if discovery_method == "container_search" else ""
 		label_3d.text = prefix + _get_display_name()
+		label_3d.font_size = 30
+		label_3d.outline_size = 10
+		label_3d.outline_modulate = Color(0.06, 0.08, 0.12, 1.0)
+		label_3d.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		label_3d.width = 340.0
+		label_3d.visibility_range_end = 9.0
 
 
 func _apply_visual_tint() -> void:

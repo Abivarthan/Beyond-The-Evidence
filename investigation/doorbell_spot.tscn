@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=8 format=3]
 
 [ext_resource type="Script" path="res://investigation/doorbell_spot.gd" id="1_bell_script"]
 [ext_resource type="FontFile" path="res://UI/tamil_fallback_font.tres" id="2_font"]
@@ -6,11 +6,26 @@
 [sub_resource type="SphereShape3D" id="SphereShape3D_bell"]
 radius = 2.2
 
-[sub_resource type="BoxMesh" id="BoxMesh_bell"]
-size = Vector3(0.32, 0.32, 0.16)
+[sub_resource type="BoxMesh" id="BoxMesh_plate"]
+size = Vector3(0.24, 0.34, 0.08)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bell"]
-albedo_color = Color(0.25, 0.85, 1, 1)
+[sub_resource type="CylinderMesh" id="CylinderMesh_button"]
+top_radius = 0.055
+bottom_radius = 0.065
+height = 0.06
+radial_segments = 10
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_plate"]
+albedo_color = Color(0.95, 0.93, 0.87, 1)
+roughness = 0.55
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_brass_btn"]
+albedo_color = Color(0.92, 0.72, 0.24, 1)
+metallic = 0.5
+roughness = 0.32
+emission_enabled = true
+emission = Color(0.95, 0.78, 0.28, 1)
+emission_energy_multiplier = 0.35
 
 [node name="DoorbellSpot" type="Area3D"]
 collision_layer = 0
@@ -22,16 +37,24 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
 shape = SubResource("SphereShape3D_bell")
 
 [node name="BellMesh" type="MeshInstance3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.18, 0)
 visibility_range_end = 45.0
-mesh = SubResource("BoxMesh_bell")
-surface_material_override/0 = SubResource("StandardMaterial3D_bell")
+mesh = SubResource("BoxMesh_plate")
+surface_material_override/0 = SubResource("StandardMaterial3D_plate")
+
+[node name="BellPushButton" type="MeshInstance3D" parent="BellMesh"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0.05)
+visibility_range_end = 35.0
+mesh = SubResource("CylinderMesh_button")
+surface_material_override/0 = SubResource("StandardMaterial3D_brass_btn")
 
 [node name="Label3D" type="Label3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
-visibility_range_end = 35.0
+visibility_range_end = 8.5
 billboard = 1
 font = ExtResource("2_font")
 text = "Ring Doorbell"
-font_size = 26
-outline_size = 6
+font_size = 30
+outline_size = 10
+autowrap_mode = 3
+width = 320.0

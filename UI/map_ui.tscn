@@ -1,0 +1,136 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://UI/map_ui.gd" id="1_map_script"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_map_frame"]
+bg_color = Color(0.08, 0.11, 0.16, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.92, 0.78, 0.36, 0.85)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
+bg_color = Color(0.12, 0.16, 0.22, 0.96)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+
+[node name="MapUI" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_map_script")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+color = Color(0, 0, 0, 0.65)
+
+[node name="MainMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 16
+
+[node name="MapFrame" type="PanelContainer" parent="MainMargin"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_map_frame")
+
+[node name="FrameVBox" type="VBoxContainer" parent="MainMargin/MapFrame"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TopBar" type="HBoxContainer" parent="MainMargin/MapFrame/FrameVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="MainMargin/MapFrame/FrameVBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Velanur Town Map"
+autowrap_mode = 3
+
+[node name="ZoomOutButton" type="Button" parent="MainMargin/MapFrame/FrameVBox/TopBar"]
+custom_minimum_size = Vector2(46, 44)
+layout_mode = 2
+text = "-"
+
+[node name="ZoomInButton" type="Button" parent="MainMargin/MapFrame/FrameVBox/TopBar"]
+custom_minimum_size = Vector2(46, 44)
+layout_mode = 2
+text = "+"
+
+[node name="CenterButton" type="Button" parent="MainMargin/MapFrame/FrameVBox/TopBar"]
+custom_minimum_size = Vector2(92, 44)
+layout_mode = 2
+text = "Center"
+
+[node name="OrientButton" type="Button" parent="MainMargin/MapFrame/FrameVBox/TopBar"]
+custom_minimum_size = Vector2(116, 44)
+layout_mode = 2
+text = "Heading-Up"
+
+[node name="ClearPinButton" type="Button" parent="MainMargin/MapFrame/FrameVBox/TopBar"]
+custom_minimum_size = Vector2(104, 44)
+layout_mode = 2
+text = "Clear Pin"
+
+[node name="CloseButton" type="Button" parent="MainMargin/MapFrame/FrameVBox/TopBar"]
+custom_minimum_size = Vector2(88, 44)
+layout_mode = 2
+text = "Close"
+
+[node name="MapCanvas" type="Control" parent="MainMargin/MapFrame/FrameVBox"]
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 0
+
+[node name="BottomBar" type="PanelContainer" parent="MainMargin/MapFrame/FrameVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bar")
+
+[node name="BottomVBox" type="VBoxContainer" parent="MainMargin/MapFrame/FrameVBox/BottomBar"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="LegendLabel" type="Label" parent="MainMargin/MapFrame/FrameVBox/BottomBar/BottomVBox"]
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="HintLabel" type="Label" parent="MainMargin/MapFrame/FrameVBox/BottomBar/BottomVBox"]
+layout_mode = 2
+modulate = Color(0.76, 0.85, 0.94, 1)
+horizontal_alignment = 1
+autowrap_mode = 3

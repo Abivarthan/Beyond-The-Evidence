@@ -5,7 +5,8 @@ extends Control
 signal news_closed()
 
 @onready var ticker_label: Label = $CenterBox/NewsPanel/Margin/VBox/TickerBanner/TickerLabel
-@onready var portrait_badge: Label = $CenterBox/NewsPanel/Margin/VBox/BodyRow/PortraitPanel/PortraitLabel
+@onready var portrait_tex: TextureRect = $CenterBox/NewsPanel/Margin/VBox/BodyRow/PortraitPanel/PortraitVBox/PortraitTexture
+@onready var portrait_badge: Label = $CenterBox/NewsPanel/Margin/VBox/BodyRow/PortraitPanel/PortraitVBox/PortraitLabel
 @onready var headline_label: Label = $CenterBox/NewsPanel/Margin/VBox/BodyRow/TextVBox/HeadlineLabel
 @onready var body_label: Label = $CenterBox/NewsPanel/Margin/VBox/BodyRow/TextVBox/BodyLabel
 @onready var footer_label: Label = $CenterBox/NewsPanel/Margin/VBox/FooterLabel
@@ -46,6 +47,10 @@ func _refresh_texts() -> void:
 	var victim_name: String = tr(victim_key) if not victim_key.is_empty() else str(_news_data.get("victim_fallback", ""))
 
 	portrait_badge.text = "[%s]\n%s" % [tr("NEWS_ARRESTED_TAG"), arrested_name]
+	if portrait_tex:
+		var p_path: String = CharacterRigHelper.get_portrait_path(arrested_key + " " + arrested_name)
+		portrait_tex.texture = ResourceLoader.load(p_path) as Texture2D if ResourceLoader.exists(p_path) else null
+		portrait_tex.visible = portrait_tex.texture != null
 
 	var headline_key: String = str(_news_data.get("headline_key", "C001_NEWS_HEADLINE"))
 	var body_key: String = str(_news_data.get("body_key", "C001_NEWS_BODY"))

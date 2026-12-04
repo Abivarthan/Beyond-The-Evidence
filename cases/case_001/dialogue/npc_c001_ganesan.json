@@ -15,7 +15,21 @@
           "condition_flag": "",
           "answer_key": "C001_A_GANESAN_POOJA",
           "answer_type": "truthful",
-          "grant_statement": "stmt_ganesan_pooja"
+          "grant_statement": "stmt_ganesan_pooja",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Meenakshi Sundaram says she attended Wednesday evening pooja here. Can you confirm exact timings?",
+              "text_ta": "புதன் மாலை கோவில் பூஜையில் இருந்ததாக மீனாட்சி அம்மா சொன்னார். சரியான நேரத்தை உறுதிப்படுத்த முடியுமா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "calm",
+              "text_en": "Meenakshi madam led the Wednesday pooja chants right here from 9:00 to 9:25 PM—our Temple Courtyard CCTV confirms her clearly at 9:10 PM.",
+              "text_ta": "மீனாட்சி அம்மா புதன் இரவு 9:00 முதல் 9:25 வரை இங்கேயே பூஜையில் இருந்தார் சார்—9:10 கோவில் CCTV-ஐப் பாருங்கள்."
+            }
+          ]
         }
       ]
     }

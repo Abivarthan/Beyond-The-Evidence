@@ -29,7 +29,9 @@ signal modal_state_changed(is_open: bool)
 @onready var sens_label: Label = $SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/SensLabel
 @onready var sens_plus_button: PanelContainer = $SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/SensPlusButton
 @onready var notebook_button: PanelContainer = $SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/NotebookButton
+@onready var map_button: PanelContainer = $SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/MapButton
 @onready var settings_button: PanelContainer = $SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/SettingsButton
+@onready var minimap_widget: Control = $SafeAreaMargin/RootUI/MinimapWidget
 @onready var debug_lock_button: PanelContainer = $SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2/DebugLockButton
 @onready var debug_car_button: PanelContainer = $SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2/DebugCarButton
 @onready var debug_flag_button: PanelContainer = $SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row2/DebugFlagButton
@@ -78,6 +80,10 @@ signal modal_state_changed(is_open: bool)
 @onready var quality_label: Label = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/QualityLabel
 @onready var quality_low_btn: Button = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/QualityRow/QualityLowBtn
 @onready var quality_med_btn: Button = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/QualityRow/QualityMedBtn
+@onready var text_size_label: Label = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/TextSizeLabel
+@onready var text_normal_btn: Button = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/TextSizeRow/TextNormalBtn
+@onready var text_large_btn: Button = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/TextSizeRow/TextLargeBtn
+@onready var text_xl_btn: Button = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/TextSizeRow/TextXLBtn
 @onready var save_now_btn: Button = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/ActionRow/SaveNowButton
 @onready var open_menu_btn: Button = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/ActionRow/OpenMenuButton
 @onready var credits_btn: Button = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/CreditsButton
@@ -87,6 +93,7 @@ signal modal_state_changed(is_open: bool)
 @onready var credits_text: Label = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/CreditsScroll/CreditsText
 @onready var settings_close_btn: Button = $SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/CloseSettingsButton
 @onready var dev_case_panel: Control = $DevCaseDebugPanel
+@onready var map_ui: Control = $MapUI
 
 var _has_touch: bool = false
 var _is_driving: bool = false
@@ -120,6 +127,7 @@ func _ready() -> void:
 
 	get_viewport().size_changed.connect(_apply_safe_area)
 	LocalizationManager.language_changed.connect(_on_language_changed)
+	LocalizationManager.text_scale_changed.connect(_apply_text_scale)
 
 	dialogue_ui.dialogue_closed.connect(_on_dialogue_ui_closed)
 	dialogue_ui.open_cctv_requested.connect(_on_dialogue_open_cctv_requested)
@@ -197,6 +205,21 @@ func _ready() -> void:
 			AudioManager.play_sfx("ui_tap")
 			AudioManager.set_graphics_quality("medium")
 	)
+	text_normal_btn.pressed.connect(func():
+		if AudioManager:
+			AudioManager.play_sfx("ui_tap")
+		LocalizationManager.apply_text_scale(1.0)
+	)
+	text_large_btn.pressed.connect(func():
+		if AudioManager:
+			AudioManager.play_sfx("ui_tap")
+		LocalizationManager.apply_text_scale(1.15)
+	)
+	text_xl_btn.pressed.connect(func():
+		if AudioManager:
+			AudioManager.play_sfx("ui_tap")
+		LocalizationManager.apply_text_scale(1.30)
+	)
 	credits_btn.pressed.connect(func():
 		if AudioManager:
 			AudioManager.play_sfx("ui_tap")
@@ -218,14 +241,25 @@ func _ready() -> void:
 	)
 	settings_close_btn.pressed.connect(_close_settings)
 
-	# Release Build Security: strictly hide/disable all debug buttons outside debug builds.
+	# Release Build Security: strictly hide/disable all debug buttons & readouts outside debug builds.
 	var is_dbg: bool = OS.is_debug_build()
+	fps_label.visible = is_dbg
+	camera_mode_label.visible = is_dbg
 	debug_lock_button.visible = is_dbg
 	debug_car_button.visible = is_dbg
 	debug_flag_button.visible = is_dbg
 	dev_case_button.visible = is_dbg
 	if dev_case_panel:
 		dev_case_panel.closed.connect(_on_dev_panel_closed)
+	if map_ui:
+		map_ui.map_closed.connect(_sync_modal_flag)
+	if minimap_widget:
+		minimap_widget.minimap_tapped.connect(open_full_map)
+	if LocationManager:
+		LocationManager.destination_pin_changed.connect(func():
+			if LocationManager.has_destination_pin and map_ui and map_ui.visible:
+				show_feedback(tr("UI_MAP_PIN_SET") % tr(LocationManager.destination_pin_name_key), 2.2)
+		)
 
 	call_deferred("_init_rewarded_ads")
 
@@ -234,14 +268,16 @@ func _ready() -> void:
 	_refresh_clock_label()
 	_sync_settings_controls()
 	_apply_safe_area()
+	_apply_text_scale(LocalizationManager.text_scale)
 	_refresh_localized_texts()
 
 
 func _process(delta: float) -> void:
-	_fps_update_timer -= delta
-	if _fps_update_timer <= 0.0:
-		_fps_update_timer = 0.5
-		fps_label.text = tr("UI_FPS_FMT") % Engine.get_frames_per_second()
+	if OS.is_debug_build():
+		_fps_update_timer -= delta
+		if _fps_update_timer <= 0.0:
+			_fps_update_timer = 0.5
+			fps_label.text = tr("UI_FPS_FMT") % Engine.get_frames_per_second()
 
 	if _feedback_timer > 0.0:
 		_feedback_timer -= delta
@@ -424,6 +460,12 @@ func _try_handle_common_button_tap(pos: Vector2) -> bool:
 		return true
 	if notebook_button.visible and notebook_button.get_global_rect().has_point(pos):
 		open_notebook()
+		return true
+	if map_button and map_button.visible and map_button.get_global_rect().has_point(pos):
+		open_full_map()
+		return true
+	if minimap_widget and minimap_widget.visible and minimap_widget.get_global_rect().has_point(pos):
+		open_full_map()
 		return true
 	if settings_button.get_global_rect().has_point(pos):
 		open_settings()
@@ -650,8 +692,23 @@ func close_active_modal() -> void:
 		dev_case_panel.close_panel()
 	elif settings_overlay.visible:
 		_close_settings()
+	elif map_ui and map_ui.visible:
+		map_ui.close_map()
 	elif dialogue_ui.visible:
 		dialogue_ui.close_dialogue()
+
+
+func open_full_map() -> void:
+	if map_ui == null:
+		return
+	if map_ui.visible:
+		map_ui.close_map()
+		_sync_modal_flag()
+		return
+	if AudioManager:
+		AudioManager.play_sfx("ui_tap")
+	map_ui.open_map()
+	_sync_modal_flag()
 
 
 func open_dev_case_panel() -> void:
@@ -679,7 +736,8 @@ func _sync_modal_flag() -> void:
 		or (wardrobe_ui != null and wardrobe_ui.visible) \
 		or (news_broadcast_ui != null and news_broadcast_ui.visible) \
 		or (cinematic_director != null and cinematic_director.is_playing_cinematic()) \
-		or (dev_case_panel != null and dev_case_panel.visible)
+		or (dev_case_panel != null and dev_case_panel.visible) \
+		or (map_ui != null and map_ui.visible)
 	_set_modal_open(any_open)
 
 
@@ -727,6 +785,11 @@ func _refresh_clock_label() -> void:
 func _sync_settings_controls() -> void:
 	if privacy_options_btn:
 		privacy_options_btn.visible = RewardedAdService.is_privacy_options_available()
+	if LocalizationManager:
+		var ts: float = LocalizationManager.text_scale
+		text_normal_btn.disabled = ts < 1.08
+		text_large_btn.disabled = ts >= 1.08 and ts < 1.22
+		text_xl_btn.disabled = ts >= 1.22
 	if AudioManager == null:
 		return
 	music_slider.set_value_no_signal(AudioManager.music_volume)
@@ -788,6 +851,8 @@ func _refresh_localized_texts() -> void:
 	debug_flag_button.get_node("Label").text = tr("UI_FLAG_BTN")
 	dev_case_button.get_node("Label").text = tr("UI_DEV_BTN")
 	notebook_button.get_node("Label").text = tr("UI_NOTEBOOK_BTN")
+	if map_button:
+		map_button.get_node("Label").text = tr("UI_MAP_BTN")
 	settings_button.get_node("Label").text = tr("UI_LANG_BTN")
 
 	switch_cam_button.get_node("Label").text = tr("UI_CAM")
@@ -811,6 +876,10 @@ func _refresh_localized_texts() -> void:
 	quality_label.text = tr("SETTINGS_QUALITY")
 	quality_low_btn.text = tr("SETTINGS_QUALITY_LOW")
 	quality_med_btn.text = tr("SETTINGS_QUALITY_MED")
+	text_size_label.text = tr("SETTINGS_TEXT_SIZE")
+	text_normal_btn.text = tr("SETTINGS_TEXT_NORMAL")
+	text_large_btn.text = tr("SETTINGS_TEXT_LARGE")
+	text_xl_btn.text = tr("SETTINGS_TEXT_XL")
 	credits_btn.text = tr("CREDITS_BTN")
 	privacy_options_btn.text = tr("SETTINGS_AD_PRIVACY")
 	report_problem_btn.text = tr("SETTINGS_REPORT_PROBLEM")
@@ -848,6 +917,29 @@ func _apply_safe_area() -> void:
 	if dialogue_ui and dialogue_ui.has_method("apply_safe_margins"):
 		dialogue_ui.apply_safe_margins(m_left, m_right, m_bottom)
 
+	if prompt_panel:
+		var max_half_w: float = minf(260.0, maxf(140.0, (vp_size.x - float(m_left + m_right) - 40.0) * 0.5))
+		prompt_panel.offset_left = -max_half_w
+		prompt_panel.offset_right = max_half_w
+	if minimap_widget:
+		var mm_sz: float = clampf(vp_size.y * 0.19, 108.0, 140.0)
+		var mm_top: float = 122.0 if OS.is_debug_build() else 66.0
+		minimap_widget.offset_top = mm_top
+		minimap_widget.offset_right = mm_sz
+		minimap_widget.offset_bottom = mm_top + mm_sz
+
+
+func _apply_text_scale(scale_val: float) -> void:
+	if prompt_label:
+		prompt_label.add_theme_font_size_override("font_size", int(round(19.0 * scale_val)))
+	if feedback_label:
+		feedback_label.add_theme_font_size_override("font_size", int(round(19.0 * scale_val)))
+	if economy_label:
+		economy_label.add_theme_font_size_override("font_size", int(round(17.0 * scale_val)))
+	if clock_label:
+		clock_label.add_theme_font_size_override("font_size", int(round(17.0 * scale_val)))
+	_sync_settings_controls()
+
 
 func set_driving_mode(driving: bool) -> void:
 	_is_driving = driving
@@ -858,6 +950,8 @@ func set_driving_mode(driving: bool) -> void:
 func _refresh_touch_visibility() -> void:
 	touch_controls.visible = _has_touch and not _is_driving and not _is_modal_open
 	driving_touch_controls.visible = _has_touch and _is_driving and not _is_modal_open
+	if minimap_widget:
+		minimap_widget.visible = not _is_modal_open
 
 
 func set_speed_display(speed_kmh: int, show_speed: bool) -> void:

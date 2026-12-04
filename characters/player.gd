@@ -53,6 +53,10 @@ func _unhandled_input(event: InputEvent) -> void:
 			if hud.notebook_ui and hud.notebook_ui.visible and not hud.evidence_inspection_ui.visible:
 				hud.notebook_ui.close_notebook()
 				get_viewport().set_input_as_handled()
+		elif event.is_action_pressed("open_map"):
+			if hud.map_ui and hud.map_ui.visible:
+				hud.map_ui.close_map()
+				get_viewport().set_input_as_handled()
 		return
 
 	if event.is_action_pressed("ui_cancel") and not DisplayServer.is_touchscreen_available():
@@ -75,6 +79,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		_try_reset_vehicle()
 	elif event.is_action_pressed("open_notebook"):
 		hud.open_notebook()
+	elif event.is_action_pressed("open_map"):
+		hud.open_full_map()
 	elif event.is_action_pressed("dev_case_panel"):
 		hud.open_dev_case_panel()
 

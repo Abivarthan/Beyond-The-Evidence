@@ -1,4 +1,4 @@
-[gd_scene load_steps=47 format=3]
+[gd_scene load_steps=48 format=3]
 
 [ext_resource type="Script" path="res://town/velanur_town.gd" id="1_town_script"]
 [ext_resource type="PackedScene" path="res://town/police_station.tscn" id="2_police_scene"]
@@ -22,6 +22,8 @@
 [ext_resource type="Script" path="res://town/living_town_controller.gd" id="20_living_script"]
 [ext_resource type="Script" path="res://shop/boutique_spot.gd" id="21_boutique_script"]
 [ext_resource type="PackedScene" path="res://vehicles/auto_rickshaw_prop.tscn" id="22_auto_scene"]
+[ext_resource type="PackedScene" path="res://assets/models/buildings/makkal_news_shelter.tscn" id="23_shelter_scene"]
+[ext_resource type="Script" path="res://town/traffic_system.gd" id="24_traffic_script"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
 
@@ -32,8 +34,8 @@ sky_material = SubResource("ProceduralSkyMaterial_sky")
 background_mode = 2
 sky = SubResource("Sky_town")
 ambient_light_source = 2
-ambient_light_color = Color(0.75, 0.78, 0.82, 1)
-ambient_light_energy = 0.55
+ambient_light_color = Color(0.86, 0.80, 0.70, 1)
+ambient_light_energy = 0.66
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ground"]
 size = Vector3(260, 1, 220)
@@ -42,13 +44,13 @@ size = Vector3(260, 1, 220)
 size = Vector3(260, 1, 220)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ground"]
-albedo_color = Color(0.56, 0.52, 0.44, 1)
+albedo_color = Color(0.70, 0.64, 0.52, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_road"]
-albedo_color = Color(0.24, 0.25, 0.27, 1)
+albedo_color = Color(0.22, 0.24, 0.28, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_park"]
-albedo_color = Color(0.32, 0.56, 0.28, 1)
+albedo_color = Color(0.36, 0.58, 0.30, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fence"]
 albedo_color = Color(0.5, 0.48, 0.45, 1)
@@ -221,6 +223,20 @@ building_label = "Velanur Boutique"
 label_translation_key = "LOC_BOUTIQUE"
 building_size = Vector3(10, 5, 7)
 building_color = Color(0.82, 0.70, 0.82, 1)
+
+[node name="TownPublicLibrary" parent="MainRoadShops" instance=ExtResource("4_shop_scene")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 64, 0, 14)
+building_label = "Town Public Library"
+building_size = Vector3(11, 4.4, 7)
+building_color = Color(0.76, 0.84, 0.68, 1)
+show_placeholder_spot = false
+
+[node name="AnnapoornaHotel" parent="MainRoadShops" instance=ExtResource("4_shop_scene")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 80, 0, 14)
+building_label = "Annapoorna Hotel"
+building_size = Vector3(10, 4.2, 7)
+building_color = Color(0.94, 0.87, 0.68, 1)
+show_placeholder_spot = false
 
 [node name="ResidentialStreet" type="Node3D" parent="."]
 
@@ -636,6 +652,15 @@ door_anchor_path = NodePath("../House3_Anchors/DoorAnchor")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.6, 0, -41.5)
 resident_npc_path = NodePath("../Resident_Karthik")
 
+[node name="Police_Constable" parent="NPCs" instance=ExtResource("13_npc_scene")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.5, 0, -10.5)
+npc_id = "constable_velu"
+npc_name_key = "Constable Velu"
+npc_role = "Police Constable"
+dialogue_file = "res://dialogue/npc_constable.json"
+shirt_color = Color(0.75, 0.64, 0.43, 1)
+is_at_home = true
+
 [node name="Player" parent="." instance=ExtResource("9_player_scene")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0.2, -9.5)
 
@@ -661,6 +686,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.5, 1.4, -41.5)
 
 [node name="TownDressing" type="Node3D" parent="."]
 script = ExtResource("19_dressing_script")
+
+[node name="TrafficSystem" type="Node3D" parent="."]
+script = ExtResource("24_traffic_script")
 
 [node name="LivingTownController" type="Node3D" parent="."]
 script = ExtResource("20_living_script")
@@ -689,3 +717,6 @@ transform = Transform3D(0.939693, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.939693, -6
 
 [node name="ParkedAutoMarket" parent="." instance=ExtResource("22_auto_scene")]
 transform = Transform3D(-0.866025, 0, 0.5, 0, 1, 0, -0.5, 0, -0.866025, 30, 0, 42)
+
+[node name="MakkalNewsShelter" parent="." instance=ExtResource("23_shelter_scene")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 0, -41.5)

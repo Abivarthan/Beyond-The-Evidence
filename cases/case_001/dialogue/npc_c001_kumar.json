@@ -20,7 +20,33 @@
           "condition_flag": "",
           "answer_key": "C001_A_KUMAR_TRUCK",
           "answer_type": "truthful",
-          "grant_statement": "stmt_kumar_fuel"
+          "grant_statement": "stmt_kumar_fuel",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Did any goods lorries pass your petrol bunk into Main Bazaar between 8:30 and 10:00 PM Wednesday?",
+              "text_ta": "புதன் இரவு 8:30 முதல் 10:00க்குள் உங்கள் பெட்ரோல் பங்க் வழியாக ஏதாவது சரக்கு லாரி ஊருக்குள் வந்ததா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "sharp",
+              "text_en": "A white 'RR Rice Traders' truck entered town at 8:38 PM, and Rajendran himself came back at 9:41 PM paying cash for diesel—receipt #884!",
+              "text_ta": "இரவு 8:38க்கு 'RR ரைஸ் டிரேடர்ஸ்' வெள்ளை லாரி உள்ளே வந்தது; 9:41க்கு ராஜேந்திரனே டீசல் போட்டு ரசீது #884 வாங்கினார் சார்!"
+            },
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "Are both times visible on your Petrol Bunk CCTV?",
+              "text_ta": "இந்த இரண்டு நேரமும் உங்கள் பங்க் CCTV கேமராவில் தெளிவாக உள்ளதா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "helpful",
+              "text_en": "Crystal clear, Sir—press View CCTV anytime.",
+              "text_ta": "மிகத் தெளிவாக உள்ளது சார்—எப்போது வேண்டுமானாலும் பாருங்கள்."
+            }
+          ]
         }
       ]
     }

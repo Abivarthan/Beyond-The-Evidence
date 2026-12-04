@@ -2,12 +2,15 @@ extends Node
 ## Global autoload managing English/Tamil language state, persistence, and CSV translation fallback.
 
 signal language_changed(locale: String)
+signal text_scale_changed(scale_val: float)
 
 const SETTINGS_PATH := "user://settings.cfg"
 const TRANSLATIONS_CSV := "res://localization/translations.csv"
+const GAME_THEME_PATH := "res://UI/game_theme.tres"
 const SUPPORTED_LOCALES := ["en", "ta"]
 
 var current_locale: String = "en"
+var text_scale: float = 1.0
 var _case_translations: Array[Translation] = []
 
 
@@ -15,6 +18,7 @@ func _ready() -> void:
 	_ensure_csv_translations_loaded()
 	_load_saved_language()
 	apply_language(current_locale, false)
+	apply_text_scale(text_scale, false)
 
 
 func _ensure_csv_translations_loaded() -> void:
@@ -60,6 +64,21 @@ func _load_saved_language() -> void:
 		var saved: String = str(cfg.get_value("localization", "locale", "en"))
 		if saved in SUPPORTED_LOCALES:
 			current_locale = saved
+		text_scale = clampf(float(cfg.get_value("localization", "text_scale", 1.0)), 1.0, 1.35)
+
+
+func apply_text_scale(scale_val: float, save_to_disk: bool = true) -> void:
+	text_scale = clampf(scale_val, 1.0, 1.35)
+	if ResourceLoader.exists(GAME_THEME_PATH):
+		var th := ResourceLoader.load(GAME_THEME_PATH) as Theme
+		if th:
+			th.default_font_size = int(round(18.0 * text_scale))
+	if save_to_disk:
+		var cfg := ConfigFile.new()
+		cfg.load(SETTINGS_PATH)
+		cfg.set_value("localization", "text_scale", text_scale)
+		cfg.save(SETTINGS_PATH)
+	text_scale_changed.emit(text_scale)
 
 
 func apply_language(locale: String, save_to_disk: bool = true) -> void:

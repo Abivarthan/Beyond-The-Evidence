@@ -29,7 +29,7 @@ UI_END_CONV,End Conversation,உரையாடலை முடி
 UI_PRESENT_EVIDENCE,Present Evidence,ஆதாரத்தைக் காட்டு
 UI_BACK_QUESTIONS,Back to Questions,கேள்விகளுக்குத் திரும்பு
 UI_CHOOSE_QUESTION,Choose a question to ask:,கேட்க ஒரு கேள்வியைத் தேர்ந்தெடுக்கவும்:
-UI_CHOOSE_EVIDENCE,Select an item to show (Placeholder):,காட்ட ஒரு பொருளைத் தேர்ந்தெடுக்கவும் (மாதிரி):
+UI_CHOOSE_EVIDENCE,Select evidence to present:,காட்ட ஆதாரத்தைத் தேர்ந்தெடுக்கவும்:
 UI_NO_QUESTIONS,No more questions right now.,தற்போது வேறு கேள்விகள் இல்லை.
 UI_RING_BELL,Ring Doorbell,அழைப்பு மணியை அழுத்து
 UI_PROMPT_BELL,Press E / Tap to ring doorbell,மணியை அழுத்த E / தட்டவும்
@@ -511,3 +511,26 @@ LOC_KANNAN_NAGAR,Kannan Nagar Apartments,கண்ணன் நகர் அட�
 ROLE_DOCTOR,Mortuary Doctor,பிரேதப் பரிசோதனை மருத்துவர்
 ROLE_WITNESS,Town Witness,நகர சாட்சி
 ROLE_COMPLAINANT,Complainant,புகார்தாரர்
+SETTINGS_TEXT_SIZE,Text Size,எழுத்து அளவு
+SETTINGS_TEXT_NORMAL,Normal,சாதாரணம்
+SETTINGS_TEXT_LARGE,Large,பெரியது
+SETTINGS_TEXT_XL,Extra Large,மிகப் பெரியது
+UI_NO_CASE_EVIDENCE,Register a case at the Police Station Desk to gather and present evidence.,ஆதாரம் சேகரித்து காட்ட காவல் நிலைய மேசையில் ஒரு வழக்கைப் பதிவு செய்யுங்கள்.
+LOC_RESIDENTIAL_DIST,Residential Streets,குடியிருப்புத் தெருக்கள்
+LOC_MARKET_DISTRICT,Market & Shops,சந்தை & கடைகள்
+LOC_WAREHOUSE,Abandoned Warehouse,கைவிடப்பட்ட கிடங்கு
+LOC_FARMHOUSE,Outskirts Farmhouse,புறநகர் பண்ணை வீடு
+UI_MAP_BTN,MAP (M),வரைபடம்
+UI_MAP_TITLE,Velanur Town Map,வேலனூர் நகர வரைபடம்
+UI_MAP_NORTH_UP,North-Up,வடக்கு மேல்
+UI_MAP_FACING_UP,Heading-Up,திசை மேல்
+UI_MAP_CLEAR_PIN,Clear Pin,குறியை நீக்கு
+UI_MAP_CENTER,Center,மையம்
+UI_MAP_LEGEND_YOU,You,நீங்கள்
+UI_MAP_LEGEND_CASE,Case Scene,வழக்கு இடம்
+UI_MAP_LEGEND_LOCKED,Locked,பூட்டப்பட்டது
+UI_MAP_LEGEND_PIN,Beacon,இலக்கு
+UI_MAP_TAP_HINT,Tap map to set beacon | Drag to pan | Pinch / Wheel to zoom,குறியிட தட்டவும் | நகர்த்த இழுக்கவும் | பெரிதாக்க பிஞ்ச் / சக்கரம்
+UI_MAP_PIN_SET,Destination beacon placed: %s,இலக்கு குறி வைக்கப்பட்டது: %s
+UI_MAP_CUSTOM_PIN,Custom Waypoint,தனிப்பயன் இடம்
+UI_MAP_LOCKED_STATUS,%s (Locked Area),%s (பூட்டிய பகுதி)

@@ -54,10 +54,11 @@ static func apply_to_player(player_node: Node, rig_data: Dictionary = {}) -> voi
 	var mat := StandardMaterial3D.new()
 	if col_arr.size() >= 3:
 		mat.albedo_color = Color(float(col_arr[0]), float(col_arr[1]), float(col_arr[2]), 1.0)
-	visual_body.set_surface_override_material(0, mat)
+	if visual_body.mesh and visual_body.mesh.get_surface_count() > 0:
+		visual_body.set_surface_override_material(0, mat)
 
 	var nose := visual_body.get_node_or_null("FacingNose") as MeshInstance3D
-	if nose:
+	if nose and nose.mesh and nose.mesh.get_surface_count() > 0:
 		var n_arr: Array = outfit.get("nose_color", [0.22, 0.25, 0.34])
 		var n_mat := StandardMaterial3D.new()
 		if n_arr.size() >= 3:

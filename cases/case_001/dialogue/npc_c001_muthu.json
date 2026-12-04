@@ -21,7 +21,33 @@
           "answer_key": "C001_A_MUTHU_SUPPLIER",
           "answer_type": "truthful",
           "set_flag": "heard_muthu_supplier",
-          "grant_statement": "stmt_muthu_supplier"
+          "grant_statement": "stmt_muthu_supplier",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Muthu anna, your tea shop looks right onto Sri Murugan Stores all day. Did anything unusual catch your ear on Wednesday?",
+              "text_ta": "முத்து அண்ணா, உங்கள் தேநீர் கடையிலிருந்து நாள் முழுவதும் மளிகைக் கடையைப் பார்க்க முடிகிறதே. புதன் அன்று சந்தேகப்படும்படி ஏதாவது கேட்டீர்களா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "serious",
+              "text_en": "Around noon, Kandasamy shouted on his phone about a 'cheating supplier stealing weight on 50 kg rice sacks'—threatened to report him to the Traders' Association!",
+              "text_ta": "மதியம் கந்தசாமி '50 கிலோ மூட்டையில் எடை குறைத்து ஏமாற்றும் சப்ளையர்' பற்றி வியாபாரிகள் சங்கத்தில் புகார் செய்வேன் எனக் கோபமாகப் பேசினார் சார்!"
+            },
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "Short-weight 50 kg rice sacks... and you have a street CCTV mounted under your awning too, right?",
+              "text_ta": "எடை குறைந்த 50 கிலோ அரிசி மூட்டைகள்... உங்கள் கடை முன்பக்கத்தில் CCTV கேமராவும் உள்ளதே?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "helpful",
+              "text_en": "Yes Inspector—view my Tea Shop CCTV anytime. There was a power cut from 8:58 to 9:20 PM, though a white truck shows right before and after!",
+              "text_ta": "ஆமாம் சார்—என் தேநீர் கடை கேமராவை எப்போது வேண்டுமானாலும் பாருங்கள். 8:58-9:20 மின்தடைக்கு முன்னும் பின்னும் ஒரு வெள்ளை லாரி பதிவாகியுள்ளது!"
+            }
+          ]
         }
       ]
     },
@@ -36,7 +62,21 @@
           "condition_flag": "",
           "answer_key": "C001_A_MUTHU_SAW_MEENA",
           "answer_type": "truthful",
-          "grant_statement": "stmt_muthu_saw_meena"
+          "grant_statement": "stmt_muthu_saw_meena",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Who else visited Kandasamy's counter between evening tea and closing?",
+              "text_ta": "மாலை நேரத்தில் கந்தசாமி கடைக்கு வேறு யார் வந்ததைப் பார்த்தீர்கள்?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "thoughtful",
+              "text_en": "I saw Meena madam walk out of Sri Murugan Stores around 6:20 PM rubbing her wrist after a heated talk. Later at 8:20 PM Kandasamy anna wiped his counter, completely fine.",
+              "text_ta": "மாலை 6:20க்கு மீனா அம்மா கோபமாக வெளியே போனதைப் பார்த்தேன். அப்புறம் 8:20க்குக் கந்தசாமி அண்ணா கவுண்டரைத் துடைத்ததும் நலமாகவே இருந்தார்."
+            }
+          ]
         }
       ]
     }
@@ -45,7 +85,21 @@
     "c103": {
       "answer_key": "C001_EV_MUTHU_LEDGER",
       "answer_type": "truthful",
-      "set_flag": "heard_muthu_supplier"
+      "set_flag": "heard_muthu_supplier",
+      "lines": [
+        {
+          "speaker": "player",
+          "mood": "observant",
+          "text_en": "Two weighing pages were ripped straight out of Kandasamy's stock ledger right after Monday's entry.",
+          "text_ta": "திங்கள் பதிவுக்குப் பின்னால் உள்ள இரண்டு எடைப் பக்கங்கள் சரக்குப் புத்தகத்தில் இருந்து கிழிக்கப்பட்டுள்ளன."
+        },
+        {
+          "speaker": "npc",
+          "mood": "certain",
+          "text_en": "Bet anything Kandasamy wrote down that cheating rice supplier's weight test right on those missing pages, Inspector!",
+          "text_ta": "அந்த அரிசி வியாபாரியின் எடை மோசடியைத்தான் அவர் அந்தப் பக்கங்களில் எழுதியிருப்பார் சார்!"
+        }
+      ]
     },
     "default": {
       "answer_key": "DLG_GENERIC_EV_UNKNOWN",

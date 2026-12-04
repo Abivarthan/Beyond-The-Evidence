@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=3]
+[gd_scene load_steps=23 format=3]
 
 [ext_resource type="Script" path="res://UI/hud.gd" id="1_hud_script"]
 [ext_resource type="PackedScene" path="res://UI/dialogue_ui.tscn" id="2_dialogue_scene"]
@@ -15,6 +15,8 @@
 [ext_resource type="PackedScene" path="res://scenes/cinematic_director.tscn" id="13_cin_scene"]
 [ext_resource type="PackedScene" path="res://UI/news_broadcast_ui.tscn" id="14_news_scene"]
 [ext_resource type="PackedScene" path="res://shop/outfit_shop_ui.tscn" id="15_wardrobe_scene"]
+[ext_resource type="Script" path="res://UI/minimap_widget.gd" id="16_minimap_script"]
+[ext_resource type="PackedScene" path="res://UI/map_ui.tscn" id="17_map_scene"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_joystick"]
 bg_color = Color(1, 1, 1, 0.18)
@@ -65,6 +67,22 @@ content_margin_top = 20.0
 content_margin_right = 22.0
 content_margin_bottom = 20.0
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_prompt"]
+bg_color = Color(0.08, 0.11, 0.16, 0.90)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.92, 0.78, 0.36, 0.85)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
 [node name="HUD" type="CanvasLayer"]
 script = ExtResource("1_hud_script")
 
@@ -110,6 +128,13 @@ text = "Coins: 0 | Rep: 50"
 layout_mode = 2
 theme_override_colors/font_color = Color(0.62, 0.9, 1, 1)
 text = "Day 1 | 07:00 AM"
+
+[node name="MinimapWidget" type="Control" parent="SafeAreaMargin/RootUI"]
+layout_mode = 0
+offset_top = 122.0
+offset_right = 136.0
+offset_bottom = 258.0
+script = ExtResource("16_minimap_script")
 
 [node name="TopRightPanel" type="PanelContainer" parent="SafeAreaMargin/RootUI"]
 layout_mode = 1
@@ -177,6 +202,20 @@ layout_mode = 2
 mouse_filter = 2
 theme_override_colors/font_color = Color(1, 0.9, 0.5, 1)
 text = "NOTEBOOK (N)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MapButton" type="PanelContainer" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1"]
+custom_minimum_size = Vector2(96, 38)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_btn")
+
+[node name="Label" type="Label" parent="SafeAreaMargin/RootUI/TopRightPanel/TopRightVBox/Row1/MapButton"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.55, 0.92, 0.98, 1)
+text = "MAP (M)"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -259,18 +298,23 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -220.0
-offset_top = -135.0
-offset_right = 220.0
-offset_bottom = -90.0
+offset_left = -240.0
+offset_top = -144.0
+offset_right = 240.0
+offset_bottom = -92.0
 grow_horizontal = 2
 grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_prompt")
 
 [node name="PromptLabel" type="Label" parent="SafeAreaMargin/RootUI/PromptPanel"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.96, 0.90, 1)
+theme_override_colors/font_outline_color = Color(0.04, 0.06, 0.10, 1)
+theme_override_constants/outline_size = 4
 text = "Press E / Tap to inspect"
 horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="FeedbackLabel" type="Label" parent="SafeAreaMargin/RootUI"]
 visible = false
@@ -278,12 +322,15 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -300.0
+offset_left = -280.0
 offset_top = 96.0
-offset_right = 300.0
-offset_bottom = 136.0
+offset_right = 280.0
+offset_bottom = 146.0
 grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0.04, 0.06, 0.10, 1)
+theme_override_constants/outline_size = 4
 horizontal_alignment = 1
+autowrap_mode = 3
 
 [node name="TouchControls" type="Control" parent="SafeAreaMargin/RootUI"]
 layout_mode = 1
@@ -688,6 +735,33 @@ layout_mode = 2
 size_flags_horizontal = 3
 text = "Medium"
 
+[node name="TextSizeLabel" type="Label" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+text = "Text Size"
+horizontal_alignment = 1
+
+[node name="TextSizeRow" type="HBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TextNormalBtn" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/TextSizeRow"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Normal"
+
+[node name="TextLargeBtn" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/TextSizeRow"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Large"
+
+[node name="TextXLBtn" type="Button" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox/TextSizeRow"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Extra Large"
+
 [node name="ActionRow" type="HBoxContainer" parent="SettingsOverlay/CenterBox/SettingsPanel/SettingsVBox"]
 layout_mode = 2
 theme_override_constants/separation = 8
@@ -743,3 +817,5 @@ layout_mode = 2
 text = "Close"
 
 [node name="DevCaseDebugPanel" parent="." instance=ExtResource("3_dev_panel_scene")]
+
+[node name="MapUI" parent="." instance=ExtResource("17_map_scene")]

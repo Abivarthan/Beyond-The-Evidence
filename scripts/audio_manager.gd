@@ -1,317 +1,346 @@
 extends Node
-## Lightweight AudioManager autoload handling Music crossfades, Ambience layers, SFX,
-## separate saved Music / SFX / Voice volume sliders, graphics presets, and Android pause/resume.
-## Reads optional drop-in .ogg/.wav paths from res://audio/audio_manifest.json; falls back cleanly to pre-baked soft PCM clips.
+## Event-driven AudioManager autoload: clean buses (Music, SFX, Ambience, Voice, UI),
+## pooled 2D & distance-attenuated 3D SFX with anti-spam cooldowns, dialogue ducking,
+## mute/volume controls, zero continuous boot sine drones, and mobile lifecycle safety.
 
-const SETTINGS_PATH := "user://settings.cfg"
 const MANIFEST_PATH := "res://audio/audio_manifest.json"
+const BUS_MUSIC := "Music"
+const BUS_SFX := "SFX"
+const BUS_AMBIENCE := "Ambience"
+const BUS_VOICE := "Voice"
+const BUS_UI := "UI"
+
+const COOLDOWN_BY_ID := {
+	"ui_tap": 0.05,
+	"footstep_road": 0.16,
+	"footstep_dirt": 0.16,
+	"dialogue_tick": 0.12,
+	"horn_auto": 0.45,
+	"horn_car": 0.45,
+	"horn_bike": 0.35,
+	"vehicle_horn": 0.45,
+	"park_kids_play": 4.0,
+	"tea_shop_murmur": 4.0,
+}
 
 signal quality_changed(preset: String)
+signal mute_changed(muted: bool)
 
-var music_volume: float = 0.75
+var music_volume: float = 0.70
 var sfx_volume: float = 0.85
 var voice_volume: float = 0.90
-var graphics_quality: String = "medium" # "low" | "medium"
+var ambience_volume: float = 0.72
+var master_muted: bool = false
+var graphics_quality: String = "medium"
 
 var _manifest: Dictionary = {}
 var _stream_cache: Dictionary = {}
+var _last_play_msec: Dictionary = {}
+var _active_music_id: String = ""
+var _active_ambience_id: String = ""
+var _dialogue_ducked: bool = false
 
 var _music_a: AudioStreamPlayer
 var _music_b: AudioStreamPlayer
-var _music_active_is_a: bool = true
-var _current_music_id: String = ""
-var _music_tween: Tween = null
-
+var _using_music_a: bool = true
 var _ambience_player: AudioStreamPlayer
-var _current_ambience_id: String = ""
-
-var _sfx_pool: Array[AudioStreamPlayer] = []
-var _sfx_cursor: int = 0
 var _voice_player: AudioStreamPlayer
-var _paused_by_os: bool = false
+var _sfx_pool: Array[AudioStreamPlayer] = []
+var _sfx_3d_pool: Array[AudioStreamPlayer3D] = []
+var _sfx_cursor: int = 0
+var _sfx_3d_cursor: int = 0
+var _duck_tween: Tween = null
 
 
 func _ready() -> void:
-	_setup_audio_buses()
+	_ensure_buses()
 	_setup_players()
 	_load_manifest()
-	_load_settings()
+	# Respect Android platform defaultPreset silently while keeping desktop Crisp
+	if OS.has_feature("mobile"):
+		graphics_quality = "medium"
 	_apply_bus_volumes()
-	set_music("calm_town")
-	set_ambience("town_day")
+	# Deliberately DO NOT start continuous music or ambience drones at boot.
 
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_APPLICATION_PAUSED or what == NOTIFICATION_APPLICATION_FOCUS_OUT:
-		_paused_by_os = true
-		_set_all_paused(true)
+		AudioServer.set_bus_mute(0, true)
 	elif what == NOTIFICATION_APPLICATION_RESUMED or what == NOTIFICATION_APPLICATION_FOCUS_IN:
-		_paused_by_os = false
-		_set_all_paused(false)
+		AudioServer.set_bus_mute(0, master_muted)
 
 
-func _setup_audio_buses() -> void:
-	for bus_name in ["Music", "SFX", "Voice"]:
+func _ensure_buses() -> void:
+	for bus_name in [BUS_MUSIC, BUS_SFX, BUS_AMBIENCE, BUS_VOICE, BUS_UI]:
 		if AudioServer.get_bus_index(bus_name) == -1:
-			var idx: int = AudioServer.bus_count
-			AudioServer.add_bus(idx)
-			AudioServer.set_bus_name(idx, bus_name)
-			AudioServer.set_bus_send(idx, "Master")
+			AudioServer.add_bus(AudioServer.bus_count)
+			AudioServer.set_bus_name(AudioServer.bus_count - 1, bus_name)
 
 
 func _setup_players() -> void:
 	_music_a = AudioStreamPlayer.new()
-	_music_a.bus = "Music"
+	_music_a.bus = BUS_MUSIC
+	_music_a.volume_db = -8.0
 	add_child(_music_a)
 
 	_music_b = AudioStreamPlayer.new()
-	_music_b.bus = "Music"
+	_music_b.bus = BUS_MUSIC
+	_music_b.volume_db = -80.0
 	add_child(_music_b)
 
 	_ambience_player = AudioStreamPlayer.new()
-	_ambience_player.bus = "SFX"
-	_ambience_player.volume_db = -10.0
+	_ambience_player.bus = BUS_AMBIENCE
+	_ambience_player.volume_db = -14.0
 	add_child(_ambience_player)
+
+	_voice_player = AudioStreamPlayer.new()
+	_voice_player.bus = BUS_VOICE
+	add_child(_voice_player)
 
 	for i in range(6):
 		var p := AudioStreamPlayer.new()
-		p.bus = "SFX"
+		p.bus = BUS_SFX
 		add_child(p)
 		_sfx_pool.append(p)
 
-	_voice_player = AudioStreamPlayer.new()
-	_voice_player.bus = "Voice"
-	add_child(_voice_player)
+	for i in range(6):
+		var p3d := AudioStreamPlayer3D.new()
+		p3d.bus = BUS_SFX
+		p3d.unit_size = 4.5
+		p3d.max_distance = 36.0
+		p3d.attenuation_model = AudioStreamPlayer3D.ATTENUATION_INVERSE_DISTANCE
+		add_child(p3d)
+		_sfx_3d_pool.append(p3d)
 
 
 func _load_manifest() -> void:
 	if not FileAccess.file_exists(MANIFEST_PATH):
 		return
-	var parsed = JSON.parse_string(FileAccess.get_file_as_string(MANIFEST_PATH))
+	var file := FileAccess.open(MANIFEST_PATH, FileAccess.READ)
+	if file == null:
+		return
+	var parsed = JSON.parse_string(file.get_as_text())
 	if typeof(parsed) == TYPE_DICTIONARY:
 		_manifest = parsed
 
 
-func set_volumes(music_val: float, sfx_val: float, voice_val: float, save_now: bool = true) -> void:
-	music_volume = clampf(music_val, 0.0, 1.0)
-	sfx_volume = clampf(sfx_val, 0.0, 1.0)
-	voice_volume = clampf(voice_val, 0.0, 1.0)
-	_apply_bus_volumes()
-	if save_now:
-		_save_settings()
-
-
-func set_graphics_quality(preset: String, save_now: bool = true) -> void:
-	var norm: String = "low" if preset == "low" else "medium"
-	graphics_quality = norm
-	quality_changed.emit(graphics_quality)
-	if save_now:
-		_save_settings()
-
-
-func _apply_bus_volumes() -> void:
-	_set_bus_linear("Music", music_volume)
-	_set_bus_linear("SFX", sfx_volume)
-	_set_bus_linear("Voice", voice_volume)
-
-
-func _set_bus_linear(bus_name: String, lin: float) -> void:
-	var idx: int = AudioServer.get_bus_index(bus_name)
-	if idx == -1:
+func set_music(track_id: String, fade_sec: float = 0.8) -> void:
+	if track_id == _active_music_id:
 		return
-	AudioServer.set_bus_mute(idx, lin <= 0.005)
-	AudioServer.set_bus_volume_db(idx, linear_to_db(maxf(0.005, lin)))
-
-
-func set_music(track_id: String) -> void:
-	if track_id == _current_music_id or track_id.is_empty():
-		return
-	_current_music_id = track_id
-	var stream: AudioStream = _resolve_stream("music", track_id)
+	_active_music_id = track_id
+	var stream := _get_optional_stream("music", track_id)
 	if stream == null:
+		# Silence cleanly instead of playing an artificial sine drone.
+		if _music_a.playing:
+			_music_a.stop()
+		if _music_b.playing:
+			_music_b.stop()
 		return
 
-	var incoming: AudioStreamPlayer = _music_b if _music_active_is_a else _music_a
-	var outgoing: AudioStreamPlayer = _music_a if _music_active_is_a else _music_b
-	_music_active_is_a = not _music_active_is_a
+	var incoming := _music_b if _using_music_a else _music_a
+	var outgoing := _music_a if _using_music_a else _music_b
+	_using_music_a = not _using_music_a
 
 	incoming.stream = stream
-	incoming.volume_db = -28.0
+	incoming.volume_db = -40.0
 	incoming.play()
 
-	if _music_tween and _music_tween.is_valid():
-		_music_tween.kill()
-	_music_tween = create_tween().set_parallel(true)
-	_music_tween.tween_property(incoming, "volume_db", -8.0, 1.1)
+	var tw := create_tween()
+	tw.set_parallel(true)
+	tw.tween_property(incoming, "volume_db", -10.0, fade_sec)
 	if outgoing.playing:
-		_music_tween.tween_property(outgoing, "volume_db", -34.0, 1.0)
-		_music_tween.chain().tween_callback(func(): outgoing.stop())
+		tw.tween_property(outgoing, "volume_db", -45.0, fade_sec)
+		tw.chain().tween_callback(func(): outgoing.stop())
 
 
 func set_ambience(amb_id: String) -> void:
-	if amb_id == _current_ambience_id or amb_id.is_empty():
+	if amb_id == _active_ambience_id:
 		return
-	_current_ambience_id = amb_id
-	var stream: AudioStream = _resolve_stream("ambience", amb_id)
-	if stream:
-		_ambience_player.stream = stream
-		_ambience_player.play()
+	_active_ambience_id = amb_id
+	var stream := _get_optional_stream("ambience", amb_id)
+	if stream == null:
+		if _ambience_player.playing:
+			_ambience_player.stop()
+		return
+	_ambience_player.stream = stream
+	_ambience_player.volume_db = -16.0
+	_ambience_player.play()
 
 
-func play_sfx(sfx_id: String, volume_db_offset: float = 0.0) -> void:
-	if _paused_by_os or sfx_id.is_empty():
+func play_sfx(sfx_id: String, volume_offset_db: float = 0.0) -> void:
+	if master_muted or sfx_volume <= 0.01:
 		return
-	var stream: AudioStream = _resolve_stream("sfx", sfx_id)
+	if not _check_sfx_cooldown(sfx_id):
+		return
+	var stream := _get_sfx_stream(sfx_id)
 	if stream == null:
 		return
-	var p: AudioStreamPlayer = _sfx_pool[_sfx_cursor]
+	var p := _sfx_pool[_sfx_cursor]
 	_sfx_cursor = (_sfx_cursor + 1) % _sfx_pool.size()
+	p.bus = BUS_UI if sfx_id.begins_with("ui_") or sfx_id.begins_with("notebook_") else BUS_SFX
 	p.stream = stream
-	p.volume_db = volume_db_offset
+	p.volume_db = volume_offset_db
+	p.pitch_scale = randf_range(0.96, 1.04) if sfx_id.begins_with("footstep_") else 1.0
 	p.play()
 
 
-func play_voice(path: String) -> void:
-	_voice_player.stop()
-	if path.is_empty() or not ResourceLoader.exists(path):
+func play_sfx_at(sfx_id: String, world_pos: Vector3, volume_offset_db: float = 0.0) -> void:
+	if master_muted or sfx_volume <= 0.01:
 		return
-	var stream := ResourceLoader.load(path) as AudioStream
-	if stream:
-		_voice_player.stream = stream
-		_voice_player.play()
+	if not _check_sfx_cooldown(sfx_id):
+		return
+	var stream := _get_sfx_stream(sfx_id)
+	if stream == null:
+		return
+	var p3d := _sfx_3d_pool[_sfx_3d_cursor]
+	_sfx_3d_cursor = (_sfx_3d_cursor + 1) % _sfx_3d_pool.size()
+	p3d.global_position = world_pos
+	p3d.stream = stream
+	p3d.volume_db = volume_offset_db
+	p3d.pitch_scale = randf_range(0.95, 1.05)
+	p3d.play()
 
 
-func _set_all_paused(paused: bool) -> void:
-	_music_a.stream_paused = paused
-	_music_b.stream_paused = paused
-	_ambience_player.stream_paused = paused
-	_voice_player.stream_paused = paused
-	for p in _sfx_pool:
-		p.stream_paused = paused
+func set_dialogue_ducking(active: bool) -> void:
+	if _dialogue_ducked == active:
+		return
+	_dialogue_ducked = active
+	if _duck_tween and _duck_tween.is_running():
+		_duck_tween.kill()
+	_duck_tween = create_tween()
+	var target_music_db := _linear_to_db(music_volume * (0.42 if active else 1.0))
+	var target_amb_db := _linear_to_db(ambience_volume * (0.42 if active else 1.0))
+	_set_bus_db(BUS_MUSIC, target_music_db)
+	_set_bus_db(BUS_AMBIENCE, target_amb_db)
 
 
-func _resolve_stream(category: String, id: String) -> AudioStream:
-	var cache_key: String = "%s::%s" % [category, id]
+func play_voice_cue(speaker_id: String = "", mood: String = "neutral") -> void:
+	if master_muted or voice_volume <= 0.01:
+		return
+	# Prefer a soft natural marimba cadence cue over harsh oscillator tones
+	var s := _get_sfx_stream("dialogue_tick")
+	if s == null:
+		return
+	var pitch := 1.0
+	var key := speaker_id.to_lower()
+	if key.contains("kavitha") or key.contains("meena") or key.contains("revathi") or key.contains("rani"):
+		pitch = 1.16
+	elif key.contains("murugan") or key.contains("muthu") or key.contains("constable"):
+		pitch = 0.88
+	if mood == "tense" or mood == "angry":
+		pitch *= 1.06
+	elif mood == "sad" or mood == "worried":
+		pitch *= 0.94
+	_voice_player.stream = s
+	_voice_player.pitch_scale = clampf(pitch, 0.80, 1.25)
+	_voice_player.volume_db = -6.0
+	_voice_player.play()
+
+
+func set_volumes(music_val: float, sfx_val: float, voice_val: float, amb_val: float = -1.0) -> void:
+	music_volume = clampf(music_val, 0.0, 1.0)
+	sfx_volume = clampf(sfx_val, 0.0, 1.0)
+	voice_volume = clampf(voice_val, 0.0, 1.0)
+	if amb_val >= 0.0:
+		ambience_volume = clampf(amb_val, 0.0, 1.0)
+	else:
+		ambience_volume = clampf(music_volume * 0.9, 0.0, 1.0)
+	_apply_bus_volumes()
+
+
+func set_master_muted(muted: bool) -> void:
+	master_muted = muted
+	AudioServer.set_bus_mute(0, master_muted)
+	mute_changed.emit(master_muted)
+
+
+func set_graphics_quality(preset: String) -> void:
+	var normalized := "low" if preset == "low" else "medium"
+	if graphics_quality == normalized:
+		return
+	graphics_quality = normalized
+	quality_changed.emit(graphics_quality)
+
+
+func export_settings() -> Dictionary:
+	return {
+		"music_volume": music_volume,
+		"sfx_volume": sfx_volume,
+		"voice_volume": voice_volume,
+		"ambience_volume": ambience_volume,
+		"master_muted": master_muted,
+		"graphics_quality": graphics_quality,
+	}
+
+
+func import_settings(data: Dictionary) -> void:
+	if data.has("music_volume"):
+		music_volume = clampf(float(data["music_volume"]), 0.0, 1.0)
+	if data.has("sfx_volume"):
+		sfx_volume = clampf(float(data["sfx_volume"]), 0.0, 1.0)
+	if data.has("voice_volume"):
+		voice_volume = clampf(float(data["voice_volume"]), 0.0, 1.0)
+	if data.has("ambience_volume"):
+		ambience_volume = clampf(float(data["ambience_volume"]), 0.0, 1.0)
+	if data.has("master_muted"):
+		set_master_muted(bool(data["master_muted"]))
+	if data.has("graphics_quality"):
+		set_graphics_quality(str(data["graphics_quality"]))
+	_apply_bus_volumes()
+
+
+func _apply_bus_volumes() -> void:
+	var duck_mul := 0.42 if _dialogue_ducked else 1.0
+	_set_bus_db(BUS_MUSIC, _linear_to_db(music_volume * duck_mul))
+	_set_bus_db(BUS_AMBIENCE, _linear_to_db(ambience_volume * duck_mul))
+	_set_bus_db(BUS_SFX, _linear_to_db(sfx_volume))
+	_set_bus_db(BUS_UI, _linear_to_db(sfx_volume * 0.9))
+	_set_bus_db(BUS_VOICE, _linear_to_db(voice_volume))
+
+
+func _linear_to_db(v: float) -> float:
+	return -80.0 if v <= 0.01 else linear_to_db(v)
+
+
+func _set_bus_db(bus_name: String, db: float) -> void:
+	var idx := AudioServer.get_bus_index(bus_name)
+	if idx >= 0:
+		AudioServer.set_bus_volume_db(idx, db)
+
+
+func _check_sfx_cooldown(sfx_id: String) -> bool:
+	var cd_sec: float = float(COOLDOWN_BY_ID.get(sfx_id, 0.04))
+	var now: int = Time.get_ticks_msec()
+	var prev: int = int(_last_play_msec.get(sfx_id, -999999))
+	if float(now - prev) / 1000.0 < cd_sec:
+		return false
+	_last_play_msec[sfx_id] = now
+	return true
+
+
+func _get_optional_stream(category: String, key: String) -> AudioStream:
+	var cache_key := "%s/%s" % [category, key]
 	if _stream_cache.has(cache_key):
-		return _stream_cache[cache_key]
-
+		return _stream_cache[cache_key] as AudioStream
 	var cat_dict: Dictionary = _manifest.get(category, {})
-	var path: String = str(cat_dict.get(id, ""))
+	var path: String = str(cat_dict.get(key, ""))
 	if not path.is_empty() and ResourceLoader.exists(path):
-		var loaded := ResourceLoader.load(path) as AudioStream
+		var loaded := load(path) as AudioStream
 		if loaded:
 			_stream_cache[cache_key] = loaded
 			return loaded
-
-	var baked: AudioStream = _generate_fallback_stream(category, id)
-	_stream_cache[cache_key] = baked
-	return baked
+	return null
 
 
-func _generate_fallback_stream(category: String, id: String) -> AudioStreamWAV:
-	# Tiny offline-baked 8-bit PCM streams (looped pads for music/ambience, short chimes/clicks for SFX).
-	var sample_rate: int = 16000
-	var wav := AudioStreamWAV.new()
-	wav.format = AudioStreamWAV.FORMAT_8_BITS
-	wav.mix_rate = sample_rate
-	wav.stereo = false
-
-	if category == "music":
-		var dur: float = 4.0
-		var count: int = int(float(sample_rate) * dur)
-		var buf := PackedByteArray()
-		buf.resize(count)
-		var base_f: float = 220.0
-		var fifth_f: float = 330.0
-		if id == "investigation":
-			base_f = 196.0
-			fifth_f = 293.66
-		elif id == "tense_scene":
-			base_f = 146.83
-			fifth_f = 207.65
-		for i in range(count):
-			var t: float = float(i) / float(sample_rate)
-			var pulse: float = 0.55 + 0.45 * sin(TAU * 0.5 * t)
-			var val: float = (sin(TAU * base_f * t) * 0.14 + sin(TAU * fifth_f * t) * 0.08) * pulse
-			buf[i] = int(clampf(val * 127.0 + 128.0, 0.0, 255.0))
-		wav.data = buf
-		wav.loop_mode = AudioStreamWAV.LOOP_FORWARD
-		wav.loop_end = count
-		return wav
-
-	if category == "ambience":
-		var dur_a: float = 3.0
-		var count_a: int = int(float(sample_rate) * dur_a)
-		var buf_a := PackedByteArray()
-		buf_a.resize(count_a)
-		var hum_f: float = 110.0 if id == "town_night" else (85.0 if id == "crime_scene" else 130.0)
-		for i in range(count_a):
-			var t: float = float(i) / float(sample_rate)
-			var val: float = sin(TAU * hum_f * t) * 0.05 + sin(TAU * (hum_f * 1.5) * t) * 0.025
-			buf_a[i] = int(clampf(val * 127.0 + 128.0, 0.0, 255.0))
-		wav.data = buf_a
-		wav.loop_mode = AudioStreamWAV.LOOP_FORWARD
-		wav.loop_end = count_a
-		return wav
-
-	# Short crisp SFX
-	var sfx_dur: float = 0.14
-	var f1: float = 520.0
-	var f2: float = 680.0
-	var gain: float = 0.28
-	match id:
-		"ui_tap":
-			sfx_dur = 0.06; f1 = 760.0; f2 = 760.0; gain = 0.22
-		"notebook_open":
-			sfx_dur = 0.12; f1 = 440.0; f2 = 660.0
-		"notebook_close":
-			sfx_dur = 0.11; f1 = 620.0; f2 = 420.0
-		"evidence_pickup":
-			sfx_dur = 0.18; f1 = 660.0; f2 = 990.0
-		"doorbell":
-			sfx_dur = 0.35; f1 = 659.25; f2 = 523.25
-		"coin_gain":
-			sfx_dur = 0.20; f1 = 880.0; f2 = 1318.5
-		"coin_loss":
-			sfx_dur = 0.22; f1 = 360.0; f2 = 240.0
-		"purchase_confirm":
-			sfx_dur = 0.26; f1 = 587.3; f2 = 880.0
-		"cinematic_sting":
-			sfx_dur = 0.45; f1 = 220.0; f2 = 196.0; gain = 0.32
-		"vehicle_horn":
-			sfx_dur = 0.22; f1 = 392.0; f2 = 493.88; gain = 0.30
-		"footstep_road":
-			sfx_dur = 0.07; f1 = 150.0; f2 = 95.0; gain = 0.18
-		"footstep_dirt":
-			sfx_dur = 0.08; f1 = 120.0; f2 = 80.0; gain = 0.16
-
-	var sc: int = int(float(sample_rate) * sfx_dur)
-	var sbuf := PackedByteArray()
-	sbuf.resize(sc)
-	for i in range(sc):
-		var t: float = float(i) / float(sample_rate)
-		var freq: float = f1 if t < (sfx_dur * 0.45) else f2
-		var env: float = clampf(1.0 - (t / sfx_dur), 0.0, 1.0)
-		var v: float = sin(TAU * freq * t) * env * gain
-		sbuf[i] = int(clampf(v * 127.0 + 128.0, 0.0, 255.0))
-	wav.data = sbuf
-	return wav
-
-
-func _load_settings() -> void:
-	var cfg := ConfigFile.new()
-	if cfg.load(SETTINGS_PATH) == OK:
-		music_volume = float(cfg.get_value("audio", "music_volume", 0.75))
-		sfx_volume = float(cfg.get_value("audio", "sfx_volume", 0.85))
-		voice_volume = float(cfg.get_value("audio", "voice_volume", 0.90))
-		graphics_quality = str(cfg.get_value("graphics", "quality", "medium"))
-
-
-func _save_settings() -> void:
-	var cfg := ConfigFile.new()
-	cfg.load(SETTINGS_PATH)
-	cfg.set_value("audio", "music_volume", music_volume)
-	cfg.set_value("audio", "sfx_volume", sfx_volume)
-	cfg.set_value("audio", "voice_volume", voice_volume)
-	cfg.set_value("graphics", "quality", graphics_quality)
-	cfg.save(SETTINGS_PATH)
+func _get_sfx_stream(key: String) -> AudioStream:
+	var cache_key := "sfx/%s" % key
+	if _stream_cache.has(cache_key):
+		return _stream_cache[cache_key] as AudioStream
+	var cat_dict: Dictionary = _manifest.get("sfx", {})
+	var path: String = str(cat_dict.get(key, ""))
+	if not path.is_empty() and ResourceLoader.exists(path):
+		var loaded := load(path) as AudioStream
+		if loaded:
+			_stream_cache[cache_key] = loaded
+			return loaded
+	return null

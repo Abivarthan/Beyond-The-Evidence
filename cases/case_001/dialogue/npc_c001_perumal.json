@@ -15,12 +15,40 @@
           "condition_flag": "confronted_senthil",
           "answer_key": "C001_A_PERUMAL_PAID",
           "answer_type": "truthful",
-          "grant_statement": "stmt_perumal_905"
+          "grant_statement": "stmt_perumal_905",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "firm",
+              "text_en": "Senthil admitted bringing you Rs. 12,000 in a cloth bag at the Bus Stand Wednesday night. Back that up with proof.",
+              "text_ta": "புதன் இரவு பேருந்து நிலையத்தில் பையில் 12,000 ரூபாய் உங்களிடம் கொடுத்ததாகச் செந்தில் ஒப்புக்கொண்டார். ஆதாரம் காட்டுங்கள்."
+            },
+            {
+              "speaker": "npc",
+              "mood": "blunt",
+              "text_en": "Alright—if Senthil confessed: yes, he met me here at 9:05 PM with Rs. 12,000 inside that bag. Pick up the signed slip from my counter box!",
+              "text_ta": "சரி, செந்தில் ஒப்புக்கொண்டதால் சொல்கிறேன்: புதன் இரவு 9:05க்கு பேருந்து நிலையத்தில் 12,000 ரூபாய் தந்தார். என் பெட்டியில் கையெழுத்திட்ட ரசீது உள்ளது!"
+            }
+          ]
         },
         {
           "condition_flag": "",
           "answer_key": "C001_A_PERUMAL_BUSY",
-          "answer_type": "evasive"
+          "answer_type": "evasive",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "Any familiar bazaar faces settle a debt with you around 9:00 PM Wednesday?",
+              "text_ta": "புதன் இரவு 9 மணி வாக்கில் பஜார் கடைக்காரர்கள் யாராவது கடன் திருப்பிக் கொடுத்தார்களா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "guarded",
+              "text_en": "Business between clients stays private, Inspector, unless you already bring me a specific name.",
+              "text_ta": "வாடிக்கையாளர் பெயர் சொன்னால் மட்டுமே என்னால் கூற முடியும் இன்ஸ்பெக்டர்."
+            }
+          ]
         }
       ]
     }

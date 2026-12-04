@@ -14,26 +14,112 @@
         {
           "condition_flag": "case_001_solved",
           "answer_key": "C001_A_SEN_POSTSOLVE",
-          "answer_type": "truthful"
+          "answer_type": "truthful",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Rajendran confessed everything, Senthil. Now focus on clearing the ledger shortage fairly with the family.",
+              "text_ta": "ராஜேந்திரன் குற்றத்தை ஒப்புக்கொண்டார் செந்தில். இனி குடும்பத்திடம் பணக் கணக்கை நேர்மையாகச் சரி செய்யுங்கள்."
+            },
+            {
+              "speaker": "npc",
+              "mood": "relieved",
+              "text_en": "Thank you for checking Perumal's slip properly, Inspector. I will pay back every single rupee to Kandasamy mama's family.",
+              "text_ta": "பெருமாளின் ரசீதைச் சரியாகச் சரிபார்த்ததற்கு மிக்க நன்றி இன்ஸ்பெக்டர். ஒவ்வொரு ரூபாயையும் திருப்பிச் செலுத்திவிடுவேன்."
+            }
+          ]
         },
         {
           "condition_flag": "confronted_senthil",
           "answer_key": "C001_A_SEN_ADMIT_PERUMAL",
           "answer_type": "truthful",
-          "grant_statement": "stmt_senthil_home"
+          "grant_statement": "stmt_senthil_home",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "firm",
+              "text_en": "Give me the straight truth now—where did you actually walk with that bulky cloth bag at 8:35 PM?",
+              "text_ta": "இப்போதாவது உண்மையைச் சொல்லுங்கள்—இரவு 8:35க்கு அந்தப் பெரிய துணிப் பையுடன் எங்கே சென்றீர்கள்?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "panicked",
+              "text_en": "Okay, okay sir—I didn't go straight home! I hid an old cash shortage and rushed to Bus Stand at 9:05 PM to repay moneylender Perumal from that bag!",
+              "text_ta": "சரி சொல்கிறேன் சார்—நான் நேராக வீட்டுக்குப் போகவில்லை! 9:05க்கு பேருந்து நிலையத்தில் பெருமாளிடம் கடன் திருப்பித் தரத்தான் பையில் பணம் எடுத்துச் சென்றேன்!"
+            },
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "So Perumal at the Bus Stand saw you at 9:05 PM sharp. Does he have a dated slip?",
+              "text_ta": "அப்படியானால் பேருந்து நிலையத்தில் 9:05க்கு பெருமாள் உங்களைப் பார்த்தாரா? ரசீது இருக்கிறதா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "pleading",
+              "text_en": "Yes sir! He signed a slip when I paid Rs. 12,000. Please check with Perumal anna before blaming me for mama's death!",
+              "text_ta": "ஆமாம் சார்! 12,000 ரூபாய் கட்டியதற்கு அவரே கையெழுத்திட்ட ரசீது வைத்திருக்கிறார். பெருமாளிடம் கேளுங்கள் சார்!"
+            }
+          ]
         },
         {
           "condition_flag": "kavitha_945_flag",
           "answer_key": "C001_A_SEN_ADMIT_PERUMAL",
           "answer_type": "truthful",
           "set_flag": "confronted_senthil",
-          "grant_statement": "stmt_senthil_home"
+          "grant_statement": "stmt_senthil_home",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "firm",
+              "text_en": "Kavitha already told me you didn't step inside your house until 9:45 PM—empty-handed and sweating. Why did you lie about 8:35?",
+              "text_ta": "நீங்கள் இரவு 9:45க்குத் தான் வெறும் கையோடு வியர்க்க விறுவிறுக்க வீட்டுக்கு வந்ததாகக் கவிதா கூறினார். 8:35 என்று ஏன் பொய் சொன்னீர்கள்?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "panicked",
+              "text_en": "Okay, okay sir—I panicked! I didn't go straight home. I carried till cash in that bag to Bus Stand at 9:05 PM to pay off moneylender Perumal!",
+              "text_ta": "சரி சார், பயந்துவிட்டேன்! நான் 9:05க்கு பேருந்து நிலையத்தில் வட்டி பெருமாளுக்குக் கடன் கட்டத்தான் பணப் பையுடன் ஓடினேன்!"
+            },
+            {
+              "speaker": "npc",
+              "mood": "nervous",
+              "text_en": "By 9:15 I took the back lane and reached Kavitha around 9:45. I swear mama was alive and sorting accounts when I pulled the shutter down at 8:35!",
+              "text_ta": "8:35க்கு நான் ஷட்டர் போடும் போது மாமா உயிரோடு கணக்குப் பார்த்துக்கொண்டிருந்தார் சார், சத்தியம்!"
+            }
+          ]
         },
         {
           "condition_flag": "",
           "answer_key": "C001_A_SEN_ALIBI",
           "answer_type": "lying",
-          "grant_statement": "stmt_senthil_home"
+          "grant_statement": "stmt_senthil_home",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Walk me through Wednesday night slowly, Senthil. When did you pull down the shutter and head out?",
+              "text_ta": "புதன் இரவு நடந்ததை நிதானமாகச் சொல்லுங்கள் செந்தில். கடை ஷட்டரை எப்போது மூடினீர்கள்?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "rushed",
+              "text_en": "I shut the front grill at 8:35 PM sharp and walked straight home to Kavitha. Never stepped back near the bazaar after that!",
+              "text_ta": "8:35க்கு கடையைப் பூட்டிவிட்டு நேராக வீட்டிற்குக் கவிதாவிடம் சென்றுவிட்டேன் சார். அப்புறம் பஜார் பக்கமே வரவில்லை!"
+            },
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "Straight home along Main Bazaar? Nobody saw you carrying anything?",
+              "text_ta": "நேராக வீட்டிற்குத் தானா? கையில் எதுவும் எடுத்துச் செல்லவில்லையா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "evasive",
+              "text_en": "Nothing at all, Inspector! Just my tiffin carrier, straight home.",
+              "text_ta": "ஒன்றுமே இல்லை சார்! டிபன் பாக்ஸ் மட்டும் தான்."
+            }
+          ]
         }
       ]
     },
@@ -47,12 +133,40 @@
         {
           "condition_flag": "found_c108",
           "answer_key": "C001_A_SEN_TILL_CONFESS",
-          "answer_type": "truthful"
+          "answer_type": "truthful",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "firm",
+              "text_en": "I checked the pencil tally tucked inside your counter drawer—Rs. 38,000 is missing from the till.",
+              "text_ta": "உங்கள் மேசை டிராயரில் இருந்த பென்சில் கணக்கைப் பார்த்தேன்—பணப்பெட்டியில் ரூ. 38,000 குறைகிறது."
+            },
+            {
+              "speaker": "npc",
+              "mood": "ashamed",
+              "text_en": "Yes sir... I borrowed Rs. 38,000 over months to clear Perumal's interest—that is why I slipped away at 9:05 instead of facing mama.",
+              "text_ta": "ஆமாம் சார்... என் கடனை அடைக்கக் கொஞ்சம் கொஞ்சமாக 38,000 ரூபாய் எடுத்திருந்தேன். மாமாவுக்குப் பயந்துதான் 9:05க்குப் பெருமாளிடம் ஓடினேன்."
+            }
+          ]
         },
         {
           "condition_flag": "",
           "answer_key": "C001_A_SEN_TILL_HIDE",
-          "answer_type": "evasive"
+          "answer_type": "evasive",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "observant",
+              "text_en": "Kandasamy trusted you with the daily cashbox. Were the store accounts clean?",
+              "text_ta": "மாமா உங்களை நம்பி தினசரி பணப் பெட்டியைக் கொடுத்திருந்தார். கடைக் கணக்குகள் சரியாக இருந்ததா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "evasive",
+              "text_en": "Store accounts were totally balanced, sir... maybe just minor petty change on busy days.",
+              "text_ta": "கடைக் கணக்குகள் சரியாகவே இருந்தன சார்... சில்லறைக் கணக்கு மட்டும் கொஞ்சம் முன்னபின்ன இருக்கும்."
+            }
+          ]
         }
       ]
     },
@@ -66,7 +180,21 @@
         {
           "condition_flag": "",
           "answer_key": "C001_A_SEN_DISPUTE",
-          "answer_type": "truthful"
+          "answer_type": "truthful",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Did your uncle quarrel with anyone around the shop this week?",
+              "text_ta": "இந்த வாரம் மாமாவுக்குக் கடையில் யாருடனாவது வாக்குவாதம் நடந்ததா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "cooperative",
+              "text_en": "Gopi got scolded for stacking flour over rice, and auntie Meena argued about raising rent last week—plus mama sounded furious over a supplier phone call around noon.",
+              "text_ta": "மாவு மூட்டை மாற்றி அடுக்கியதற்குக் கோபியைத் திட்டினார்; மீனா அம்மா வாடகை பேசினார்கள்—மதியம் ஒரு சப்ளையரிடமும் போனில் கோபமாகப் பேசினார் சார்."
+            }
+          ]
         }
       ]
     }
@@ -76,12 +204,40 @@
       "answer_key": "C001_EV_SEN_BAG",
       "answer_type": "truthful",
       "set_flag": "confronted_senthil",
-      "grant_statement": "stmt_senthil_home"
+      "grant_statement": "stmt_senthil_home",
+      "lines": [
+        {
+          "speaker": "player",
+          "mood": "firm",
+          "text_en": "Annai Medicals' street camera shows you hurrying past at 8:35 PM clutching a bulky cloth bag—hardly an empty walk home.",
+          "text_ta": "அன்னை மெடிக்கல்ஸ் கேமராவில் 8:35க்கு ஒரு பெரிய துணிப் பையுடன் வேகமாகப் போவது தெளிவாகத் தெரிகிறதே!"
+        },
+        {
+          "speaker": "npc",
+          "mood": "panicked",
+          "text_en": "Fine—you caught my bag on camera! Inside it were rolled notes for moneylender Perumal at the Bus Stand—ask him for my 9:05 PM receipt!",
+          "text_ta": "சரி சார், மாட்டிக்கொண்டேன்! அந்தப் பையில் பெருமாளுக்குக் கொடுக்க வேண்டிய பணம் இருந்தது—அவரிடம் 9:05 ரசீதைக் கேளுங்கள்!"
+        }
+      ]
     },
     "c108": {
       "answer_key": "C001_A_SEN_TILL_CONFESS",
       "answer_type": "truthful",
-      "set_flag": "confronted_senthil"
+      "set_flag": "confronted_senthil",
+      "lines": [
+        {
+          "speaker": "player",
+          "mood": "firm",
+          "text_en": "Here is your own pencil note showing a Rs. 38,000 shortage. Explain why you hid this from me.",
+          "text_ta": "ரூ. 38,000 குறைவு என நீங்களே எழுதிய குறிப்பு இதோ. இதை ஏன் மறைத்தீர்கள்?"
+        },
+        {
+          "speaker": "npc",
+          "mood": "ashamed",
+          "text_en": "I took Rs. 38,000 over months to clear Perumal's loan—that is why I slipped away to the Bus Stand at 9:05 PM instead of facing mama.",
+          "text_ta": "என் கடனை அடைக்கத்தான் அந்தப் பணத்தை எடுத்தேன் சார்—அதைக் கட்டத்தான் 9:05க்குப் பெருமாளிடம் ஓடினேன்."
+        }
+      ]
     },
     "default": {
       "answer_key": "DLG_GENERIC_EV_UNKNOWN",

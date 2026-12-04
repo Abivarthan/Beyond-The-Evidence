@@ -1,19 +1,57 @@
-[gd_scene load_steps=30 format=3]
+[gd_scene load_steps=57 format=3]
 
 [ext_resource type="PackedScene" path="res://investigation/placeholder_spot.tscn" id="1_spot_scene"]
 [ext_resource type="FontFile" path="res://UI/tamil_fallback_font.tres" id="2_font"]
 [ext_resource type="Script" path="res://town/case_desk_spot.gd" id="3_desk_script"]
 [ext_resource type="Script" path="res://wardrobe/wardrobe_spot.gd" id="4_wardrobe_script"]
 [ext_resource type="Script" path="res://town/time_skip_spot.gd" id="5_time_skip_script"]
+[ext_resource type="Texture2D" path="res://assets/textures/tile_mangalore_roof.png" id="6_tile_tex"]
+[ext_resource type="Texture2D" path="res://assets/textures/sign_police_station.png" id="7_sign_tex"]
+[ext_resource type="Texture2D" path="res://assets/textures/notice_board_wanted.png" id="8_notice_tex"]
+[ext_resource type="Texture2D" path="res://assets/textures/flag_tricolor.png" id="9_flag_tex"]
+[ext_resource type="PackedScene" path="res://assets/models/buildings/police_barricade.tscn" id="10_barricade_scene"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wall"]
-albedo_color = Color(0.84, 0.81, 0.73, 1)
+albedo_color = Color(0.93, 0.85, 0.62, 1)
+roughness = 0.88
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_plinth"]
+albedo_color = Color(0.75, 0.24, 0.19, 1)
+roughness = 0.86
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_floor"]
-albedo_color = Color(0.62, 0.64, 0.68, 1)
+albedo_color = Color(0.72, 0.70, 0.66, 1)
+roughness = 0.82
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_furniture"]
-albedo_color = Color(0.45, 0.34, 0.24, 1)
+albedo_color = Color(0.45, 0.29, 0.17, 1)
+roughness = 0.65
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_roof_tile"]
+albedo_texture = ExtResource("6_tile_tex")
+uv1_scale = Vector3(8, 5, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sign"]
+albedo_texture = ExtResource("7_sign_tex")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_notice"]
+albedo_texture = ExtResource("8_notice_tex")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_flag"]
+albedo_texture = ExtResource("9_flag_tex")
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_metal"]
+albedo_color = Color(0.76, 0.79, 0.84, 1)
+metallic = 0.55
+roughness = 0.35
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dark_wood"]
+albedo_color = Color(0.26, 0.16, 0.10, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_leaf"]
+albedo_color = Color(0.32, 0.54, 0.26, 1)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_floor"]
 size = Vector3(16, 0.4, 16)
@@ -77,6 +115,56 @@ size = Vector3(2.2, 0.7, 0.9)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bench_area"]
 size = Vector3(3.0, 2.4, 2.6)
+
+[sub_resource type="PrismMesh" id="PrismMesh_tiled_roof"]
+size = Vector3(13.6, 2.35, 17.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_veranda_roof"]
+size = Vector3(13.2, 0.25, 2.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pillar"]
+size = Vector3(0.46, 3.3, 0.46)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pillar_base"]
+size = Vector3(0.62, 0.75, 0.62)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sign"]
+size = Vector3(5.6, 1.45, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_plinth_band"]
+size = Vector3(16.2, 0.75, 12.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_window"]
+size = Vector3(2.1, 1.4, 0.14)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ac"]
+size = Vector3(0.95, 0.65, 0.36)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_flagpole"]
+top_radius = 0.045
+bottom_radius = 0.065
+height = 6.2
+radial_segments = 8
+
+[sub_resource type="BoxMesh" id="BoxMesh_flag"]
+size = Vector3(1.5, 0.95, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_notice"]
+size = Vector3(1.85, 1.35, 0.14)
+
+[sub_resource type="BoxMesh" id="BoxMesh_leg"]
+size = Vector3(0.12, 1.9, 0.12)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_pot"]
+top_radius = 0.24
+bottom_radius = 0.16
+height = 0.32
+radial_segments = 8
+
+[sub_resource type="SphereMesh" id="SphereMesh_bush"]
+radius = 0.36
+height = 0.56
+radial_segments = 7
 
 [node name="PoliceStation" type="Node3D"]
 
@@ -162,7 +250,155 @@ shape = SubResource("BoxShape3D_roof")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.7, 0)
 visibility_range_end = 180.0
 mesh = SubResource("BoxMesh_roof")
-surface_material_override/0 = SubResource("StandardMaterial3D_floor")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="ExteriorVisuals" type="Node3D" parent="."]
+
+[node name="PlinthSkirt" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37, 0)
+visibility_range_end = 160.0
+mesh = SubResource("BoxMesh_plinth_band")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="TiledRoof" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 5.95, 0)
+visibility_range_end = 180.0
+mesh = SubResource("PrismMesh_tiled_roof")
+surface_material_override/0 = SubResource("StandardMaterial3D_roof_tile")
+
+[node name="VerandaRoof" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 0.96, 0.28, 0, -0.28, 0.96, 0, 3.55, 7.35)
+visibility_range_end = 160.0
+mesh = SubResource("BoxMesh_veranda_roof")
+surface_material_override/0 = SubResource("StandardMaterial3D_roof_tile")
+
+[node name="StationSignboard" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.72, 6.65)
+visibility_range_end = 150.0
+mesh = SubResource("BoxMesh_sign")
+surface_material_override/0 = SubResource("StandardMaterial3D_sign")
+
+[node name="PillarL2" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 1.75, 8.2)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_wall")
+
+[node name="BaseL2" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 0.37, 8.2)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_pillar_base")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="PillarL1" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 1.75, 8.2)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_wall")
+
+[node name="BaseL1" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0.37, 8.2)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_pillar_base")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="PillarR1" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 1.75, 8.2)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_wall")
+
+[node name="BaseR1" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0.37, 8.2)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_pillar_base")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="PillarR2" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 1.75, 8.2)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_wall")
+
+[node name="BaseR2" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 0.37, 8.2)
+visibility_range_end = 140.0
+mesh = SubResource("BoxMesh_pillar_base")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="BarredWindowL" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6, 2.1, 6.26)
+visibility_range_end = 120.0
+mesh = SubResource("BoxMesh_window")
+surface_material_override/0 = SubResource("StandardMaterial3D_dark_wood")
+
+[node name="BarredWindowR" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6, 2.1, 6.26)
+visibility_range_end = 120.0
+mesh = SubResource("BoxMesh_window")
+surface_material_override/0 = SubResource("StandardMaterial3D_dark_wood")
+
+[node name="ACOutdoorUnit" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 3.05, 6.42)
+visibility_range_end = 100.0
+mesh = SubResource("BoxMesh_ac")
+surface_material_override/0 = SubResource("StandardMaterial3D_metal")
+
+[node name="Flagpole" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9, 3.1, 9.2)
+visibility_range_end = 150.0
+mesh = SubResource("CylinderMesh_flagpole")
+surface_material_override/0 = SubResource("StandardMaterial3D_metal")
+
+[node name="TricolorFlag" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.12, 5.65, 9.2)
+visibility_range_end = 150.0
+mesh = SubResource("BoxMesh_flag")
+surface_material_override/0 = SubResource("StandardMaterial3D_flag")
+
+[node name="NoticeBoard" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(0.94, 0, 0.34, 0, 1, 0, -0.34, 0, 0.94, -6.5, 1.35, 9.8)
+visibility_range_end = 110.0
+mesh = SubResource("BoxMesh_notice")
+surface_material_override/0 = SubResource("StandardMaterial3D_notice")
+
+[node name="NoticeLegL" type="MeshInstance3D" parent="ExteriorVisuals/NoticeBoard"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, -0.45, 0)
+mesh = SubResource("BoxMesh_leg")
+surface_material_override/0 = SubResource("StandardMaterial3D_furniture")
+
+[node name="NoticeLegR" type="MeshInstance3D" parent="ExteriorVisuals/NoticeBoard"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, -0.45, 0)
+mesh = SubResource("BoxMesh_leg")
+surface_material_override/0 = SubResource("StandardMaterial3D_furniture")
+
+[node name="PotL" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 0.20, 7.2)
+visibility_range_end = 80.0
+mesh = SubResource("CylinderMesh_pot")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="PlantL" type="MeshInstance3D" parent="ExteriorVisuals/PotL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+mesh = SubResource("SphereMesh_bush")
+surface_material_override/0 = SubResource("StandardMaterial3D_leaf")
+
+[node name="PotR" type="MeshInstance3D" parent="ExteriorVisuals"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9, 0.20, 7.2)
+visibility_range_end = 80.0
+mesh = SubResource("CylinderMesh_pot")
+surface_material_override/0 = SubResource("StandardMaterial3D_plinth")
+
+[node name="PlantR" type="MeshInstance3D" parent="ExteriorVisuals/PotR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+mesh = SubResource("SphereMesh_bush")
+surface_material_override/0 = SubResource("StandardMaterial3D_leaf")
+
+[node name="BarricadeL" parent="ExteriorVisuals" instance=ExtResource("10_barricade_scene")]
+transform = Transform3D(0.98, 0, 0.18, 0, 1, 0, -0.18, 0, 0.98, -4.2, 0, 11.2)
+
+[node name="BarricadeR" parent="ExteriorVisuals" instance=ExtResource("10_barricade_scene")]
+transform = Transform3D(0.98, 0, -0.18, 0, 1, 0, 0.18, 0, 0.98, 4.6, 0, 11.2)
 
 [node name="CaseDesk" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.5, -2.5)
@@ -249,14 +485,17 @@ script = ExtResource("5_time_skip_script")
 shape = SubResource("BoxShape3D_bench_area")
 
 [node name="StationLabel" type="Label3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.0, 6.2)
-visibility_range_end = 100.0
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.6, 6.2)
+visibility_range_end = 52.0
 billboard = 1
-modulate = Color(0.55, 0.85, 1, 1)
+modulate = Color(0.95, 0.92, 0.80, 1)
+outline_modulate = Color(0.06, 0.08, 0.12, 1)
 font = ExtResource("2_font")
 text = "VELANUR POLICE STATION"
-font_size = 56
+font_size = 46
 outline_size = 10
+autowrap_mode = 3
+width = 620.0
 
 [node name="PlayerSpawn" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 8.5)

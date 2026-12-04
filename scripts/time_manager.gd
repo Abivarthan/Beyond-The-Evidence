@@ -1,6 +1,6 @@
 extends Node
 ## Lightweight Day/Night Cycle & Case Clock Autoload.
-## Scale: 12 real minutes = 24 in-game hours (2.0 in-game min/sec), starting cases at 07:00 AM.
+## Scale: 36 real minutes = 24 in-game hours (~0.67 in-game min/sec, 1h = 1.5 real min), starting cases at 07:00 AM.
 ## Automatically pauses during modals, dialogues, inspection, notebook, CCTV, accusation, and cinematics.
 ## Uses sun rotation, sky/ambient tinting, and shared emissive lamp/window materials (no real-time shadows).
 
@@ -12,7 +12,7 @@ const SCHEDULES_PATH := "res://cases/shop_schedules.json"
 var time_minutes: float = 420.0 # 07:00 AM default
 var day_count: int = 1
 var is_paused_for_modal: bool = false
-var _minutes_per_real_sec: float = 2.0 # 1440 / 720s = 2.0
+var _minutes_per_real_sec: float = 0.6667 # 1440 / 2160s = 0.6667 (1 game hour = 1.5 real min)
 var _last_emitted_minute: int = -1
 var _last_is_night: bool = false
 var _schedules_data: Dictionary = {}
@@ -133,36 +133,44 @@ func _apply_world_lighting() -> void:
 
 	if _sun_light and is_instance_valid(_sun_light):
 		if is_day:
-			_sun_light.rotation_degrees.x = lerpf(-12.0, -168.0, sun_t)
+			_sun_light.rotation_degrees.x = lerpf(-14.0, -166.0, sun_t)
 			var noon_factor: float = sin(sun_t * PI)
-			_sun_light.light_energy = lerpf(0.35, 1.05, noon_factor)
-			var dawn_col := Color(1.0, 0.72, 0.48, 1.0)
-			var noon_col := Color(1.0, 0.96, 0.88, 1.0)
+			_sun_light.light_energy = lerpf(0.45, 1.18, noon_factor)
+			var dawn_col := Color(1.0, 0.78, 0.52, 1.0)
+			var noon_col := Color(1.0, 0.95, 0.84, 1.0)
 			_sun_light.light_color = dawn_col.lerp(noon_col, noon_factor)
 		else:
 			_sun_light.rotation_degrees.x = -35.0
-			_sun_light.light_energy = 0.24
-			_sun_light.light_color = Color(0.45, 0.56, 0.85, 1.0)
+			_sun_light.light_energy = 0.28
+			_sun_light.light_color = Color(0.50, 0.62, 0.88, 1.0)
 
 	if _world_env and is_instance_valid(_world_env) and _world_env.environment:
 		var env: Environment = _world_env.environment
 		if is_day:
 			var noon_factor: float = sin(sun_t * PI)
-			env.ambient_light_energy = lerpf(0.40, 0.62, noon_factor)
-			env.ambient_light_color = Color(0.88, 0.72, 0.60, 1.0).lerp(Color(0.76, 0.80, 0.86, 1.0), noon_factor)
+			env.ambient_light_energy = lerpf(0.52, 0.72, noon_factor)
+			env.ambient_light_color = Color(0.92, 0.80, 0.68, 1.0).lerp(Color(0.86, 0.82, 0.74, 1.0), noon_factor)
 		else:
-			env.ambient_light_energy = 0.26
-			env.ambient_light_color = Color(0.24, 0.30, 0.46, 1.0)
+			env.ambient_light_energy = 0.36
+			env.ambient_light_color = Color(0.28, 0.35, 0.52, 1.0)
 
-	# Shared emissive lights turn on cleanly at dusk/night (zero real-time point light overhead!)
-	var lamp_energy: float = 1.6 if (hr_frac >= 18.25 or hr_frac < 6.0) else 0.0
+	# Shared emissive lights & dusk ground pools turn on cleanly at dusk/night
+	var is_dusk_or_night: bool = (hr_frac >= 17.75 or hr_frac < 6.0)
+	var is_full_night: bool = (hr_frac >= 18.5 or hr_frac < 5.75)
+	var lamp_energy: float = 1.75 if is_full_night else (1.05 if is_dusk_or_night else 0.0)
+	var pool_alpha: float = 0.44 if is_full_night else (0.26 if is_dusk_or_night else 0.0)
 	var bulb_mat: StandardMaterial3D = null
+	var pool_mat: StandardMaterial3D = null
 	if ResourceLoader.exists("res://town/town_dressing.gd"):
 		var td: Variant = load("res://town/town_dressing.gd")
 		if td and td.has_method("get_shared_lamp_bulb_material"):
 			bulb_mat = td.get_shared_lamp_bulb_material()
+		if td and td.has_method("get_shared_lamp_pool_material"):
+			pool_mat = td.get_shared_lamp_pool_material()
 	if bulb_mat:
 		bulb_mat.emission_energy_multiplier = lamp_energy
+	if pool_mat:
+		pool_mat.albedo_color = Color(1.0, 0.86, 0.58, pool_alpha)
 	var win_mat: StandardMaterial3D = null
 	if ResourceLoader.exists("res://town/modular_building.gd"):
 		var mb = load("res://town/modular_building.gd")
@@ -178,6 +186,9 @@ func _load_schedules() -> void:
 	var parsed = JSON.parse_string(FileAccess.get_file_as_string(SCHEDULES_PATH))
 	if typeof(parsed) == TYPE_DICTIONARY:
 		_schedules_data = parsed
+		var mins_per_day: float = float(_schedules_data.get("real_minutes_per_full_day", 36.0))
+		if mins_per_day > 1.0:
+			_minutes_per_real_sec = 1440.0 / (mins_per_day * 60.0)
 
 
 func serialize() -> Dictionary:

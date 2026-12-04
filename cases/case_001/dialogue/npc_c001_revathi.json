@@ -14,7 +14,21 @@
         {
           "condition_flag": "",
           "answer_key": "C001_A_REVATHI_CAM",
-          "answer_type": "truthful"
+          "answer_type": "truthful",
+          "lines": [
+            {
+              "speaker": "player",
+              "mood": "calm",
+              "text_en": "Did your Annai Medicals street camera pick up anyone leaving Sri Murugan Stores around 8:30 PM?",
+              "text_ta": "உங்கள் அன்னை மெடிக்கல்ஸ் தெரு கேமராவில் இரவு 8:30 அளவில் கடையிலிருந்து யாராவது வெளியே போனது பதிவானதா?"
+            },
+            {
+              "speaker": "npc",
+              "mood": "calm",
+              "text_en": "Yes, Inspector—it caught Senthil hurrying past with a bulky cloth bag at 8:35 PM, though the street glare hides what was inside.",
+              "text_ta": "ஆமாம் சார்—8:35க்குச் செந்தில் ஒரு கனமான துணிப் பையுடன் வேகமாகச் செல்வது பதிவாகியுள்ளது. பையில் என்ன இருந்தது எனத் தெளிவாகத் தெரியவில்லை."
+            }
+          ]
         }
       ]
     }
